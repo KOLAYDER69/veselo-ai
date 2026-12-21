@@ -1,7 +1,8 @@
 {
   "name": "veselo-ai",
   "version": "1.0.0",
-  "description": "CLI-мастер настройки API Весело (veselo.ai) и MCP-сервера для Claude Code, Cursor, Cline, Roo Code и OpenClaw — 205 ИИ-моделей за рубли без VPN",
+  "description": "Zero-dependency CLI for Veselo AI (veselo.ai) — browse 200+ AI models & pricing, check balance, and generate configs for Claude Code, Cursor, Cline, Roo Code, MCP, and OpenClaw.",
+  "author": "Veselo AI <support@veselo.ai> (https://veselo.ai)",
   "type": "module",
   "license": "MIT",
   "homepage": "https://veselo.ai",
