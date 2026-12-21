@@ -25,8 +25,12 @@
 - [Model Comparisons & Use-Case Selection Matrix](wiki/11-comparisons-and-use-cases.md): Task-based selection guide, real ruble cost estimates, and links to pairwise model comparison pages.
 - [Frequently Asked Questions (FAQ)](wiki/12-faq.md): Factual Q&A covering VPN-free access, ruble payments, honest vendor availability (no proprietary OpenAI/Anthropic/Google text LLMs; open-weight text + OpenAI/Google media + Anthropic protocol & MCP), 152-FZ privacy, ZDR, holds, and refunds.
 
-## Machine-Readable Data & Runnable Examples
+## Cookbooks, CLI & Runnable Examples
 
+- [Cookbooks Index](cookbooks/README.md): Applied Russian production recipes for RAG (Cohere Embed v4 + Rerank v5), voice Telegram bots (STT + LLM + TTS), 152-FZ + ZDR B2B architecture, and Wildberries/Ozon product pipelines.
+- [CLI Package (veselo-ai)](packages/veselo-cli/README.md): Zero-dependency Node.js CLI for live ruble model catalog, balance checks, and config generation (Claude Code, MCP, OpenClaw).
 - [Catalog JSON Snapshot](catalog/models.summary.json): Structured JSON of all live models, vendors, modalities, context lengths, ZDR/uncensored flags, and ruble prices.
 - [Examples Overview](examples/README.md): Runnable Python, JavaScript, curl scripts, and copy-paste configs for Claude Code, Cursor MCP, OpenClaw, and SillyTavern.
 - [Catalog Sync Script](scripts/sync-catalog.mjs): Zero-dependency Node.js script refreshing the model catalog directly from https://veselo.ai/v1/models.
+- Official MCP Registry listing: https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.veselo/mcp
+- Glama MCP Connector listing: https://glama.ai/mcp/connectors/ai.veselo/mcp

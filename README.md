@@ -3,6 +3,7 @@
 [![Website](https://img.shields.io/badge/Сайт-veselo.ai-111827?style=flat-square)](https://veselo.ai)
 [![API](https://img.shields.io/badge/API-205%20моделей-2563eb?style=flat-square)](https://veselo.ai/models)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/connect)
+[![Glama MCP](https://glama.ai/mcp/connectors/ai.veselo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veselo/mcp)
 [![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
@@ -115,6 +116,19 @@ claude
 ### 4. Подключение MCP-сервера без API-ключа (OAuth 2.1)
 
 Добавь URL **`https://veselo.ai/mcp`** в Claude, ChatGPT, Cursor, VS Code или Claude Code (готовые кнопки в один клик — на [veselo.ai/connect](https://veselo.ai/connect)), войди на `veselo.ai` и нажми «Разрешить».
+
+Карточка сервера также доступна в [официальном реестре MCP (`ai.veselo/mcp`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.veselo/mcp) и в [каталоге Glama](https://glama.ai/mcp/connectors/ai.veselo/mcp), где можно посмотреть список всех 13 инструментов, оценку качества и протестировать сервер через [MCP Inspector](https://glama.ai/mcp/inspector).
+
+---
+
+## Практические рецепты (Cookbooks) и CLI
+
+- **Cookbooks ([`cookbooks/`](cookbooks/README.md)):**
+  - [RAG на русском: Cohere Embed v4 + Rerank v5 + DeepSeek V4.1](cookbooks/01-rag-russian-cohere.md)
+  - [Голосовой Telegram-бот (STT → LLM → TTS на одном ключе)](cookbooks/02-telegram-bot-tts-stt.md)
+  - [Внедрение LLM API в компании по 152-ФЗ: обезличивание ПДн + ZDR + безнал без НДС](cookbooks/03-152fz-zdr-b2b-architecture.md)
+  - [Конвейер карточек и видеообложек для WB и Ozon](cookbooks/04-wb-ozon-product-pipeline.md)
+- **CLI-утилита ([`packages/veselo-cli/`](packages/veselo-cli/README.md)):** живой список моделей в ₽, проверка баланса и генерация конфигов Claude Code / MCP / OpenClaw одной командой `node packages/veselo-cli/bin/veselo.mjs help`.
 
 ---
 

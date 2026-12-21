@@ -1,0 +1,40 @@
+{
+  "name": "veselo-ai",
+  "version": "1.0.0",
+  "description": "CLI-мастер настройки API Весело (veselo.ai) и MCP-сервера для Claude Code, Cursor, Cline, Roo Code и OpenClaw — 205 ИИ-моделей за рубли без VPN",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://veselo.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KOLAYDER69/veselo-ai.git",
+    "directory": "packages/veselo-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/KOLAYDER69/veselo-ai/issues"
+  },
+  "bin": {
+    "veselo-ai": "./bin/veselo.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "keywords": [
+    "veselo",
+    "veselo-ai",
+    "ai-api",
+    "llm-api",
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "deepseek",
+    "kimi",
+    "glm",
+    "openai-compatible"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
