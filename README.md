@@ -5,6 +5,7 @@
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/connect)
 [![Glama MCP](https://glama.ai/mcp/connectors/ai.veselo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veselo/mcp)
 [![npm](https://img.shields.io/npm/v/veselo-ai?style=flat-square&logo=npm)](https://www.npmjs.com/package/veselo-ai)
+[![JSR](https://jsr.io/badges/@veselo/client)](https://jsr.io/@veselo/client)
 [![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
