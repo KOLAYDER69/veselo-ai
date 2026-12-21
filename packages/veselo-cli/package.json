@@ -7,14 +7,14 @@
   "homepage": "https://veselo.ai",
   "repository": {
     "type": "git",
-    "url": "https://github.com/KOLAYDER69/veselo-ai.git",
+    "url": "git+https://github.com/KOLAYDER69/veselo-ai.git",
     "directory": "packages/veselo-cli"
   },
   "bugs": {
     "url": "https://github.com/KOLAYDER69/veselo-ai/issues"
   },
   "bin": {
-    "veselo-ai": "./bin/veselo.mjs"
+    "veselo-ai": "bin/veselo.mjs"
   },
   "files": [
     "bin/",
