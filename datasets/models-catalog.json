@@ -1,0 +1,4799 @@
+[
+  {
+    "id": "deepseek/deepseek-v4.1-flash",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 1.61,
+      "output_per_1m": 10.3,
+      "cached_input_per_1m": 0.23
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/minimax-m3.1-flash",
+    "type": "text",
+    "name": "MiniMax M3.1 Flash",
+    "vendor": "MiniMax",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 2.29,
+      "output_per_1m": 9.15,
+      "cached_input_per_1m": 0.23
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 4.58,
+      "output_per_1m": 13.73,
+      "cached_input_per_1m": 0.35
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b",
+    "type": "text",
+    "name": "Qwen4 35B A3B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 4.58,
+      "output_per_1m": 16.02,
+      "cached_input_per_1m": 0.81
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "tencent/hy-mt2-lite",
+    "type": "text",
+    "name": "Hy-MT2 Lite",
+    "vendor": "Tencent (Hunyuan)",
+    "context_length": 8000,
+    "pricing_rub": {
+      "input_per_1m": 5.04,
+      "output_per_1m": 20.25
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b-uncensored",
+    "type": "text",
+    "name": "Qwen4 35B A3B без цензуры",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 6.04,
+      "output_per_1m": 19.31,
+      "cached_input_per_1m": 0.91
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.7-flashx",
+    "type": "text",
+    "name": "GLM-4.7 FlashX",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 8.01,
+      "output_per_1m": 45.75,
+      "cached_input_per_1m": 1.15
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4-air",
+    "type": "text",
+    "name": "GLM-4 Air",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 8.17,
+      "output_per_1m": 8.17
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "tencent/hy-mt2-plus",
+    "type": "text",
+    "name": "Hy-MT2 Plus",
+    "vendor": "Tencent (Hunyuan)",
+    "context_length": 8000,
+    "pricing_rub": {
+      "input_per_1m": 8.47,
+      "output_per_1m": 33.75
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "tencent/hy-mt2-pro",
+    "type": "text",
+    "name": "Hy-MT2 Pro",
+    "vendor": "Tencent (Hunyuan)",
+    "context_length": 8000,
+    "pricing_rub": {
+      "input_per_1m": 8.47,
+      "output_per_1m": 33.75
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "mistralai/mistral-small-2503",
+    "type": "text",
+    "name": "Mistral Small 3.1",
+    "vendor": "Mistral AI",
+    "context_length": 131072,
+    "pricing_rub": {
+      "input_per_1m": 11.44,
+      "output_per_1m": 34.32
+    },
+    "capabilities": [
+      "json_mode",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-flash",
+    "type": "text",
+    "name": "Qwen3.5 Flash",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 11.44,
+      "output_per_1m": 45.75,
+      "cached_input_per_1m": 1.15,
+      "cache_write_per_1m": 14.3
+    },
+    "capabilities": [
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1214 без цензуры",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 13.28,
+      "output_per_1m": 45.86,
+      "cached_input_per_1m": 2.3
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "structured_outputs",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-uncensored",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1214 без цензуры (авто)",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 13.28,
+      "output_per_1m": 45.86,
+      "cached_input_per_1m": 2.3
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "structured_outputs",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-uncensored-express",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1214 Express без цензуры",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 13.73,
+      "output_per_1m": 51.47,
+      "cached_input_per_1m": 2.86
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "uncensored",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.3-flash-uncensored",
+    "type": "text",
+    "name": "GLM 5.3 Flash без цензуры",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 14.48,
+      "output_per_1m": 60.34,
+      "cached_input_per_1m": 3.02
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "structured_outputs",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "tencent/hy3",
+    "type": "text",
+    "name": "Tencent Hy3",
+    "vendor": "Tencent (Hunyuan)",
+    "context_length": 256000,
+    "pricing_rub": {
+      "input_per_1m": 15.1,
+      "output_per_1m": 60.39,
+      "cached_input_per_1m": 3.78
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4-long",
+    "type": "text",
+    "name": "GLM-4 Long",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 16.34,
+      "output_per_1m": 16.34
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.3-flash",
+    "type": "text",
+    "name": "GLM-5.3 Flash",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 17.16,
+      "output_per_1m": 57.19,
+      "cached_input_per_1m": 3.44
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/dola-seed-sc",
+    "type": "text",
+    "name": "Dola Seed SC",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 22.88,
+      "output_per_1m": 91.5,
+      "cached_input_per_1m": 4.58,
+      "tiers": [
+        {
+          "above_tokens": 32000,
+          "input_per_1m": 45.75,
+          "output_per_1m": 183,
+          "cached_input_per_1m": 4.58
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt_cache",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "type": "text",
+    "name": "Llama 4 Scout",
+    "vendor": "Meta Llama",
+    "context_length": 10000000,
+    "pricing_rub": {
+      "input_per_1m": 22.88,
+      "output_per_1m": 89.22
+    },
+    "capabilities": [
+      "long_context_1m",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4-1-fast-non-reasoning",
+    "type": "text",
+    "name": "Grok 4.1 Fast без рассуждений",
+    "vendor": "xAI (Grok)",
+    "context_length": 2000000,
+    "pricing_rub": {
+      "input_per_1m": 22.88,
+      "output_per_1m": 57.19
+    },
+    "capabilities": [
+      "long_context_1m",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4-1-fast-reasoning",
+    "type": "text",
+    "name": "Grok 4.1 Fast",
+    "vendor": "xAI (Grok)",
+    "context_length": 2000000,
+    "pricing_rub": {
+      "input_per_1m": 22.88,
+      "output_per_1m": 57.19
+    },
+    "capabilities": [
+      "long_context_1m",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.5-air",
+    "type": "text",
+    "name": "GLM-4.5 Air",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 128000,
+    "pricing_rub": {
+      "input_per_1m": 22.88,
+      "output_per_1m": 125.82,
+      "cached_input_per_1m": 3.44
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.8-27b-uncensored",
+    "type": "text",
+    "name": "Qwen3.8 27B без цензуры",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 524288,
+    "pricing_rub": {
+      "input_per_1m": 25.34,
+      "output_per_1m": 177.38,
+      "cached_input_per_1m": 22.81
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
+    "type": "text",
+    "name": "Llama 4 Maverick",
+    "vendor": "Meta Llama",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 28.6,
+      "output_per_1m": 114.38
+    },
+    "capabilities": [
+      "long_context_1m",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro",
+    "type": "text",
+    "name": "Kimi K3.1 Pro",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 28.6,
+      "output_per_1m": 285.94,
+      "cached_input_per_1m": 17.16
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-35b-a3b",
+    "type": "text",
+    "name": "Qwen3.5 35B-A3B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 28.6,
+      "output_per_1m": 228.75
+    },
+    "capabilities": [
+      "json_mode",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.6-flash",
+    "type": "text",
+    "name": "Qwen3.6 Flash",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 28.6,
+      "output_per_1m": 171.56,
+      "cached_input_per_1m": 2.86,
+      "cache_write_per_1m": 35.75,
+      "tiers": [
+        {
+          "above_tokens": 256000,
+          "input_per_1m": 114.38,
+          "output_per_1m": 457.5,
+          "cached_input_per_1m": 11.44
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash",
+    "type": "text",
+    "name": "DeepSeek V4 Flash",
+    "vendor": "DeepSeek",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 34.32,
+      "output_per_1m": 137.25,
+      "cached_input_per_1m": 0.69
+    },
+    "capabilities": [
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash-vision-exp",
+    "type": "text",
+    "name": "DeepSeek V4 Flash Vision Exp",
+    "vendor": "DeepSeek",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 34.32,
+      "output_per_1m": 137.25,
+      "cached_input_per_1m": 0.69
+    },
+    "capabilities": [
+      "long_context_1m",
+      "prompt_cache",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/minimax-m2.7",
+    "type": "text",
+    "name": "MiniMax M2.7",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 34.32,
+      "output_per_1m": 137.25,
+      "cached_input_per_1m": 6.87,
+      "cache_write_per_1m": 42.89
+    },
+    "capabilities": [
+      "prompt_cache",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-27b",
+    "type": "text",
+    "name": "Qwen3.5 27B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 34.32,
+      "output_per_1m": 274.5
+    },
+    "capabilities": [
+      "json_mode",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1017-uncensored",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1017 без цензуры",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 36.2,
+      "output_per_1m": 144.8,
+      "cached_input_per_1m": 3.62
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "structured_outputs",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.3-flashx",
+    "type": "text",
+    "name": "GLM-5.3 FlashX",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 42.32,
+      "output_per_1m": 142.97,
+      "cached_input_per_1m": 8.58
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.6-35b-a3b",
+    "type": "text",
+    "name": "Qwen3.6 35B-A3B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 42.89,
+      "output_per_1m": 257.34
+    },
+    "capabilities": [
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "mistralai/mistral-medium-2505",
+    "type": "text",
+    "name": "Mistral Medium 3",
+    "vendor": "Mistral AI",
+    "context_length": 131072,
+    "pricing_rub": {
+      "input_per_1m": 45.75,
+      "output_per_1m": 137.25
+    },
+    "capabilities": [
+      "json_mode",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-122b-a10b",
+    "type": "text",
+    "name": "Qwen3.5 122B-A10B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 45.75,
+      "output_per_1m": 366
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-plus",
+    "type": "text",
+    "name": "Qwen3.5 Plus",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 45.75,
+      "output_per_1m": 274.5,
+      "cached_input_per_1m": 4.58,
+      "cache_write_per_1m": 57.19,
+      "tiers": [
+        {
+          "above_tokens": 256000,
+          "input_per_1m": 57.19,
+          "output_per_1m": 343.12,
+          "cached_input_per_1m": 5.72
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4-flash-0731",
+    "type": "text",
+    "name": "DeepSeek V4 Flash 0731",
+    "vendor": "DeepSeek",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 50.33,
+      "output_per_1m": 150.98,
+      "cached_input_per_1m": 5.04
+    },
+    "capabilities": [
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "mistralai/mistral-large-3",
+    "type": "text",
+    "name": "Mistral Large 3",
+    "vendor": "Mistral AI",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 57.19,
+      "output_per_1m": 171.56,
+      "cached_input_per_1m": 5.72
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.6-plus",
+    "type": "text",
+    "name": "Qwen3.6 Plus",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 57.19,
+      "output_per_1m": 343.12,
+      "cached_input_per_1m": 5.72,
+      "cache_write_per_1m": 71.49,
+      "tiers": [
+        {
+          "above_tokens": 256000,
+          "input_per_1m": 228.75,
+          "output_per_1m": 686.24,
+          "cached_input_per_1m": 22.88
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4v-plus",
+    "type": "text",
+    "name": "GLM-4V Plus",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 65.36,
+      "output_per_1m": 65.36
+    },
+    "capabilities": [
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/minimax-m3",
+    "type": "text",
+    "name": "MiniMax M3",
+    "vendor": "MiniMax",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 274.5,
+      "cached_input_per_1m": 13.73,
+      "tiers": [
+        {
+          "above_tokens": 512000,
+          "input_per_1m": 137.25,
+          "output_per_1m": 549,
+          "cached_input_per_1m": 27.45
+        }
+      ]
+    },
+    "capabilities": [
+      "long_context_1m",
+      "prompt_cache",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k2.5",
+    "type": "text",
+    "name": "Kimi K2.5",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 343.12,
+      "cached_input_per_1m": 11.44
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.5-397b-a17b",
+    "type": "text",
+    "name": "Qwen3.5 397B-A17B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 411.75
+    },
+    "capabilities": [
+      "json_mode",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.6-27b",
+    "type": "text",
+    "name": "Qwen3.6 27B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 68.63
+    },
+    "capabilities": [
+      "json_mode",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.5",
+    "type": "text",
+    "name": "GLM-4.5",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 128000,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 251.63,
+      "cached_input_per_1m": 12.59
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.6",
+    "type": "text",
+    "name": "GLM-4.6",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 251.63,
+      "cached_input_per_1m": 12.59
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.7",
+    "type": "text",
+    "name": "GLM-4.7",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 68.63,
+      "output_per_1m": 251.63,
+      "cached_input_per_1m": 12.59
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-express",
+    "type": "text",
+    "name": "DeepSeek V4.1 Flash 1214 Express",
+    "vendor": "DeepSeek",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 78.2,
+      "output_per_1m": 312.77,
+      "cached_input_per_1m": 1.57
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "mistralai/mistral-large-4",
+    "type": "text",
+    "name": "Mistral Large 4",
+    "vendor": "Mistral AI",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 80.07,
+      "output_per_1m": 240.19,
+      "cached_input_per_1m": 8.01
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "type": "text",
+    "name": "Llama 3.3 70B",
+    "vendor": "Meta Llama",
+    "context_length": 128000,
+    "pricing_rub": {
+      "input_per_1m": 81.21,
+      "output_per_1m": 81.21
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4-plus",
+    "type": "text",
+    "name": "GLM-4 Plus",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 81.7,
+      "output_per_1m": 81.7
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-3-turbo",
+    "type": "text",
+    "name": "GLM-3 Turbo",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 81.71,
+      "output_per_1m": 81.71
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "tencent/hy4-preview",
+    "type": "text",
+    "name": "Tencent Hy4 Preview",
+    "vendor": "Tencent (Hunyuan)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 95.39,
+      "output_per_1m": 286.05,
+      "cached_input_per_1m": 4.81
+    },
+    "capabilities": [
+      "long_context_1m",
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k2.6",
+    "type": "text",
+    "name": "Kimi K2.6",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 108.66,
+      "output_per_1m": 457.5,
+      "cached_input_per_1m": 18.3
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k2.7-code",
+    "type": "text",
+    "name": "Kimi K2.7 Code",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 108.66,
+      "output_per_1m": 457.5,
+      "cached_input_per_1m": 21.74
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/ergo-1.0",
+    "type": "text",
+    "name": "Amazon Ergo 1.0",
+    "vendor": "Amazon",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 114.38,
+      "output_per_1m": 343.12,
+      "cached_input_per_1m": 4.58
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro-fast",
+    "type": "text",
+    "name": "Kimi K3.1 Pro Fast",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 114.38,
+      "output_per_1m": 514.68,
+      "cached_input_per_1m": 17.16
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5",
+    "type": "text",
+    "name": "GLM-5",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 114.38,
+      "output_per_1m": 366,
+      "cached_input_per_1m": 22.88
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.3-uncensored",
+    "type": "text",
+    "name": "GLM 5.3 без цензуры",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 120.67,
+      "output_per_1m": 241.33,
+      "cached_input_per_1m": 18.1
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "structured_outputs",
+      "tools",
+      "uncensored",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.5-airx",
+    "type": "text",
+    "name": "GLM-4.5 AirX",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 125.82,
+      "output_per_1m": 514.68,
+      "cached_input_per_1m": 25.17
+    },
+    "capabilities": [
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/ergo-uncensored",
+    "type": "text",
+    "name": "Ergo без цензуры",
+    "vendor": "Amazon",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 132.74,
+      "output_per_1m": 401.82,
+      "cached_input_per_1m": 39.82
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "uncensored",
+      "web_search"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5-turbo",
+    "type": "text",
+    "name": "GLM-5 Turbo",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 137.25,
+      "output_per_1m": 457.5,
+      "cached_input_per_1m": 27.45
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5v-turbo",
+    "type": "text",
+    "name": "GLM-5V Turbo",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 137.25,
+      "output_per_1m": 457.5,
+      "cached_input_per_1m": 27.45
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4.20-0309-non-reasoning",
+    "type": "text",
+    "name": "Grok 4.20 без рассуждений",
+    "vendor": "xAI (Grok)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 142.97,
+      "output_per_1m": 285.94,
+      "cached_input_per_1m": 22.88,
+      "tiers": [
+        {
+          "above_tokens": 200000,
+          "input_per_1m": 285.94,
+          "output_per_1m": 571.87,
+          "cached_input_per_1m": 45.75
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4.20-0309-reasoning",
+    "type": "text",
+    "name": "Grok 4.20 Reasoning",
+    "vendor": "xAI (Grok)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 142.97,
+      "output_per_1m": 285.94,
+      "cached_input_per_1m": 22.88,
+      "tiers": [
+        {
+          "above_tokens": 200000,
+          "input_per_1m": 285.94,
+          "output_per_1m": 571.87,
+          "cached_input_per_1m": 45.75
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4.3",
+    "type": "text",
+    "name": "Grok 4.3",
+    "vendor": "xAI (Grok)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 142.97,
+      "output_per_1m": 285.94,
+      "cached_input_per_1m": 22.88,
+      "tiers": [
+        {
+          "above_tokens": 200000,
+          "input_per_1m": 285.94,
+          "output_per_1m": 571.87,
+          "cached_input_per_1m": 45.75
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4-pro-0813",
+    "type": "text",
+    "name": "DeepSeek V4 Pro 0813",
+    "vendor": "DeepSeek",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 150.98,
+      "output_per_1m": 452.92,
+      "cached_input_per_1m": 5.04
+    },
+    "capabilities": [
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.1",
+    "type": "text",
+    "name": "GLM-5.1",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 200000,
+    "pricing_rub": {
+      "input_per_1m": 160.13,
+      "output_per_1m": 503.25,
+      "cached_input_per_1m": 29.74
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.2",
+    "type": "text",
+    "name": "GLM-5.2",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 160.13,
+      "output_per_1m": 503.25,
+      "cached_input_per_1m": 29.74
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.3",
+    "type": "text",
+    "name": "GLM-5.3",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 160.13,
+      "output_per_1m": 503.25,
+      "cached_input_per_1m": 29.74
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-5.4",
+    "type": "text",
+    "name": "GLM-5.4",
+    "vendor": "Z.ai (GLM)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 160.13,
+      "output_per_1m": 503.25,
+      "cached_input_per_1m": 29.74
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4-airx",
+    "type": "text",
+    "name": "GLM-4 AirX",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 163.4,
+      "output_per_1m": 163.4
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k3.1-pro-uncensored",
+    "type": "text",
+    "name": "Kimi K3.1 Pro без цензуры",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 1048576,
+    "pricing_rub": {
+      "input_per_1m": 168.93,
+      "output_per_1m": 337.86,
+      "cached_input_per_1m": 16.9
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "uncensored",
+      "vision",
+      "web_search",
+      "zdr"
+    ],
+    "zdr": true,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "mistralai/mistral-medium-3.5",
+    "type": "text",
+    "name": "Mistral Medium 3.5",
+    "vendor": "Mistral AI",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 171.56,
+      "output_per_1m": 514.68
+    },
+    "capabilities": [
+      "json_mode",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepseek/deepseek-v4-pro",
+    "type": "text",
+    "name": "DeepSeek V4 Pro",
+    "vendor": "DeepSeek",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 199.01,
+      "output_per_1m": 398.02,
+      "cached_input_per_1m": 1.66
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k2.7-code-highspeed",
+    "type": "text",
+    "name": "Kimi K2.7 Code Highspeed",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 262144,
+    "pricing_rub": {
+      "input_per_1m": 217.31,
+      "output_per_1m": 914.99,
+      "cached_input_per_1m": 43.47
+    },
+    "capabilities": [
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.8-max",
+    "type": "text",
+    "name": "Qwen3.8 Max",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 228.75,
+      "output_per_1m": 686.24,
+      "cached_input_per_1m": 19.45,
+      "cache_write_per_1m": 285.94
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4.6",
+    "type": "text",
+    "name": "Grok 4.6",
+    "vendor": "xAI (Grok)",
+    "context_length": 500000,
+    "pricing_rub": {
+      "input_per_1m": 228.75,
+      "output_per_1m": 686.24,
+      "cached_input_per_1m": 57.19,
+      "tiers": [
+        {
+          "above_tokens": 200000,
+          "input_per_1m": 457.5,
+          "output_per_1m": 1372.48,
+          "cached_input_per_1m": 114.38
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-4.7",
+    "type": "text",
+    "name": "Grok 4.7",
+    "vendor": "xAI (Grok)",
+    "context_length": 500000,
+    "pricing_rub": {
+      "input_per_1m": 228.75,
+      "output_per_1m": 686.24,
+      "cached_input_per_1m": 57.19,
+      "tiers": [
+        {
+          "above_tokens": 200000,
+          "input_per_1m": 457.5,
+          "output_per_1m": 1372.48,
+          "cached_input_per_1m": 114.38
+        }
+      ]
+    },
+    "capabilities": [
+      "json_mode",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4.5-x",
+    "type": "text",
+    "name": "GLM-4.5 X",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 251.63,
+      "output_per_1m": 1017.93,
+      "cached_input_per_1m": 51.47
+    },
+    "capabilities": [
+      "prompt_cache"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/command-a-03-2025",
+    "type": "text",
+    "name": "Command A",
+    "vendor": "Cohere",
+    "context_length": 256000,
+    "pricing_rub": {
+      "input_per_1m": 285.94,
+      "output_per_1m": 1143.74
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3.7-max",
+    "type": "text",
+    "name": "Qwen3.7 Max",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 285.94,
+      "output_per_1m": 857.8,
+      "cached_input_per_1m": 28.6,
+      "cache_write_per_1m": 357.42
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "moonshotai/kimi-k3",
+    "type": "text",
+    "name": "Kimi K3",
+    "vendor": "Moonshot AI (Kimi)",
+    "context_length": 1000000,
+    "pricing_rub": {
+      "input_per_1m": 343.12,
+      "output_per_1m": 1715.6,
+      "cached_input_per_1m": 34.32
+    },
+    "capabilities": [
+      "json_mode",
+      "long_context_1m",
+      "prompt_cache",
+      "reasoning",
+      "tools",
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4v",
+    "type": "text",
+    "name": "GLM-4V",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 816.96,
+      "output_per_1m": 816.96
+    },
+    "capabilities": [
+      "vision"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "z-ai/glm-4",
+    "type": "text",
+    "name": "GLM-4",
+    "vendor": "Z.ai (GLM)",
+    "context_length": null,
+    "pricing_rub": {
+      "input_per_1m": 1633.94,
+      "output_per_1m": 1633.94
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/polly-standard",
+    "type": "tts",
+    "name": "Amazon Polly Standard",
+    "vendor": "Amazon",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 0.49
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "hexgrad/kokoro-82m",
+    "type": "tts",
+    "name": "Kokoro 82M",
+    "vendor": "Hexgrad",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.21
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "soniox/tts-rt-v2",
+    "type": "tts",
+    "name": "Soniox TTS v2",
+    "vendor": "Soniox",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.71
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/aura",
+    "type": "tts",
+    "name": "Deepgram Aura",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.81
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "inworld/inworld-tts-2-flash",
+    "type": "tts",
+    "name": "Inworld TTS-2 Flash",
+    "vendor": "Inworld AI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.81
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/tts-1",
+    "type": "tts",
+    "name": "OpenAI TTS-1",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.81
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-tts",
+    "type": "tts",
+    "name": "Grok TTS",
+    "vendor": "xAI (Grok)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.81
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/polly-neural",
+    "type": "tts",
+    "name": "Amazon Polly Neural",
+    "vendor": "Amazon",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.94
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "sprag/chorus",
+    "type": "tts",
+    "name": "Sprag Chorus",
+    "vendor": "Sprag",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 1.96
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "inworld/inworld-tts-2",
+    "type": "tts",
+    "name": "Inworld TTS-2",
+    "vendor": "Inworld AI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.02
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/polly-generative",
+    "type": "tts",
+    "name": "Amazon Polly Generative",
+    "vendor": "Amazon",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/aura-2",
+    "type": "tts",
+    "name": "Deepgram Aura-2",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/s1",
+    "type": "tts",
+    "name": "Fish Audio S1",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/s2-pro",
+    "type": "tts",
+    "name": "Fish Audio S2 Pro",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/s2.1-pro",
+    "type": "tts",
+    "name": "Fish Audio S2.1 Pro",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/s3-pro",
+    "type": "tts",
+    "name": "Fish Audio S3 Pro",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/tts-1-hd",
+    "type": "tts",
+    "name": "OpenAI TTS-1 HD",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 3.62
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cartesia/sonic-3",
+    "type": "tts",
+    "name": "Cartesia Sonic 3",
+    "vendor": "Cartesia",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 4.52
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cartesia/sonic-3.5",
+    "type": "tts",
+    "name": "Cartesia Sonic 3.5",
+    "vendor": "Cartesia",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 4.52
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cartesia/sonic-3.6",
+    "type": "tts",
+    "name": "Cartesia Sonic 3.6",
+    "vendor": "Cartesia",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 4.52
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-v4-turbo",
+    "type": "tts",
+    "name": "Eleven v4 Turbo",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 4.83
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-flash-v2",
+    "type": "tts",
+    "name": "Eleven Flash v2",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 6.04
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-flash-v2.5",
+    "type": "tts",
+    "name": "Eleven Flash v2.5",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 6.04
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-turbo-v2",
+    "type": "tts",
+    "name": "Eleven Turbo v2",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 6.04
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-turbo-v2.5",
+    "type": "tts",
+    "name": "Eleven Turbo v2.5",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 6.04
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-01-turbo",
+    "type": "tts",
+    "name": "MiniMax Speech-01 Turbo",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 7.24
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-02-turbo",
+    "type": "tts",
+    "name": "MiniMax Speech-02 Turbo",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 7.24
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-2.6-turbo",
+    "type": "tts",
+    "name": "MiniMax Speech 2.6 Turbo",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 7.24
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-2.8-turbo",
+    "type": "tts",
+    "name": "MiniMax Speech 2.8 Turbo",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 7.24
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-v4",
+    "type": "tts",
+    "name": "Eleven v4",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 9.66
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seed-audio-1.5",
+    "type": "tts",
+    "name": "Seed Audio 1.5",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "3000": 161
+      },
+      "per_speech_seconds": {
+        "5": 10,
+        "10": 10,
+        "30": 21,
+        "60": 32,
+        "120": 53,
+        "360": 161
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seed-tts-3.0",
+    "type": "tts",
+    "name": "Seed TTS 3.0",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 21,
+        "5000": 43,
+        "10000": 86
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-2.5-flash-tts",
+    "type": "tts",
+    "name": "Gemini 2.5 Flash TTS",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 10,
+        "3000": 21,
+        "5000": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-2.5-pro-tts",
+    "type": "tts",
+    "name": "Gemini 2.5 Pro TTS",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 21,
+        "3000": 32,
+        "5000": 43
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-3.1-flash-tts",
+    "type": "tts",
+    "name": "Gemini 3.1 Flash TTS",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 21,
+        "3000": 32,
+        "5000": 43
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-3.8-flash-lite-tts",
+    "type": "tts",
+    "name": "Gemini 3.8 Flash Lite TTS",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 10,
+        "3000": 10,
+        "5000": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-3.8-flash-tts",
+    "type": "tts",
+    "name": "Gemini 3.8 Flash TTS",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_speech": {
+        "1000": 10,
+        "2000": 10,
+        "3000": 21,
+        "5000": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/polly-long-form",
+    "type": "tts",
+    "name": "Amazon Polly Long-Form",
+    "vendor": "Amazon",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-multilingual-v2",
+    "type": "tts",
+    "name": "Eleven Multilingual v2",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/eleven-v3",
+    "type": "tts",
+    "name": "Eleven v3",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/drama-3",
+    "type": "tts",
+    "name": "Fish Audio Drama 3",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-01-hd",
+    "type": "tts",
+    "name": "MiniMax Speech-01 HD",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-02-hd",
+    "type": "tts",
+    "name": "MiniMax Speech-02 HD",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-2.6-hd",
+    "type": "tts",
+    "name": "MiniMax Speech 2.6 HD",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/speech-2.8-hd",
+    "type": "tts",
+    "name": "MiniMax Speech 2.8 HD",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_1k_chars": 12.07
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/happywan",
+    "type": "video",
+    "name": "HappyWan",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "2": 21,
+          "3": 32,
+          "4": 32,
+          "5": 43,
+          "6": 43,
+          "7": 53,
+          "8": 64,
+          "9": 64,
+          "10": 75,
+          "11": 86,
+          "12": 86,
+          "13": 97,
+          "14": 107,
+          "15": 107,
+          "16": 118,
+          "17": 129,
+          "18": 129,
+          "19": 140,
+          "20": 140,
+          "21": 151,
+          "22": 161,
+          "23": 161,
+          "24": 172,
+          "25": 183,
+          "26": 183,
+          "27": 194,
+          "28": 205,
+          "29": 205,
+          "30": 215,
+          "31": 226,
+          "32": 226,
+          "33": 237,
+          "34": 248,
+          "35": 248,
+          "36": 259,
+          "37": 259,
+          "38": 269,
+          "39": 280,
+          "40": 280,
+          "41": 291,
+          "42": 302,
+          "43": 302,
+          "44": 313,
+          "45": 323
+        },
+        "720p": {
+          "2": 32,
+          "3": 43,
+          "4": 64,
+          "5": 75,
+          "6": 86,
+          "7": 107,
+          "8": 118,
+          "9": 129,
+          "10": 140,
+          "11": 161,
+          "12": 172,
+          "13": 183,
+          "14": 205,
+          "15": 215,
+          "16": 226,
+          "17": 248,
+          "18": 259,
+          "19": 269,
+          "20": 280,
+          "21": 302,
+          "22": 313,
+          "23": 323,
+          "24": 345,
+          "25": 356,
+          "26": 367,
+          "27": 377,
+          "28": 399,
+          "29": 410,
+          "30": 421,
+          "31": 442,
+          "32": 453,
+          "33": 464,
+          "34": 475,
+          "35": 496,
+          "36": 507,
+          "37": 518,
+          "38": 539,
+          "39": 550,
+          "40": 561,
+          "41": 572,
+          "42": 593,
+          "43": 604,
+          "44": 615,
+          "45": 637
+        },
+        "1080p": {
+          "2": 64,
+          "3": 86,
+          "4": 118,
+          "5": 140,
+          "6": 172,
+          "7": 205,
+          "8": 226,
+          "9": 259,
+          "10": 280,
+          "11": 313,
+          "12": 345,
+          "13": 367,
+          "14": 399,
+          "15": 421,
+          "16": 453,
+          "17": 475,
+          "18": 507,
+          "19": 539,
+          "20": 561,
+          "21": 593,
+          "22": 615,
+          "23": 647,
+          "24": 669,
+          "25": 701,
+          "26": 734,
+          "27": 755,
+          "28": 788,
+          "29": 809,
+          "30": 842,
+          "31": 874,
+          "32": 896,
+          "33": 928,
+          "34": 950,
+          "35": 982,
+          "36": 1004,
+          "37": 1036,
+          "38": 1069,
+          "39": 1090,
+          "40": 1123,
+          "41": 1144,
+          "42": 1177,
+          "43": 1198,
+          "44": 1231,
+          "45": 1263
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "meta/muse-video-2",
+    "type": "video",
+    "name": "Muse Video 2",
+    "vendor": "Meta",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "4": 21,
+          "5": 21,
+          "6": 21,
+          "7": 21,
+          "8": 21,
+          "9": 21,
+          "10": 32,
+          "11": 32,
+          "12": 32,
+          "13": 32,
+          "14": 32,
+          "15": 43,
+          "16": 43,
+          "17": 43,
+          "18": 43,
+          "19": 43,
+          "20": 43,
+          "21": 53,
+          "22": 53,
+          "23": 53,
+          "24": 53,
+          "25": 53,
+          "26": 64,
+          "27": 64,
+          "28": 64,
+          "29": 64,
+          "30": 64
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.0-mini",
+    "type": "video",
+    "name": "Seedance 2.0 Mini",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 32,
+          "6": 43,
+          "7": 53,
+          "8": 53,
+          "9": 64,
+          "10": 64,
+          "11": 75,
+          "12": 75,
+          "13": 86,
+          "14": 86,
+          "15": 97
+        },
+        "720p": {
+          "5": 75,
+          "6": 86,
+          "7": 97,
+          "8": 107,
+          "9": 129,
+          "10": 140,
+          "11": 151,
+          "12": 161,
+          "13": 172,
+          "14": 194,
+          "15": 205
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-4.5-preview",
+    "type": "video",
+    "name": "Kling 4.5 Preview",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "3": 32,
+          "4": 43,
+          "5": 53,
+          "6": 53,
+          "7": 64,
+          "8": 75,
+          "9": 86,
+          "10": 86,
+          "11": 97,
+          "12": 107,
+          "13": 118,
+          "14": 129,
+          "15": 129,
+          "16": 140,
+          "17": 151,
+          "18": 161,
+          "19": 172,
+          "20": 172,
+          "21": 183,
+          "22": 194,
+          "23": 205,
+          "24": 215,
+          "25": 215,
+          "26": 226,
+          "27": 237,
+          "28": 248,
+          "29": 248,
+          "30": 259,
+          "31": 269,
+          "32": 280,
+          "33": 291,
+          "34": 291,
+          "35": 302,
+          "36": 313,
+          "37": 323,
+          "38": 334,
+          "39": 334,
+          "40": 345,
+          "41": 356,
+          "42": 367,
+          "43": 377,
+          "44": 377,
+          "45": 388
+        },
+        "1080p": {
+          "3": 107,
+          "4": 140,
+          "5": 172,
+          "6": 215,
+          "7": 248,
+          "8": 280,
+          "9": 313,
+          "10": 345,
+          "11": 388,
+          "12": 421,
+          "13": 453,
+          "14": 485,
+          "15": 518,
+          "16": 550,
+          "17": 593,
+          "18": 626,
+          "19": 658,
+          "20": 691,
+          "21": 723,
+          "22": 755,
+          "23": 799,
+          "24": 831,
+          "25": 863,
+          "26": 896,
+          "27": 928,
+          "28": 961,
+          "29": 1004,
+          "30": 1036,
+          "31": 1069,
+          "32": 1101,
+          "33": 1133,
+          "34": 1177,
+          "35": 1209,
+          "36": 1241,
+          "37": 1274,
+          "38": 1306,
+          "39": 1339,
+          "40": 1382,
+          "41": 1414,
+          "42": 1447,
+          "43": 1479,
+          "44": 1511,
+          "45": 1544
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-2.6",
+    "type": "video",
+    "name": "Kling 2.6",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 43,
+          "10": 75
+        },
+        "1080p": {
+          "5": 64,
+          "10": 129
+        }
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/wan-3.0",
+    "type": "video",
+    "name": "Wan 3.0",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 53,
+          "6": 53,
+          "7": 64,
+          "8": 75,
+          "9": 86,
+          "10": 97,
+          "11": 97,
+          "12": 107,
+          "13": 118,
+          "14": 129,
+          "15": 140,
+          "16": 140,
+          "17": 151,
+          "18": 161,
+          "19": 172,
+          "20": 183,
+          "21": 194,
+          "22": 194,
+          "23": 205,
+          "24": 215,
+          "25": 226,
+          "26": 237,
+          "27": 237,
+          "28": 248,
+          "29": 259,
+          "30": 269
+        },
+        "720p": {
+          "5": 97,
+          "6": 107,
+          "7": 129,
+          "8": 140,
+          "9": 161,
+          "10": 183,
+          "11": 194,
+          "12": 215,
+          "13": 237,
+          "14": 248,
+          "15": 269,
+          "16": 280,
+          "17": 302,
+          "18": 323,
+          "19": 334,
+          "20": 356,
+          "21": 367,
+          "22": 388,
+          "23": 410,
+          "24": 421,
+          "25": 442,
+          "26": 453,
+          "27": 475,
+          "28": 496,
+          "29": 507,
+          "30": 529
+        },
+        "1080p": {
+          "5": 183,
+          "6": 215,
+          "7": 248,
+          "8": 280,
+          "9": 323,
+          "10": 356,
+          "11": 388,
+          "12": 421,
+          "13": 453,
+          "14": 496,
+          "15": 529,
+          "16": 561,
+          "17": 593,
+          "18": 637,
+          "19": 669,
+          "20": 701,
+          "21": 734,
+          "22": 777,
+          "23": 809,
+          "24": 842,
+          "25": 874,
+          "26": 907,
+          "27": 950,
+          "28": 982,
+          "29": 1015,
+          "30": 1047
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.0-fast",
+    "type": "video",
+    "name": "Seedance 2.0 Fast",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 53,
+          "6": 64,
+          "7": 75,
+          "8": 86,
+          "9": 97,
+          "10": 107,
+          "11": 107,
+          "12": 118,
+          "13": 129,
+          "14": 140,
+          "15": 151
+        },
+        "720p": {
+          "5": 107,
+          "6": 129,
+          "7": 151,
+          "8": 172,
+          "9": 194,
+          "10": 215,
+          "11": 237,
+          "12": 259,
+          "13": 280,
+          "14": 302,
+          "15": 323
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.5-flash",
+    "type": "video",
+    "name": "Seedance 2.5 Flash",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "4": 53,
+          "5": 64,
+          "6": 75,
+          "7": 86,
+          "8": 107,
+          "9": 118,
+          "10": 129,
+          "11": 140,
+          "12": 151,
+          "13": 161,
+          "14": 172,
+          "15": 183,
+          "16": 194,
+          "17": 215,
+          "18": 226,
+          "19": 237,
+          "20": 248,
+          "21": 259,
+          "22": 269,
+          "23": 280,
+          "24": 291,
+          "25": 302,
+          "26": 323,
+          "27": 334,
+          "28": 345,
+          "29": 356,
+          "30": 367
+        },
+        "720p": {
+          "4": 107,
+          "5": 140,
+          "6": 161,
+          "7": 194,
+          "8": 215,
+          "9": 248,
+          "10": 269,
+          "11": 302,
+          "12": 323,
+          "13": 345,
+          "14": 377,
+          "15": 399,
+          "16": 431,
+          "17": 453,
+          "18": 485,
+          "19": 507,
+          "20": 529,
+          "21": 561,
+          "22": 583,
+          "23": 615,
+          "24": 637,
+          "25": 669,
+          "26": 691,
+          "27": 712,
+          "28": 745,
+          "29": 766,
+          "30": 799
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/wan-3.0-prime",
+    "type": "video",
+    "name": "Wan 3.0 Prime",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 64,
+          "6": 75,
+          "7": 86,
+          "8": 97,
+          "9": 107,
+          "10": 129,
+          "11": 140,
+          "12": 151,
+          "13": 161,
+          "14": 172,
+          "15": 183,
+          "16": 194,
+          "17": 205,
+          "18": 215,
+          "19": 226,
+          "20": 248,
+          "21": 259,
+          "22": 269,
+          "23": 280,
+          "24": 291,
+          "25": 302,
+          "26": 313,
+          "27": 323,
+          "28": 334,
+          "29": 345,
+          "30": 356
+        },
+        "720p": {
+          "5": 129,
+          "6": 151,
+          "7": 172,
+          "8": 205,
+          "9": 226,
+          "10": 248,
+          "11": 269,
+          "12": 302,
+          "13": 323,
+          "14": 345,
+          "15": 367,
+          "16": 399,
+          "17": 421,
+          "18": 442,
+          "19": 464,
+          "20": 496,
+          "21": 518,
+          "22": 539,
+          "23": 561,
+          "24": 593,
+          "25": 615,
+          "26": 637,
+          "27": 669,
+          "28": 691,
+          "29": 712,
+          "30": 734
+        },
+        "1080p": {
+          "5": 248,
+          "6": 302,
+          "7": 345,
+          "8": 399,
+          "9": 442,
+          "10": 496,
+          "11": 539,
+          "12": 593,
+          "13": 637,
+          "14": 691,
+          "15": 734,
+          "16": 788,
+          "17": 831,
+          "18": 885,
+          "19": 928,
+          "20": 982,
+          "21": 1025,
+          "22": 1079,
+          "23": 1123,
+          "24": 1177,
+          "25": 1220,
+          "26": 1274,
+          "27": 1317,
+          "28": 1371,
+          "29": 1414,
+          "30": 1468
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.0",
+    "type": "video",
+    "name": "Seedance 2.0",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 64,
+          "6": 75,
+          "7": 86,
+          "8": 107,
+          "9": 118,
+          "10": 129,
+          "11": 140,
+          "12": 151,
+          "13": 161,
+          "14": 172,
+          "15": 183
+        },
+        "720p": {
+          "5": 140,
+          "6": 161,
+          "7": 194,
+          "8": 215,
+          "9": 248,
+          "10": 269,
+          "11": 302,
+          "12": 323,
+          "13": 345,
+          "14": 377,
+          "15": 399
+        },
+        "1080p": {
+          "5": 334,
+          "6": 399,
+          "7": 464,
+          "8": 529,
+          "9": 593,
+          "10": 658,
+          "11": 723,
+          "12": 788,
+          "13": 853,
+          "14": 917,
+          "15": 982
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "sand-ai/magi-2",
+    "type": "video",
+    "name": "MAGI-2",
+    "vendor": "Sand AI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "1080p": {
+          "4": 64,
+          "5": 75,
+          "6": 86,
+          "7": 107,
+          "8": 118,
+          "9": 129,
+          "10": 140,
+          "11": 161,
+          "12": 172,
+          "13": 183,
+          "14": 205,
+          "15": 215,
+          "16": 226,
+          "17": 248,
+          "18": 259,
+          "19": 269,
+          "20": 280,
+          "21": 302,
+          "22": 313,
+          "23": 323,
+          "24": 345,
+          "25": 356,
+          "26": 367,
+          "27": 377,
+          "28": 399,
+          "29": 410,
+          "30": 421
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.6-flash",
+    "type": "video",
+    "name": "Seedance 2.6 Flash",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "4": 75,
+          "5": 97,
+          "6": 107,
+          "7": 129,
+          "8": 151,
+          "9": 161,
+          "10": 183,
+          "11": 205,
+          "12": 215,
+          "13": 237,
+          "14": 259,
+          "15": 269,
+          "16": 291,
+          "17": 302,
+          "18": 323,
+          "19": 345,
+          "20": 356,
+          "21": 377,
+          "22": 399,
+          "23": 410,
+          "24": 431,
+          "25": 453,
+          "26": 464,
+          "27": 485,
+          "28": 496,
+          "29": 518,
+          "30": 539
+        },
+        "1080p": {
+          "4": 151,
+          "5": 183,
+          "6": 215,
+          "7": 259,
+          "8": 291,
+          "9": 323,
+          "10": 367,
+          "11": 399,
+          "12": 431,
+          "13": 475,
+          "14": 507,
+          "15": 539,
+          "16": 572,
+          "17": 615,
+          "18": 647,
+          "19": 680,
+          "20": 723,
+          "21": 755,
+          "22": 788,
+          "23": 820,
+          "24": 863,
+          "25": 896,
+          "26": 928,
+          "27": 971,
+          "28": 1004,
+          "29": 1036,
+          "30": 1069
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-o1",
+    "type": "video",
+    "name": "Kling O1",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 75,
+          "10": 151
+        },
+        "1080p": {
+          "5": 107,
+          "10": 205
+        }
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/minimax-h3",
+    "type": "video",
+    "name": "MiniMax H3",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "768p": {
+          "5": 75,
+          "6": 86,
+          "7": 107,
+          "8": 118,
+          "9": 129,
+          "10": 140,
+          "11": 161,
+          "12": 172,
+          "13": 183,
+          "14": 205,
+          "15": 215
+        },
+        "2K": {
+          "5": 118,
+          "6": 140,
+          "7": 161,
+          "8": 183,
+          "9": 205,
+          "10": 237,
+          "11": 259,
+          "12": 280,
+          "13": 302,
+          "14": 323,
+          "15": 345
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/wan-3.0-prime-uncensored",
+    "type": "video",
+    "name": "Wan 3.0 Prime Uncensored",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 84,
+          "6": 98,
+          "7": 112,
+          "8": 126,
+          "9": 140,
+          "10": 168,
+          "11": 182,
+          "12": 196,
+          "13": 210,
+          "14": 224,
+          "15": 238,
+          "16": 252,
+          "17": 266,
+          "18": 280,
+          "19": 294,
+          "20": 322,
+          "21": 336,
+          "22": 350,
+          "23": 364,
+          "24": 378,
+          "25": 393,
+          "26": 407,
+          "27": 421,
+          "28": 435,
+          "29": 449,
+          "30": 463
+        },
+        "720p": {
+          "5": 168,
+          "6": 196,
+          "7": 224,
+          "8": 266,
+          "9": 294,
+          "10": 322,
+          "11": 350,
+          "12": 393,
+          "13": 421,
+          "14": 449,
+          "15": 477,
+          "16": 519,
+          "17": 547,
+          "18": 575,
+          "19": 603,
+          "20": 645,
+          "21": 673,
+          "22": 701,
+          "23": 729,
+          "24": 772,
+          "25": 800,
+          "26": 828,
+          "27": 870,
+          "28": 898,
+          "29": 926,
+          "30": 954
+        },
+        "1080p": {
+          "5": 322,
+          "6": 393,
+          "7": 449,
+          "8": 519,
+          "9": 575,
+          "10": 645,
+          "11": 701,
+          "12": 772,
+          "13": 828,
+          "14": 898,
+          "15": 954,
+          "16": 1024,
+          "17": 1080,
+          "18": 1151,
+          "19": 1207,
+          "20": 1277,
+          "21": 1333,
+          "22": 1403,
+          "23": 1460,
+          "24": 1530,
+          "25": 1586,
+          "26": 1656,
+          "27": 1712,
+          "28": 1782,
+          "29": 1839,
+          "30": 1909
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output",
+      "uncensored"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/wan-2.6",
+    "type": "video",
+    "name": "Wan 2.6",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 97,
+          "6": 107,
+          "7": 129,
+          "8": 140,
+          "9": 161,
+          "10": 183
+        },
+        "1080p": {
+          "5": 140,
+          "6": 161,
+          "7": 194,
+          "8": 215,
+          "9": 237,
+          "10": 269
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "alibaba/wan-2.7",
+    "type": "video",
+    "name": "Wan 2.7",
+    "vendor": "Alibaba",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 97,
+          "6": 107,
+          "7": 129,
+          "8": 140,
+          "9": 161,
+          "10": 183,
+          "11": 194,
+          "12": 215,
+          "13": 237,
+          "14": 248,
+          "15": 269
+        },
+        "1080p": {
+          "5": 140,
+          "6": 161,
+          "7": 194,
+          "8": 215,
+          "9": 237,
+          "10": 269,
+          "11": 291,
+          "12": 323,
+          "13": 345,
+          "14": 367,
+          "15": 399
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.5",
+    "type": "video",
+    "name": "Seedance 2.5",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 97,
+          "6": 118,
+          "7": 140,
+          "8": 151,
+          "9": 172,
+          "10": 194,
+          "11": 205,
+          "12": 226,
+          "13": 248,
+          "14": 259,
+          "15": 280,
+          "16": 302,
+          "17": 323,
+          "18": 334,
+          "19": 356,
+          "20": 377,
+          "21": 388,
+          "22": 410,
+          "23": 431,
+          "24": 453,
+          "25": 464,
+          "26": 485,
+          "27": 507,
+          "28": 518,
+          "29": 539,
+          "30": 561
+        },
+        "720p": {
+          "5": 205,
+          "6": 248,
+          "7": 291,
+          "8": 334,
+          "9": 367,
+          "10": 410,
+          "11": 453,
+          "12": 485,
+          "13": 529,
+          "14": 572,
+          "15": 615,
+          "16": 647,
+          "17": 691,
+          "18": 734,
+          "19": 777,
+          "20": 809,
+          "21": 853,
+          "22": 896,
+          "23": 928,
+          "24": 971,
+          "25": 1015,
+          "26": 1058,
+          "27": 1090,
+          "28": 1133,
+          "29": 1177,
+          "30": 1209
+        },
+        "1080p": {
+          "5": 507,
+          "6": 604,
+          "7": 701,
+          "8": 799,
+          "9": 896,
+          "10": 1004,
+          "11": 1101,
+          "12": 1198,
+          "13": 1295,
+          "14": 1393,
+          "15": 1490,
+          "16": 1598,
+          "17": 1695,
+          "18": 1792,
+          "19": 1889,
+          "20": 1987,
+          "21": 2084,
+          "22": 2192,
+          "23": 2289,
+          "24": 2386,
+          "25": 2483,
+          "26": 2581,
+          "27": 2678,
+          "28": 2786,
+          "29": 2883,
+          "30": 2980
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "minimax/minimax-h3-uncensored",
+    "type": "video",
+    "name": "MiniMax H3 Uncensored",
+    "vendor": "MiniMax",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "768p": {
+          "5": 98,
+          "6": 112,
+          "7": 140,
+          "8": 154,
+          "9": 168,
+          "10": 182,
+          "11": 210,
+          "12": 224,
+          "13": 238,
+          "14": 266,
+          "15": 280
+        },
+        "2K": {
+          "5": 154,
+          "6": 182,
+          "7": 210,
+          "8": 238,
+          "9": 266,
+          "10": 308,
+          "11": 336,
+          "12": 364,
+          "13": 393,
+          "14": 421,
+          "15": 449
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output",
+      "uncensored"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-3.0-omni",
+    "type": "video",
+    "name": "Kling 3.0 Omni",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 107,
+          "6": 118,
+          "7": 140,
+          "8": 161,
+          "9": 183,
+          "10": 205,
+          "11": 215,
+          "12": 237,
+          "13": 259,
+          "14": 280,
+          "15": 302
+        },
+        "1080p": {
+          "5": 129,
+          "6": 151,
+          "7": 172,
+          "8": 205,
+          "9": 226,
+          "10": 248,
+          "11": 269,
+          "12": 302,
+          "13": 323,
+          "14": 345,
+          "15": 367
+        },
+        "4K": {
+          "5": 367,
+          "6": 442,
+          "7": 518,
+          "8": 593,
+          "9": 669,
+          "10": 734,
+          "11": 809,
+          "12": 885,
+          "13": 961,
+          "14": 1025,
+          "15": 1101
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-3.0-turbo",
+    "type": "video",
+    "name": "Kling 3.0 Turbo",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 107,
+          "6": 118,
+          "7": 140,
+          "8": 161,
+          "9": 183,
+          "10": 205,
+          "11": 215,
+          "12": 237,
+          "13": 259,
+          "14": 280,
+          "15": 302
+        },
+        "1080p": {
+          "5": 129,
+          "6": 151,
+          "7": 172,
+          "8": 205,
+          "9": 226,
+          "10": 248,
+          "11": 269,
+          "12": 302,
+          "13": 323,
+          "14": 345,
+          "15": 367
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-3.0",
+    "type": "video",
+    "name": "Kling 3.0",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 118,
+          "6": 140,
+          "7": 161,
+          "8": 183,
+          "9": 205,
+          "10": 226,
+          "11": 248,
+          "12": 269,
+          "13": 291,
+          "14": 313,
+          "15": 334
+        },
+        "1080p": {
+          "5": 151,
+          "6": 183,
+          "7": 215,
+          "8": 237,
+          "9": 269,
+          "10": 302,
+          "11": 323,
+          "12": 356,
+          "13": 388,
+          "14": 421,
+          "15": 442
+        },
+        "4K": {
+          "5": 367,
+          "6": 442,
+          "7": 518,
+          "8": 593,
+          "9": 669,
+          "10": 734,
+          "11": 809,
+          "12": 885,
+          "13": 961,
+          "14": 1025,
+          "15": 1101
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.5-uncensored",
+    "type": "video",
+    "name": "Seedance 2.5 Uncensored",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "480p": {
+          "5": 126,
+          "6": 154,
+          "7": 182,
+          "8": 196,
+          "9": 224,
+          "10": 252,
+          "11": 266,
+          "12": 294,
+          "13": 322,
+          "14": 336,
+          "15": 364,
+          "16": 393,
+          "17": 421,
+          "18": 435,
+          "19": 463,
+          "20": 491,
+          "21": 505,
+          "22": 533,
+          "23": 561,
+          "24": 589,
+          "25": 603,
+          "26": 631,
+          "27": 659,
+          "28": 673,
+          "29": 701,
+          "30": 729
+        },
+        "720p": {
+          "5": 266,
+          "6": 322,
+          "7": 378,
+          "8": 435,
+          "9": 477,
+          "10": 533,
+          "11": 589,
+          "12": 631,
+          "13": 687,
+          "14": 744,
+          "15": 800,
+          "16": 842,
+          "17": 898,
+          "18": 954,
+          "19": 1010,
+          "20": 1052,
+          "21": 1109,
+          "22": 1165,
+          "23": 1207,
+          "24": 1263,
+          "25": 1319,
+          "26": 1375,
+          "27": 1417,
+          "28": 1474,
+          "29": 1530,
+          "30": 1572
+        },
+        "1080p": {
+          "5": 659,
+          "6": 786,
+          "7": 912,
+          "8": 1038,
+          "9": 1165,
+          "10": 1305,
+          "11": 1431,
+          "12": 1558,
+          "13": 1684,
+          "14": 1811,
+          "15": 1937,
+          "16": 2077,
+          "17": 2204,
+          "18": 2330,
+          "19": 2456,
+          "20": 2583,
+          "21": 2709,
+          "22": 2850,
+          "23": 2976,
+          "24": 3102,
+          "25": 3229,
+          "26": 3355,
+          "27": 3481,
+          "28": 3622,
+          "29": 3748,
+          "30": 3874
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output",
+      "uncensored"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "kwaivgi/kling-4.0",
+    "type": "video",
+    "name": "Kling 4.0",
+    "vendor": "Kling (Kuaishou)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "5": 140,
+          "6": 172,
+          "7": 194,
+          "8": 226,
+          "9": 248,
+          "10": 280,
+          "11": 302,
+          "12": 334,
+          "13": 356,
+          "14": 388,
+          "15": 421,
+          "16": 442,
+          "17": 475,
+          "18": 496,
+          "19": 529,
+          "20": 550,
+          "21": 583,
+          "22": 604,
+          "23": 637,
+          "24": 658,
+          "25": 691,
+          "26": 712,
+          "27": 745,
+          "28": 766,
+          "29": 799,
+          "30": 831
+        },
+        "1080p": {
+          "5": 215,
+          "6": 248,
+          "7": 291,
+          "8": 334,
+          "9": 377,
+          "10": 410,
+          "11": 453,
+          "12": 496,
+          "13": 539,
+          "14": 583,
+          "15": 615,
+          "16": 658,
+          "17": 701,
+          "18": 745,
+          "19": 788,
+          "20": 820,
+          "21": 863,
+          "22": 907,
+          "23": 950,
+          "24": 982,
+          "25": 1025,
+          "26": 1069,
+          "27": 1112,
+          "28": 1155,
+          "29": 1187,
+          "30": 1231
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedance-2.6",
+    "type": "video",
+    "name": "Seedance 2.6",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_video": {
+        "720p": {
+          "4": 183,
+          "5": 226,
+          "6": 269,
+          "7": 313,
+          "8": 356,
+          "9": 399,
+          "10": 442,
+          "11": 496,
+          "12": 539,
+          "13": 583,
+          "14": 626,
+          "15": 669,
+          "16": 712,
+          "17": 755,
+          "18": 799,
+          "19": 842,
+          "20": 885,
+          "21": 928,
+          "22": 971,
+          "23": 1015,
+          "24": 1069,
+          "25": 1112,
+          "26": 1155,
+          "27": 1198,
+          "28": 1241,
+          "29": 1285,
+          "30": 1328
+        },
+        "1080p": {
+          "4": 442,
+          "5": 550,
+          "6": 658,
+          "7": 766,
+          "8": 874,
+          "9": 982,
+          "10": 1090,
+          "11": 1198,
+          "12": 1306,
+          "13": 1414,
+          "14": 1522,
+          "15": 1630,
+          "16": 1738,
+          "17": 1846,
+          "18": 1954,
+          "19": 2062,
+          "20": 2181,
+          "21": 2289,
+          "22": 2397,
+          "23": 2505,
+          "24": 2613,
+          "25": 2721,
+          "26": 2829,
+          "27": 2937,
+          "28": 3045,
+          "29": 3153,
+          "30": 3261
+        }
+      }
+    },
+    "capabilities": [
+      "audio_output"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3-asr-1.7b",
+    "type": "stt",
+    "name": "Qwen3-ASR 1.7B",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.16
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "soniox/stt-async-v5",
+    "type": "stt",
+    "name": "Soniox STT v5",
+    "vendor": "Soniox",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.21
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "soniox/stt-async-v6",
+    "type": "stt",
+    "name": "Soniox STT v6",
+    "vendor": "Soniox",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.21
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-stt",
+    "type": "stt",
+    "name": "Grok STT",
+    "vendor": "xAI (Grok)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.21
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-2.5-flash",
+    "type": "stt",
+    "name": "Gemini 2.5 Flash (распознавание речи)",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.24
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3-asr-flash",
+    "type": "stt",
+    "name": "Qwen3-ASR Flash",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.26
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen3-asr-flash-filetrans",
+    "type": "stt",
+    "name": "Qwen3-ASR Flash Filetrans",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.26
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cartesia/ink-whisper",
+    "type": "stt",
+    "name": "Cartesia Ink Whisper",
+    "vendor": "Cartesia",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.28
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "assemblyai/universal-2",
+    "type": "stt",
+    "name": "AssemblyAI Universal-2",
+    "vendor": "AssemblyAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.31
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "inworld/inworld-stt-1",
+    "type": "stt",
+    "name": "Inworld STT-1",
+    "vendor": "Inworld AI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.31
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/scribe-v2",
+    "type": "stt",
+    "name": "ElevenLabs Scribe v2",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.41
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "elevenlabs/scribe-v3",
+    "type": "stt",
+    "name": "ElevenLabs Scribe v3",
+    "vendor": "ElevenLabs",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.41
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "assemblyai/universal-3.5-pro",
+    "type": "stt",
+    "name": "AssemblyAI Universal-3.5 Pro",
+    "vendor": "AssemblyAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.43
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/nova-3",
+    "type": "stt",
+    "name": "Deepgram Nova-3",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.58
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/gemini-3.5-transcribe",
+    "type": "stt",
+    "name": "Gemini 3.5 Transcribe",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.61
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/nova",
+    "type": "stt",
+    "name": "Deepgram Nova",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.72
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/nova-2",
+    "type": "stt",
+    "name": "Deepgram Nova-2",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.72
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "amazon/transcribe",
+    "type": "stt",
+    "name": "Amazon Transcribe",
+    "vendor": "Amazon",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.73
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "fishaudio/transcribe-1",
+    "type": "stt",
+    "name": "Fish Audio Transcribe 1",
+    "vendor": "Fish Audio",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 0.73
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/base",
+    "type": "stt",
+    "name": "Deepgram Base",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 1.51
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "deepgram/enhanced",
+    "type": "stt",
+    "name": "Deepgram Enhanced",
+    "vendor": "Deepgram",
+    "context_length": null,
+    "pricing_rub": {
+      "per_minute": 1.75
+    },
+    "capabilities": [
+      "timestamps"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedream-5.5",
+    "type": "image",
+    "name": "Seedream 5.5",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana",
+    "type": "image",
+    "name": "Nano Banana",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana-2",
+    "type": "image",
+    "name": "Nano Banana 2",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana-2-lite",
+    "type": "image",
+    "name": "Nano Banana 2 Lite",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana-2.1",
+    "type": "image",
+    "name": "Nano Banana 2.1",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana-3",
+    "type": "image",
+    "name": "Nano Banana 3",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 21,
+        "8K": 32
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/nano-banana-pro",
+    "type": "image",
+    "name": "Nano Banana Pro",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/gpt-image-2",
+    "type": "image",
+    "name": "GPT Image 2",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/gpt-image-2.5-flare",
+    "type": "image",
+    "name": "GPT Image 2.5 Flare",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/gpt-image-2.5-sunburst",
+    "type": "image",
+    "name": "GPT Image 2.5 Sunburst",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/gpt-image-2.6-flare",
+    "type": "image",
+    "name": "GPT Image 2.6 Flare",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 21,
+        "4K": 43
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "openai/gpt-image-2.6-sunburst",
+    "type": "image",
+    "name": "GPT Image 2.6 Sunburst",
+    "vendor": "OpenAI",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10,
+        "2K": 10,
+        "4K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "qwen/qwen-image-2.0",
+    "type": "image",
+    "name": "Qwen Image 2.0",
+    "vendor": "Qwen (Alibaba)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "Стандарт": 10,
+        "Pro": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-imagine",
+    "type": "image",
+    "name": "Grok Imagine",
+    "vendor": "xAI (Grok)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 10,
+      "per_image_quality": {
+        "1K": 10
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "bytedance/seedream-5.5-uncensored",
+    "type": "image",
+    "name": "Seedream 5.5 Uncensored",
+    "vendor": "ByteDance",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 13,
+      "per_image_quality": {
+        "1K": 13,
+        "2K": 13
+      }
+    },
+    "capabilities": [
+      "uncensored"
+    ],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "x-ai/grok-imagine-2",
+    "type": "image",
+    "name": "Grok Imagine 2.0",
+    "vendor": "xAI (Grok)",
+    "context_length": null,
+    "pricing_rub": {
+      "per_image": 21,
+      "per_image_quality": {
+        "1K": 21,
+        "2K": 21
+      }
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/embed-english-v3.0",
+    "type": "embedding",
+    "name": "Cohere Embed English v3",
+    "vendor": "Cohere",
+    "context_length": 512,
+    "pricing_rub": {
+      "input_per_1m": 11.44
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/embed-multilingual-v3.0",
+    "type": "embedding",
+    "name": "Cohere Embed Multilingual v3",
+    "vendor": "Cohere",
+    "context_length": 512,
+    "pricing_rub": {
+      "input_per_1m": 11.44
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/embed-v4.0",
+    "type": "embedding",
+    "name": "Cohere Embed v4",
+    "vendor": "Cohere",
+    "context_length": 128000,
+    "pricing_rub": {
+      "input_per_1m": 13.73
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/rerank-v5.0-fast",
+    "type": "rerank",
+    "name": "Cohere Rerank v5 Fast",
+    "vendor": "Cohere",
+    "context_length": 32768,
+    "pricing_rub": {
+      "input_per_1m": 2.29
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/rerank-v5.0-pro",
+    "type": "rerank",
+    "name": "Cohere Rerank v5 Pro",
+    "vendor": "Cohere",
+    "context_length": 32768,
+    "pricing_rub": {
+      "input_per_1m": 5.72
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/rerank-v4.0-fast",
+    "type": "rerank",
+    "name": "Cohere Rerank v4 Fast",
+    "vendor": "Cohere",
+    "context_length": 32768,
+    "pricing_rub": {
+      "per_1k_searches": 228.75
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "cohere/rerank-v4.0-pro",
+    "type": "rerank",
+    "name": "Cohere Rerank v4 Pro",
+    "vendor": "Cohere",
+    "context_length": 32768,
+    "pricing_rub": {
+      "per_1k_searches": 285.94
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/lyria-3.5",
+    "type": "music",
+    "name": "Lyria 3.5",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_track": 21
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "google/lyria-4",
+    "type": "music",
+    "name": "Lyria 4",
+    "vendor": "Google",
+    "context_length": null,
+    "pricing_rub": {
+      "per_track": 21
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  },
+  {
+    "id": "suno/suno-v6",
+    "type": "music",
+    "name": "Suno v6",
+    "vendor": "Suno",
+    "context_length": null,
+    "pricing_rub": {
+      "per_request": 21
+    },
+    "capabilities": [],
+    "zdr": false,
+    "updated_at": "2026-12-22"
+  }
+]

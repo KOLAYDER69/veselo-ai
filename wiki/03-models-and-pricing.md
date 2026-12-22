@@ -2,6 +2,7 @@
 
 > Снимок публичного каталога [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) на **2026-12-21**.
 > Актуальные цены в реальном времени всегда доступны на [veselo.ai/models](https://veselo.ai/models) и через API без авторизации.
+> **Открытый датасет и бенчмарк (EN + RU):** [`datasets/models-catalog.csv`](../datasets/models-catalog.csv) · [`datasets/models-catalog.json`](../datasets/models-catalog.json) · [`datasets/benchmark-summary.md`](../datasets/benchmark-summary.md)
 
 ## Сводка по каталогу
 

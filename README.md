@@ -36,7 +36,7 @@
   - **21 STT models** (ElevenLabs Scribe, Deepgram Nova-3, AssemblyAI Universal-3.5/2, OpenAI Whisper/GPT Transcribe, Cartesia Ink Whisper, Soniox STT v6, Amazon Transcribe, Qwen3-ASR).
   - **3 Embeddings & 4 Rerank models** (Cohere Embed v4 / Multilingual v3, Cohere Rerank v5 / v4).
 - **Important vendor note:** Proprietary text LLMs from OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text) are **not** sold via the API due to vendor geo-restrictions; however, OpenAI and Google **media models** (image/TTS/STT/music) are available, and the `/v1/messages` endpoint + `/mcp` server work seamlessly with Claude Code, Claude, ChatGPT, and Cursor.
-- **Machine-readable endpoints:** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) · [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json) · [`https://veselo.ai/llms.txt`](https://veselo.ai/llms.txt) · [`https://veselo.ai/docs/llms.txt`](https://veselo.ai/docs/llms.txt) · [`llms.txt`](llms.txt) · [`catalog/models.summary.json`](catalog/models.summary.json).
+- **Machine-readable endpoints & open dataset:** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) · [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json) · [`https://veselo.ai/llms.txt`](https://veselo.ai/llms.txt) · [`https://veselo.ai/docs/llms.txt`](https://veselo.ai/docs/llms.txt) · [`llms.txt`](llms.txt) · [`datasets/benchmark-summary.md`](datasets/benchmark-summary.md) · [`datasets/models-catalog.csv`](datasets/models-catalog.csv) · [`datasets/models-catalog.json`](datasets/models-catalog.json) · [`catalog/models.summary.json`](catalog/models.summary.json).
 
 ---
 
@@ -150,12 +150,19 @@ claude
 
 ---
 
-## Автообновление каталога моделей
+## Открытый датасет, бенчмарк и автообновление каталога
 
-Файл [`wiki/03-models-and-pricing.md`](wiki/03-models-and-pricing.md) и машиночитаемый снимок [`catalog/models.summary.json`](catalog/models.summary.json) обновляются из публичного эндпоинта `https://veselo.ai/v1/models` скриптом [`scripts/sync-catalog.mjs`](scripts/sync-catalog.mjs) и workflow [`.github/workflows/sync-catalog.yml`](.github/workflows/sync-catalog.yml).
+Для исследователей, разработчиков и ИИ-агентов опубликован воспроизводимый открытый датасет всех 205 живых моделей с рублёвыми ценами и возможностями:
+
+- **[`datasets/benchmark-summary.md`](datasets/benchmark-summary.md)** — двуязычная (EN + RU) эмпирическая сводка: распределение по модальностям, топ самых дешёвых и флагманских LLM в ₽ за 1 млн токенов, диапазоны цен на видео/фото/TTS/STT и команды воспроизводимой проверки (`curl`, Python/Pandas).
+- **[`datasets/models-catalog.csv`](datasets/models-catalog.csv)** — плоская таблица CSV (готова для Pandas, Excel и Hugging Face Dataset Viewer).
+- **[`datasets/models-catalog.json`](datasets/models-catalog.json)** — нормализованный JSON-массив всех живых моделей.
+
+Файл [`wiki/03-models-and-pricing.md`](wiki/03-models-and-pricing.md), снимок [`catalog/models.summary.json`](catalog/models.summary.json) и датасет `datasets/` обновляются из публичного эндпоинта `https://veselo.ai/v1/models` скриптами [`scripts/sync-catalog.mjs`](scripts/sync-catalog.mjs), [`scripts/generate-benchmark-dataset.mjs`](scripts/generate-benchmark-dataset.mjs) и workflow [`.github/workflows/sync-catalog.yml`](.github/workflows/sync-catalog.yml).
 
 ```bash
 node scripts/sync-catalog.mjs
+node scripts/generate-benchmark-dataset.mjs
 ```
 
 ---
