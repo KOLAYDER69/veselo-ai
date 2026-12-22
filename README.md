@@ -4,6 +4,7 @@
 [![API](https://img.shields.io/badge/API-205%20моделей-2563eb?style=flat-square)](https://veselo.ai/models)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/connect)
 [![Glama MCP](https://glama.ai/mcp/connectors/ai.veselo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veselo/mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/kolayder69/veselo-ai)
 [![npm](https://img.shields.io/npm/v/veselo-ai?style=flat-square&logo=npm)](https://www.npmjs.com/package/veselo-ai)
 [![JSR](https://jsr.io/badges/@veselo/client)](https://jsr.io/@veselo/client)
 [![Go Reference](https://pkg.go.dev/badge/github.com/KOLAYDER69/veselo-ai/sdk/go.svg)](https://pkg.go.dev/github.com/KOLAYDER69/veselo-ai/sdk/go)
