@@ -1,0 +1,26 @@
+site_name: Veselo AI (veselo.ai) — Documentation & Knowledge Base
+site_url: https://veselo.ai/docs
+site_description: Unified OpenAI & Anthropic AI API (205 models), OAuth 2.1 remote MCP server (ai.veselo/mcp), Web AI Studio, SDKs, and 83 free online tools.
+repo_url: https://github.com/KOLAYDER69/veselo-ai
+repo_name: KOLAYDER69/veselo-ai
+docs_dir: wiki
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.instant
+    - search.suggest
+    - content.code.copy
+nav:
+  - Обзор платформы: 01-platform-overview.md
+  - Единый API-шлюз: 02-api-gateway.md
+  - Каталог 205 моделей и цены: 03-models-and-pricing.md
+  - Модели 18+ без цензуры: 04-uncensored-models.md
+  - Интеграции с IDE и агентами: 05-ide-and-agent-integrations.md
+  - Удалённый MCP-сервер: 06-mcp-server.md
+  - Веб-Студия и Studio Pro: 07-web-studio-and-pro.md
+  - 83 бесплатных инструмента: 08-free-tools.md
+  - Тренды, фото и видеоподарки: 09-trends-and-creative.md
+  - Команды, B2B и White Label: 10-teams-b2b-whitelabel.md
+  - Безопасность и 152-ФЗ: 11-security-and-legal.md
+  - FAQ и сценарии выбора: 12-faq-and-use-cases.md
