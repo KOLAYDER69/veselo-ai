@@ -10,6 +10,7 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/KOLAYDER69/veselo-ai/sdk/go.svg)](https://pkg.go.dev/github.com/KOLAYDER69/veselo-ai/sdk/go)
 [![Packagist](https://img.shields.io/packagist/v/veselo/client?style=flat-square&logo=packagist)](https://packagist.org/packages/veselo/client)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25524680.svg)](https://doi.org/10.5281/zenodo.25524680)
+[![Read the Docs](https://readthedocs.org/projects/veselo-ai/badge/?version=latest)](https://veselo-ai.readthedocs.io/en/latest/?badge=latest)
 [![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
