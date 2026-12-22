@@ -8,6 +8,7 @@
 [![npm](https://img.shields.io/npm/v/veselo-ai?style=flat-square&logo=npm)](https://www.npmjs.com/package/veselo-ai)
 [![JSR](https://jsr.io/badges/@veselo/client)](https://jsr.io/@veselo/client)
 [![Go Reference](https://pkg.go.dev/badge/github.com/KOLAYDER69/veselo-ai/sdk/go.svg)](https://pkg.go.dev/github.com/KOLAYDER69/veselo-ai/sdk/go)
+[![Packagist](https://img.shields.io/packagist/v/veselo/client?style=flat-square&logo=packagist)](https://packagist.org/packages/veselo/client)
 [![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
