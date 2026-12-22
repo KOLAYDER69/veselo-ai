@@ -10,6 +10,8 @@
 [![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kolayder69-veselo-ai-110b8e4c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kolayder69-veselo-ai-110b8e4c)
+
 > **Весело ([veselo.ai](https://veselo.ai))** — российская ИИ-платформа на русском языке без VPN и зарубежных карт, с единым рублёвым счётом для всех продуктов:
 > 1. **Единый API нейросетей** (`https://veselo.ai/v1` и `/v1/messages`) — **205 моделей** (текст, в том числе 10 версий без цензуры 18+, видео, картинки, озвучка, музыка, распознавание речи, эмбеддинги и переранжирование) по одному ключу в форматах **OpenAI** и **Anthropic**.
 > 2. **Удалённый MCP-сервер** (`https://veselo.ai/mcp`) — подключение видео, картинок, голоса, STT, rerank и LLM к **Claude, ChatGPT, Claude Code, Cursor, VS Code и Codex** в один клик по OAuth 2.1 без копирования ключа.
