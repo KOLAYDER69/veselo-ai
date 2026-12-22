@@ -12,15 +12,16 @@ theme:
     - search.suggest
     - content.code.copy
 nav:
+  - Главная: index.md
   - Обзор платформы: 01-platform-overview.md
   - Единый API-шлюз: 02-api-gateway.md
   - Каталог 205 моделей и цены: 03-models-and-pricing.md
   - Модели 18+ без цензуры: 04-uncensored-models.md
   - Интеграции с IDE и агентами: 05-ide-and-agent-integrations.md
   - Удалённый MCP-сервер: 06-mcp-server.md
-  - Веб-Студия и Studio Pro: 07-web-studio-and-pro.md
+  - Веб-Студия и Studio Pro: 07-ai-studio.md
   - 83 бесплатных инструмента: 08-free-tools.md
-  - Тренды, фото и видеоподарки: 09-trends-and-creative.md
-  - Команды, B2B и White Label: 10-teams-b2b-whitelabel.md
-  - Безопасность и 152-ФЗ: 11-security-and-legal.md
-  - FAQ и сценарии выбора: 12-faq-and-use-cases.md
+  - Тренды, фото и видеоподарки: 09-trends-revive-postcards.md
+  - Команды, B2B и White Label: 10-business-teams-whitelabel.md
+  - Сравнения и сценарии выбора: 11-comparisons-and-use-cases.md
+  - FAQ: 12-faq.md
