@@ -1,18 +1,18 @@
-# Политика безопасности / Security Policy
+# Security Policy
 
-Этот репозиторий содержит публичную документацию, вики и примеры интеграций платформы **[Весело (veselo.ai)](https://veselo.ai)**.
+This repository contains public documentation, SDKs, CLI tools, and integration examples for **[Veselo AI (veselo.ai)](https://veselo.ai/en/)**, operated by VSL Corp LLC.
 
-## Сообщить об уязвимости
+## Reporting a Vulnerability
 
-Если вы обнаружили проблему безопасности на сайте `veselo.ai`, в API (`https://veselo.ai/v1`), в MCP-сервере (`https://veselo.ai/mcp`) или в примерах из этого репозитория:
+If you discover a security issue in `veselo.ai`, the REST API (`https://veselo.ai/v1`), the remote MCP server (`https://veselo.ai/mcp`), or any SDK/example in this repository:
 
-- **Не публикуйте** детали уязвимости в открытых Issues или Pull Requests.
-- Напишите напрямую на **[support@veselo.ai](mailto:support@veselo.ai)** с темой `Security` и описанием шагов воспроизведения.
-- При обращении по конкретному API-запросу укажите его `request_id` из заголовка `x-veselo-request-id` (не прикладывайте свой API-ключ `sk-vsl-…`).
+- **Do not** disclose vulnerability details in public GitHub Issues or Pull Requests.
+- Email **[support@veselo.ai](mailto:support@veselo.ai)** with the subject line `Security` and clear reproduction steps.
+- When referencing a specific API request, include its `x-request-id` header (`req_...`).
 
-## Хранение ключей и приватность
+## Security Architecture Highlights
 
-- API-ключи (`sk-vsl-…`) проверяются по хешу; не коммитьте ключи в git и не размещайте их в клиентском коде браузера или мобильных приложений.
-- Если ключ утёк, немедленно отзовите его в [кабинете API](https://veselo.ai/developer) — отзыв вступает в силу мгновенно.
-- Текст запросов и ответов API не сохраняется в журналах платформы; загруженные аудиозаписи для распознавания речи удаляются сразу после ответа.
-- Подробности: [Политика обработки персональных данных](https://veselo.ai/legal/privacy) и [Данные и приватность в API](https://veselo.ai/docs/privacy).
+- **API keys (`sk-vsl-...`) and OAuth 2.1 tokens** are stored exclusively as SHA-256 hashes and redacted from application logs.
+- **Remote MCP OAuth 2.1** enforces PKCE (`S256`), single-use authorization codes, refresh token rotation with reuse detection, and strict resource binding (`RFC 8707`).
+- **Zero Data Retention (ZDR)** routing is available on supported endpoints via `"provider": {"zdr": true}`.
+- **Ephemeral media processing:** audio uploaded to `/v1/audio/transcriptions` is deleted immediately after processing.

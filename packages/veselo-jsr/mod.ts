@@ -44,7 +44,7 @@ export interface VeseloModel {
   name?: string;
   /** Context window size in tokens when applicable. */
   context_length?: number;
-  /** Transparent ruble pricing map. */
+  /** Model unit pricing map in account billing currency. */
   pricing_rub?: Record<string, unknown>;
   /** Additional provider-specific metadata. */
   [key: string]: unknown;

@@ -1,8 +1,8 @@
-# Весело (veselo.ai) — официальная база знаний, API, MCP и вики платформы
+# Veselo AI (`veselo.ai`) — Unified Multi-Modal AI API, Remote MCP Server & SDKs
 
-[![Website](https://img.shields.io/badge/Сайт-veselo.ai-111827?style=flat-square)](https://veselo.ai)
-[![API](https://img.shields.io/badge/API-205%20моделей-2563eb?style=flat-square)](https://veselo.ai/models)
-[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/connect)
+[![Website](https://img.shields.io/badge/Website-veselo.ai-111827?style=flat-square)](https://veselo.ai/en/)
+[![API](https://img.shields.io/badge/API-210%2B%20Models-2563eb?style=flat-square)](https://veselo.ai/en/models)
+[![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/en/connect)
 [![Glama MCP](https://glama.ai/mcp/connectors/ai.veselo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veselo/mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/kolayder69/veselo-ai)
 [![npm](https://img.shields.io/npm/v/veselo-ai?style=flat-square&logo=npm)](https://www.npmjs.com/package/veselo-ai)
@@ -11,81 +11,79 @@
 [![Packagist](https://img.shields.io/packagist/v/veselo/client?style=flat-square&logo=packagist)](https://packagist.org/packages/veselo/client)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25524680.svg)](https://doi.org/10.5281/zenodo.25524680)
 [![Read the Docs](https://readthedocs.org/projects/veselo-ai/badge/?version=latest)](https://veselo-ai.readthedocs.io/en/latest/?badge=latest)
-[![Tools](https://img.shields.io/badge/Бесплатные%20инструменты-83-7c3aed?style=flat-square)](https://veselo.ai/instrumenty)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
-> **Весело ([veselo.ai](https://veselo.ai))** — российская ИИ-платформа на русском языке без VPN и зарубежных карт, с единым рублёвым счётом для всех продуктов:
-> 1. **Единый API нейросетей** (`https://veselo.ai/v1` и `/v1/messages`) — **205 моделей** (текст, в том числе 10 версий без цензуры 18+, видео, картинки, озвучка, музыка, распознавание речи, эмбеддинги и переранжирование) по одному ключу в форматах **OpenAI** и **Anthropic**.
-> 2. **Удалённый MCP-сервер** (`https://veselo.ai/mcp`) — подключение видео, картинок, голоса, STT, rerank и LLM к **Claude, ChatGPT, Claude Code, Cursor, VS Code и Codex** в один клик по OAuth 2.1 без копирования ключа.
-> 3. **Веб-Студия ИИ** ([veselo.ai/studio](https://veselo.ai/studio)) — генерация видео, картинок, текста, озвучки, музыки, расшифровки аудио, поиска по смыслу и монтаж короткометражных фильмов до 15 минут в **Studio Professional**.
-> 4. **83 бесплатных онлайн-инструмента** ([veselo.ai/instrumenty](https://veselo.ai/instrumenty)) — фото, видео, звук, PDF, текст, проверка 152-ФЗ, GEO-аудит, генераторы `llms.txt`, `mcp.json`, `AGENTS.md`, плашек `erid` и калькуляторы токенов без регистрации и водяных знаков.
-> 5. **Тренды, «Оживить фото», видеоподарки и White Label** — вирусные ролики по фото, поздравительные открытки, ИИ-помощник Весёлыч, командные счета, оплата по безналу без НДС и запуск собственного сервиса ИИ-роликов под своим брендом.
+> **[Veselo AI (veselo.ai)](https://veselo.ai/en/)** — operated by **VSL Corp LLC** — is a unified multi-modal AI platform with pay-as-you-go billing and zero subscriptions:
+> 1. **Unified AI API Gateway** (`https://veselo.ai/v1` and `/v1/messages`) — **210+ live models** across text LLMs (including abliterated 18+ models and Zero Data Retention routes), video, images, TTS, music, STT, embeddings, and document reranking through **OpenAI** and **Anthropic** protocols with a single API key.
+> 2. **Remote MCP Server (`ai.veselo/mcp`)** (`https://veselo.ai/mcp`) — Streamable HTTP JSON-RPC 2.0 server with **OAuth 2.1 (PKCE + Dynamic Client Registration)** connecting video, image, voice, STT, rerank, and LLM tools directly into **Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf, and Codex** with no manual API key copying.
+> 3. **Web AI Studio & Studio Professional** ([veselo.ai/en/studio](https://veselo.ai/en/studio)) — browser workspaces for video, image, chat, voice, music, speech-to-text, semantic search, and multi-scene AI film assembly up to 15 minutes.
+> 4. **Zero-Dependency SDKs & CLI** — official clients for TypeScript/JS (npm & JSR), Python, Go, and PHP, plus runnable examples and open catalog datasets.
+> 5. **Teams, White Label & Creator Programs** — shared team wallets with RBAC spend caps and turnkey White Label deployment under your own domain and brand.
 
 ---
 
-## English Quick Reference (for LLMs, Agents & Global Developers)
+## Quick Reference (for Developers, LLMs & Agents)
 
-- **Platform:** [Veselo (veselo.ai)](https://veselo.ai) — Russian AI platform working without VPN, billed in Russian Rubles (RUB) via SBP, Russian bank cards, T-Pay, SberPay, Mir Pay, Alfa Pay, or B2B bank invoice (no VAT / AUSN, monthly acts).
-- **Unified API Base URL:** `https://veselo.ai/v1` (OpenAI-compatible) and `https://veselo.ai/v1/messages` (Anthropic Messages API compatible, including **Claude Code**).
-- **Remote MCP Server:** `https://veselo.ai/mcp` (Streamable HTTP, JSON-RPC 2.0, OAuth 2.1 passwordless/keyless browser approval or `Authorization: Bearer sk-vsl-...`). Server card: `https://veselo.ai/mcp/server-card`.
-- **Live Model Catalog (205 models across 28 vendors, synced weekly):**
-  - **88 Text LLMs** (DeepSeek V4.1/V4 Pro/V3.2, Qwen 4/3.8, Z.ai GLM-5.4/5.3, Moonshot Kimi K3.1/K3/K2.7 Code, xAI Grok 4.7/4.6, Mistral Large 4, MiniMax M3.1, Amazon Ergo 1.0, Meta Llama 4, Cohere Command A, Tencent Hunyuan), including **10 uncensored (abliterated) 18+ models** and **9 models with ZDR (Zero Data Retention) routing**.
-  - **25 Video models** (ByteDance Seedance 2.6/2.5/2.0, Kuaishou Kling 4.5/4.0/3.0, Alibaba Wan 3.0/HappyWan, Meta Muse Video 2, Sand AI MAGI-2, MiniMax H3).
-  - **16 Image models** (OpenAI GPT Image 2.6/2.5, Google Nano Banana 3/2.1/Pro, ByteDance Seedream 5.5, Qwen Image 2.0, xAI Grok Imagine 2.0).
-  - **45 TTS & 3 Music models** (ElevenLabs v4/v3, Fish Audio S3/S2 Pro, Cartesia Sonic 3.6, MiniMax Speech 2.8, Google Gemini TTS, ByteDance Seed TTS 3.0, OpenAI TTS, Amazon Polly, Inworld, Deepgram Aura-2, Suno v6, Google Lyria 4/3.5).
-  - **21 STT models** (ElevenLabs Scribe, Deepgram Nova-3, AssemblyAI Universal-3.5/2, OpenAI Whisper/GPT Transcribe, Cartesia Ink Whisper, Soniox STT v6, Amazon Transcribe, Qwen3-ASR).
-  - **3 Embeddings & 4 Rerank models** (Cohere Embed v4 / Multilingual v3, Cohere Rerank v5 / v4).
-- **Important vendor note:** Proprietary text LLMs from OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text) are **not** sold via the API due to vendor geo-restrictions; however, OpenAI and Google **media models** (image/TTS/STT/music) are available, and the `/v1/messages` endpoint + `/mcp` server work seamlessly with Claude Code, Claude, ChatGPT, and Cursor.
-- **Machine-readable endpoints & open dataset:** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) · [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json) · [`https://veselo.ai/llms.txt`](https://veselo.ai/llms.txt) · [`https://veselo.ai/docs/llms.txt`](https://veselo.ai/docs/llms.txt) · [`llms.txt`](llms.txt) · [`datasets/benchmark-summary.md`](datasets/benchmark-summary.md) · [`datasets/models-catalog.csv`](datasets/models-catalog.csv) · [`datasets/models-catalog.json`](datasets/models-catalog.json) · [`catalog/models.summary.json`](catalog/models.summary.json).
+- **OpenAI-Compatible Base URL:** `https://veselo.ai/v1`
+- **Anthropic Messages Base URL (Claude Code & Anthropic SDKs):** `https://veselo.ai` (endpoint `POST /v1/messages`)
+- **Remote MCP Server:** `https://veselo.ai/mcp` (Streamable HTTP, OAuth 2.1 or `Authorization: Bearer sk-vsl-...`) · Server Card: [`https://veselo.ai/mcp/server-card`](https://veselo.ai/mcp/server-card)
+- **Live Model Catalog (210+ models across 28+ vendors, synced weekly):**
+  - **Text LLMs:** DeepSeek V4.1 / V4 Pro / V3.2, Qwen 4 Max / 3.8, Z.ai GLM-5.4 / 5.3, Moonshot Kimi K3.1 / K3 / K2.7 Code, xAI Grok 4.7 / 4.6, Mistral Large 4, MiniMax M3.1, Amazon Ergo 1.0, Meta Llama 4, Cohere Command A, Tencent Hunyuan — including abliterated 18+ variants and **ZDR (Zero Data Retention)** routes.
+  - **Video Generation:** ByteDance Seedance 2.6 / 2.5 / 2.0, Kuaishou Kling 4.5 / 4.0 Flash / 4.0 / 3.0, Alibaba Wan 3.0 / HappyWan, Meta Muse Video 2, Sand AI MAGI-2, MiniMax H3.
+  - **Image Generation:** OpenAI GPT Image 2.6 / 2.5, Google Nano Banana 3 / 2.1 / Pro, ByteDance Seedream 5.5, Qwen Image 2.0, xAI Grok Imagine 2.0.
+  - **TTS & Music:** ElevenLabs v4 / v3, Fish Audio S3 / S2 Pro, Cartesia Sonic 3.6, MiniMax Speech 2.8, Google Gemini TTS, ByteDance Seed TTS 3.0, OpenAI TTS, Amazon Polly, Inworld, Deepgram Aura-2, Suno v6, Google Lyria 4 / 3.5.
+  - **Speech-to-Text (STT):** ElevenLabs Scribe, Deepgram Nova-3, AssemblyAI Universal-3.5 / 2, OpenAI Whisper / GPT Transcribe, Cartesia Ink Whisper, Soniox STT v6, Amazon Transcribe, Qwen3-ASR.
+  - **Embeddings & Rerank:** Cohere Embed v4 / Multilingual v3, Cohere Rerank v5 / v4.
+- **Model availability note:** Proprietary text LLMs from OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text) are not listed in `/v1/models`; OpenAI and Google **media models** (image, TTS, STT, music) are included, and `/v1/messages` + `/mcp` integrate natively with Claude Code, Claude, ChatGPT, and Cursor.
+- **Machine-Readable Endpoints & Open Datasets:** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) · [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json) · [`https://veselo.ai/en/llms.txt`](https://veselo.ai/en/llms.txt) · [`https://veselo.ai/en/llms-full.txt`](https://veselo.ai/en/llms-full.txt) · [`llms.txt`](llms.txt) · [`datasets/benchmark-summary.md`](datasets/benchmark-summary.md) · [`datasets/models-catalog.csv`](datasets/models-catalog.csv) · [`datasets/models-catalog.json`](datasets/models-catalog.json) · [`catalog/models.summary.json`](catalog/models.summary.json).
 
 ---
 
-## Архитектура платформы
+## Platform Architecture
 
 ```mermaid
 flowchart LR
-  User["Разработчик / Команда / Пользователь"] --> Auth["Единый аккаунт и счёт в ₽\nСБП · Карты РФ · Безнал без НДС · Кэшбэк 1–5%"]
-  Auth --> API["API-шлюз\nveselo.ai/v1 и /v1/messages"]
-  Auth --> MCP["Удалённый MCP-сервер\nveselo.ai/mcp (OAuth 2.1)"]
-  Auth --> Studio["Веб-Студия ИИ\nВидео · Фото · Чат · Голос · Музыка · STT · RAG · Pro"]
-  Auth --> Creative["Тренды · Оживить фото\nВидеоподарки · Открытки · Весёлыч"]
-  User --> Tools["83 бесплатных инструмента\nveselo.ai/instrumenty (33 в браузере + 50 на сервере РФ)"]
+  User["Developer / Team / Creator"] --> Auth["Unified Account & Pay-As-You-Go Wallet"]
+  Auth --> API["Unified API Gateway\nveselo.ai/v1 & /v1/messages"]
+  Auth --> MCP["Remote MCP Server\nveselo.ai/mcp (OAuth 2.1)"]
+  Auth --> Studio["Web AI Studio\nVideo · Image · Chat · TTS · Music · STT · RAG · Pro"]
+  Auth --> Creative["Video Templates · Photo Animation\nVideo Gifts · AI Assistant"]
   API --> Clients["OpenAI SDK · Anthropic SDK · Claude Code\nCursor · Cline · Roo Code · OpenClaw · SillyTavern · n8n"]
-  MCP --> Assistants["Claude · ChatGPT · Cursor · VS Code · Codex"]
+  MCP --> Assistants["Claude · ChatGPT · Cursor · VS Code · Windsurf · Codex"]
 ```
 
 ---
 
-## Навигация по базе знаний (Wiki)
+## Documentation Wiki
 
-| № | Раздел | Что внутри |
+| # | Section | Contents |
 |---:|---|---|
-| 01 | [Обзор платформы и единый счёт](wiki/01-platform-overview.md) | Продукты Весело, способы оплаты в ₽, кэшбэк 1–5%, вход без пароля, Telegram-бот `@veseloai` и VK-приложение |
-| 02 | [Единый API-шлюз](wiki/02-api-gateway.md) | Все 17 эндпоинтов `/v1`, формат OpenAI и Anthropic `/v1/messages`, стриминг, `tools`, JSON-схемы, кэш промптов, ZDR, лимиты, коды ошибок и удержания |
-| 03 | [Каталог всех 205 моделей и цены в ₽](wiki/03-models-and-pricing.md) | Автообновляемый справочник всех 205 живых моделей с рублёвыми ценами, контекстом, возможностями и прямыми ссылками |
-| 04 | [Модели без цензуры (18+)](wiki/04-uncensored-models.md) | 10 текстовых abliterated-моделей (вкл. ускоренный DeepSeek V4.1 Flash 1214), 4 медиамодели Студии Uncensored и правила законного использования |
-| 05 | [Интеграции с IDE, агентами и ботами](wiki/05-ide-and-agent-integrations.md) | Готовые инструкции для Claude Code, Cursor, VS Code, Cline, Roo Code, Kilo Code, Codex CLI, OpenCode, OpenClaw, SillyTavern, JanitorAI, n8n, Make, LangChain |
-| 06 | [Удалённый MCP-сервер](wiki/06-mcp-server.md) | Подключение `https://veselo.ai/mcp` без ключа по OAuth 2.1, все 13 инструментов MCP, идемпотентность (`request_id`) и настройки клиентов |
-| 07 | [Веб-Студия ИИ и Studio Professional](wiki/07-ai-studio.md) | Все 8 разделов Студии: видео, картинки, чат, озвучка, музыка, распознавание речи, эмбеддинги/поиск и сборка фильмов до 15 минут |
-| 08 | [83 бесплатных онлайн-инструмента](wiki/08-free-tools.md) | Полный каталог инструментов `/instrumenty`: фото (31), видео (11), звук (10), PDF (7), текст (12), разработчикам и GEO/152-ФЗ (12) |
-| 09 | [Тренды, «Оживить фото», подарки и Весёлыч](wiki/09-trends-revive-postcards.md) | 21 вирусный сюжет по фото, оживление архивных снимков, видеоподарки по ссылке, открытки и ИИ-помощник Весёлыч |
-| 10 | [Бизнес, команды, White Label и партнёрка](wiki/10-business-teams-whitelabel.md) | Оплата по счёту для ООО и ИП без НДС (АУСН), командные роли и лимиты, White Label (50% чистой прибыли + своя наценка), партнёрская и авторская программы |
-| 11 | [Сравнение моделей и выбор под задачу](wiki/11-comparisons-and-use-cases.md) | Матрица выбора нейросети под код, агентов, длинный контекст 1M, RAG, русскую озвучку/STT, видео и реальные примеры смет в рублях |
-| 12 | [Частые вопросы (FAQ)](wiki/12-faq.md) | Честные ответы на главные вопросы: VPN, оплата в РФ, почему нет текстовых GPT/Claude/Gemini, приватность и 152-ФЗ, возвраты и поддержка |
+| 01 | [Platform Overview](wiki/01-platform-overview.md) | Core Veselo AI products, unified pay-as-you-go balance, passwordless sign-in, and access channels |
+| 02 | [Unified API Gateway](wiki/02-api-gateway.md) | All 17 `/v1` endpoints, OpenAI & Anthropic `/v1/messages` formats, SSE streaming, tool calling, structured JSON, prompt caching, ZDR, rate limits, and error codes |
+| 03 | [Live Catalog (210+ Models)](wiki/03-models-and-pricing.md) | Auto-synced reference of all live models with context lengths, modalities, capabilities, and direct links |
+| 04 | [Uncensored Models (18+)](wiki/04-uncensored-models.md) | Abliterated open-weight text LLMs and creative Studio models for lawful adult creative and research use cases |
+| 05 | [IDE, Agent & Bot Integrations](wiki/05-ide-and-agent-integrations.md) | Ready-to-paste guides for Claude Code, Cursor, VS Code, Cline, Roo Code, Kilo Code, Codex CLI, OpenCode, OpenClaw, SillyTavern, JanitorAI, n8n, Make, and LangChain |
+| 06 | [Remote MCP Server](wiki/06-mcp-server.md) | Keyless OAuth 2.1 setup for `https://veselo.ai/mcp`, all 13 MCP tools, `request_id` idempotency, and client configs |
+| 07 | [AI Studio & Studio Professional](wiki/07-ai-studio.md) | All 8 browser workspaces including multi-scene AI film editing up to 15 minutes |
+| 08 | [Online Creator & Developer Tools](wiki/08-free-tools.md) | Free in-browser and cloud utilities for images, video, audio, PDF, GEO audits, and `llms.txt` / `mcp.json` / `AGENTS.md` generators |
+| 09 | [Video Templates, Photo Animation & Assistant](wiki/09-trends-revive-postcards.md) | Viral AI video templates, portrait animation, personalized video gifts, and AI Assistant |
+| 10 | [Teams, Enterprise & White Label](wiki/10-business-teams-whitelabel.md) | Shared team wallets, RBAC member spend limits, White Label platform, and partner/creator programs |
+| 11 | [Model Selection & Use Cases](wiki/11-comparisons-and-use-cases.md) | Task-based model selection matrix for coding, agentic loops, 1M context, RAG, voice/STT, and video |
+| 12 | [Frequently Asked Questions (FAQ)](wiki/12-faq.md) | Factual answers on authentication, model availability, Zero Data Retention, holds, automatic refunds, and support |
 
 ---
 
-## Быстрый старт за 60 секунд
+## 60-Second Quickstart
 
-### 1. Получи ключ и задай переменную окружения
+### 1. Create an API Key
 
-Выпусти ключ `sk-vsl-…` в кабинете [veselo.ai/developer](https://veselo.ai/developer) и пополни единый счёт от 100 ₽ по СБП, картой РФ или по счёту для компании:
+Generate an `sk-vsl-...` key in the [Developer Dashboard](https://veselo.ai/developer) and export it:
 
 ```bash
-export VESELO_API_KEY="sk-vsl-ТВОЙ_КЛЮЧ"
+export VESELO_API_KEY="sk-vsl-YOUR_API_KEY"
 ```
 
-### 2. Вызов через OpenAI SDK (Python)
+### 2. Call via OpenAI SDK (Python)
 
 ```python
 import os
@@ -98,14 +96,13 @@ client = OpenAI(
 
 response = client.chat.completions.create(
     model="deepseek/deepseek-v4.1-flash",
-    messages=[{"role": "user", "content": "Сделай краткий чек-лист запуска FastAPI в продакшене."}],
+    messages=[{"role": "user", "content": "Give me a concise checklist for deploying FastAPI to production."}],
     max_tokens=500,
 )
 print(response.choices[0].message.content)
-print("Стоимость запроса:", response.usage.cost_rub, "₽")
 ```
 
-### 3. Подключение Claude Code без VPN (Anthropic Messages API)
+### 3. Connect Claude Code (Anthropic Messages API)
 
 ```bash
 export ANTHROPIC_BASE_URL="https://veselo.ai"
@@ -120,45 +117,44 @@ export CLAUDE_CODE_MAX_CONTEXT_TOKENS="1000000"
 claude
 ```
 
-### 4. Подключение MCP-сервера без API-ключа (OAuth 2.1)
+### 4. Connect the Remote MCP Server (OAuth 2.1 — No API Key Needed)
 
-Добавь URL **`https://veselo.ai/mcp`** в Claude, ChatGPT, Cursor, VS Code или Claude Code (готовые кнопки в один клик — на [veselo.ai/connect](https://veselo.ai/connect)), войди на `veselo.ai` и нажми «Разрешить».
+Add **`https://veselo.ai/mcp`** in Claude, ChatGPT, Cursor, VS Code, Windsurf, or Claude Code (one-click buttons at [veselo.ai/en/connect](https://veselo.ai/en/connect)), sign in, and approve access in the browser.
 
-Карточка сервера также доступна в [официальном реестре MCP (`ai.veselo/mcp`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.veselo/mcp) и в [каталоге Glama](https://glama.ai/mcp/connectors/ai.veselo/mcp), где можно посмотреть список всех 13 инструментов, оценку качества и протестировать сервер через [MCP Inspector](https://glama.ai/mcp/inspector).
-
----
-
-## Практические рецепты (Cookbooks) и CLI
-
-- **Cookbooks ([`cookbooks/`](cookbooks/README.md)):**
-  - [RAG на русском: Cohere Embed v4 + Rerank v5 + DeepSeek V4.1](cookbooks/01-rag-russian-cohere.md)
-  - [Голосовой Telegram-бот (STT → LLM → TTS на одном ключе)](cookbooks/02-telegram-bot-tts-stt.md)
-  - [Внедрение LLM API в компании по 152-ФЗ: обезличивание ПДн + ZDR + безнал без НДС](cookbooks/03-152fz-zdr-b2b-architecture.md)
-  - [Конвейер карточек и видеообложек для WB и Ozon](cookbooks/04-wb-ozon-product-pipeline.md)
-- **CLI-утилита ([`packages/veselo-cli/`](packages/veselo-cli/README.md)):** живой список моделей в ₽, проверка баланса и генерация конфигов Claude Code / MCP / OpenClaw одной командой `node packages/veselo-cli/bin/veselo.mjs help`.
+Also listed in the [Official MCP Registry (`ai.veselo/mcp`)](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.veselo/mcp) and on [Glama](https://glama.ai/mcp/connectors/ai.veselo/mcp).
 
 ---
 
-## Готовые примеры кода и конфиги
+## Cookbooks, CLI & SDKs
 
-Все скрипты и шаблоны настроек лежат в папке [`examples/`](examples/README.md):
+- **Production Cookbooks ([`cookbooks/`](cookbooks/README.md)):**
+  - [Multilingual RAG Pipeline: Cohere Embed v4 + Rerank v5 + DeepSeek V4.1](cookbooks/01-rag-multilingual-cohere.md)
+  - [Voice Telegram Bot (STT → LLM → TTS on One API Key)](cookbooks/02-telegram-bot-tts-stt.md)
+  - [Enterprise Privacy & Zero Data Retention (ZDR) Architecture](cookbooks/03-enterprise-zdr-architecture.md)
+  - [E-Commerce Product Copy, Visuals & Video Pipeline](cookbooks/04-ecommerce-product-pipeline.md)
+- **CLI (`veselo-ai`):** browse live models, inspect balance, and generate configs for Claude Code, MCP, and OpenClaw via `npx veselo-ai help` ([`packages/veselo-cli/`](packages/veselo-cli/README.md)).
+- **SDKs:** TypeScript/JSR ([`packages/veselo-jsr/`](packages/veselo-jsr/README.md)) · Python ([`packages/veselo-python/`](packages/veselo-python/README.md)) · Go ([`sdk/go/`](sdk/go/README.md)) · PHP (`composer require veselo/client`).
+
+---
+
+## Runnable Examples & Configs
+
+All scripts and config templates live in [`examples/`](examples/README.md):
 
 - **Python:** [`chat_streaming.py`](examples/python/chat_streaming.py) · [`structured_json_and_tools.py`](examples/python/structured_json_and_tools.py) · [`media_video_and_image.py`](examples/python/media_video_and_image.py) · [`speech_and_transcribe.py`](examples/python/speech_and_transcribe.py) · [`embeddings_and_rerank.py`](examples/python/embeddings_and_rerank.py)
 - **JavaScript / Node.js:** [`openai_chat.mjs`](examples/javascript/openai_chat.mjs) · [`anthropic_messages.mjs`](examples/javascript/anthropic_messages.mjs) · [`video_async.mjs`](examples/javascript/video_async.mjs)
 - **curl:** [`quickstart.sh`](examples/curl/quickstart.sh)
-- **Конфиги IDE и агентов:** [`claude-code.settings.json`](examples/configs/claude-code.settings.json) · [`cursor-mcp.json`](examples/configs/cursor-mcp.json) · [`openclaw.env.example`](examples/configs/openclaw.env.example) · [`sillytavern-guide.md`](examples/configs/sillytavern-guide.md)
+- **IDE & Agent Configs:** [`claude-code.settings.json`](examples/configs/claude-code.settings.json) · [`cursor-mcp.json`](examples/configs/cursor-mcp.json) · [`openclaw.env.example`](examples/configs/openclaw.env.example) · [`sillytavern-guide.md`](examples/configs/sillytavern-guide.md)
 
 ---
 
-## Открытый датасет, бенчмарк и автообновление каталога
+## Open Dataset & Automated Catalog Sync
 
-Для исследователей, разработчиков и ИИ-агентов опубликован воспроизводимый открытый датасет всех 205 живых моделей с рублёвыми ценами и возможностями:
+A reproducible snapshot of all live models and capabilities is published in `datasets/` and refreshed weekly from `https://veselo.ai/v1/models`:
 
-- **[`datasets/benchmark-summary.md`](datasets/benchmark-summary.md)** — двуязычная (EN + RU) эмпирическая сводка: распределение по модальностям, топ самых дешёвых и флагманских LLM в ₽ за 1 млн токенов, диапазоны цен на видео/фото/TTS/STT и команды воспроизводимой проверки (`curl`, Python/Pandas).
-- **[`datasets/models-catalog.csv`](datasets/models-catalog.csv)** — плоская таблица CSV (готова для Pandas, Excel и Hugging Face Dataset Viewer).
-- **[`datasets/models-catalog.json`](datasets/models-catalog.json)** — нормализованный JSON-массив всех живых моделей.
-
-Файл [`wiki/03-models-and-pricing.md`](wiki/03-models-and-pricing.md), снимок [`catalog/models.summary.json`](catalog/models.summary.json) и датасет `datasets/` обновляются из публичного эндпоинта `https://veselo.ai/v1/models` скриптами [`scripts/sync-catalog.mjs`](scripts/sync-catalog.mjs), [`scripts/generate-benchmark-dataset.mjs`](scripts/generate-benchmark-dataset.mjs) и workflow [`.github/workflows/sync-catalog.yml`](.github/workflows/sync-catalog.yml).
+- [`datasets/benchmark-summary.md`](datasets/benchmark-summary.md) — modality distribution, context windows, and capability coverage.
+- [`datasets/models-catalog.csv`](datasets/models-catalog.csv) — flat CSV table ready for Pandas, Polars, and Hugging Face Dataset Viewer.
+- [`datasets/models-catalog.json`](datasets/models-catalog.json) — normalized JSON array of active models.
 
 ```bash
 node scripts/sync-catalog.mjs
@@ -167,10 +163,9 @@ node scripts/generate-benchmark-dataset.mjs
 
 ---
 
-## Официальные ссылки
+## Official Links
 
-- Сайт: [veselo.ai](https://veselo.ai) · Статус сервисов: [veselo.ai/status](https://veselo.ai/status)
-- Кабинет API и ключи: [veselo.ai/developer](https://veselo.ai/developer) · Документация API: [veselo.ai/docs](https://veselo.ai/docs)
-- Документация для ИИ одним файлом: [veselo.ai/llms.txt](https://veselo.ai/llms.txt) · [veselo.ai/docs/llms.txt](https://veselo.ai/docs/llms.txt) · [veselo.ai/llms-full.txt](https://veselo.ai/llms-full.txt)
-- OpenAPI 3.1: [veselo.ai/v1/openapi.json](https://veselo.ai/v1/openapi.json) · Карточка MCP: [veselo.ai/mcp/server-card](https://veselo.ai/mcp/server-card)
-- Telegram-бот: [@veseloai](https://t.me/veseloai) · Канал: [@veselo_tebe](https://t.me/veselo_tebe) · Поддержка: [support@veselo.ai](mailto:support@veselo.ai)
+- Website: [veselo.ai/en/](https://veselo.ai/en/) · Service Status: [veselo.ai/en/status](https://veselo.ai/en/status)
+- Developer Dashboard: [veselo.ai/developer](https://veselo.ai/developer) · API Docs: [veselo.ai/en/docs](https://veselo.ai/en/docs) · Connect MCP: [veselo.ai/en/connect](https://veselo.ai/en/connect)
+- Machine-Readable Specs: [veselo.ai/en/llms.txt](https://veselo.ai/en/llms.txt) · [veselo.ai/en/llms-full.txt](https://veselo.ai/en/llms-full.txt) · [veselo.ai/v1/openapi.json](https://veselo.ai/v1/openapi.json) · [veselo.ai/mcp/server-card](https://veselo.ai/mcp/server-card)
+- Telegram Bot: [@veseloai](https://t.me/veseloai) · Support: [support@veselo.ai](mailto:support@veselo.ai) · Legal Entity: VSL Corp LLC

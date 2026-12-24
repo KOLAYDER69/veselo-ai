@@ -1,7 +1,7 @@
 /**
- * Чат со стримингом через официальный OpenAI Node SDK на https://veselo.ai/v1
+ * Streaming chat completion via the official OpenAI Node SDK against https://veselo.ai/v1
  *
- * Запуск:
+ * Usage:
  *   npm install openai
  *   export VESELO_API_KEY="sk-vsl-..."
  *   node examples/javascript/openai_chat.mjs
@@ -16,21 +16,16 @@ const client = new OpenAI({
 const stream = await client.chat.completions.create({
   model: 'deepseek/deepseek-v4.1-flash',
   messages: [
-    { role: 'system', content: 'Отвечай кратко и по делу на русском.' },
-    { role: 'user', content: 'Объясни разницу между REST API и MCP за три предложения.' },
+    { role: 'system', content: 'Answer concisely and clearly.' },
+    { role: 'user', content: 'Explain the difference between a REST API and an MCP server in three sentences.' },
   ],
   max_tokens: 400,
   stream: true,
   stream_options: { include_usage: true },
 });
 
-let costRub;
 for await (const chunk of stream) {
   const delta = chunk.choices?.[0]?.delta?.content;
   if (delta) process.stdout.write(delta);
-  if (chunk.usage?.cost_rub !== undefined) costRub = chunk.usage.cost_rub;
 }
 process.stdout.write('\n');
-if (costRub !== undefined) {
-  console.log(`\nСтоимость запроса: ${costRub} ₽`);
-}

@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "veselo-ai"
 version = "1.0.0"
-description = "Zero-dependency Python client and CLI for Veselo AI API (veselo.ai) — 205 text, image, video, TTS, STT, music & rerank models + OAuth 2.1 MCP"
+description = "Zero-dependency Python client and CLI for Veselo AI API (veselo.ai) — 210+ text, image, video, TTS, STT, music & rerank models + OAuth 2.1 MCP"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "Весело (veselo.ai)", email = "support@veselo.ai" }]
+authors = [{ name = "Veselo AI (VSL Corp LLC)", email = "support@veselo.ai" }]
 keywords = [
   "veselo",
   "veselo-ai",
@@ -34,8 +34,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://veselo.ai"
-Documentation = "https://veselo.ai/docs"
+Homepage = "https://veselo.ai/en/"
+Documentation = "https://veselo.ai/en/docs"
 Repository = "https://github.com/KOLAYDER69/veselo-ai"
 Issues = "https://github.com/KOLAYDER69/veselo-ai/issues"
 

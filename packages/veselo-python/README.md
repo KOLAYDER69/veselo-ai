@@ -1,23 +1,22 @@
 # `veselo-ai` (Python)
 
-Лёгкий клиент и CLI без внешних зависимостей (только стандартная библиотека Python 3.9+) для платформы **[Весело (veselo.ai)](https://veselo.ai)** — 205 ИИ-моделей за рубли без VPN.
+Zero-dependency Python 3.9+ client and CLI (standard library only) for **[Veselo AI (veselo.ai)](https://veselo.ai/en/)** — 210+ AI models across text, image, video, speech, music, STT, embeddings, and reranking.
 
-## Быстрый пример
+## Quick Example
 
 ```python
 from veselo_ai import VeseloClient
 
-client = VeseloClient()  # читает VESELO_API_KEY из окружения
+client = VeseloClient()  # reads VESELO_API_KEY from environment
 models = client.list_models(model_type="text")
-print("Текстовых моделей:", len(models))
+print("Text models:", len(models))
 
 reply = client.chat(
     model="deepseek/deepseek-v4.1-flash",
-    messages=[{"role": "user", "content": "Привет! Объясни MCP в двух предложениях."}],
+    messages=[{"role": "user", "content": "Explain MCP in two clear sentences."}],
     max_tokens=300,
 )
 print(reply["choices"][0]["message"]["content"])
-print("Цена:", reply["usage"]["cost_rub"], "₽")
 ```
 
 ## CLI
@@ -26,13 +25,4 @@ print("Цена:", reply["usage"]["cost_rub"], "₽")
 PYTHONPATH=packages/veselo-python/src python3 -m veselo_ai.cli models --type text --limit 10
 ```
 
-## Публикация в PyPI (для мейнтейнера)
-
-```bash
-cd packages/veselo-python
-python3 -m pip install --upgrade build twine
-python3 -m build
-python3 -m twine upload dist/*
-```
-
-Документация и полная вики: [github.com/KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) · [veselo.ai/docs](https://veselo.ai/docs)
+Documentation: [github.com/KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) · [veselo.ai/en/docs](https://veselo.ai/en/docs)

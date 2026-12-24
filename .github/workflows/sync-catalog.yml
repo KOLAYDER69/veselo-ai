@@ -31,7 +31,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add catalog/models.summary.json wiki/03-models-and-pricing.md datasets/models-catalog.json datasets/models-catalog.csv datasets/benchmark-summary.md
-            git commit -m "chore(catalog): sync live veselo.ai models, ruble pricing & open dataset"
+            git commit -m "chore(catalog): sync live veselo.ai models & open dataset"
             git push
           else
             echo "Catalog is already up to date."

@@ -1,71 +1,27 @@
-# 12. Частые вопросы (FAQ)
+# Frequently Asked Questions (FAQ)
 
-## Доступность, VPN и модели
+### 1. Which SDKs and protocols are supported?
+Veselo AI supports standard **OpenAI SDKs** (`base_url="https://veselo.ai/v1"`), **Anthropic Messages SDKs & Claude Code** (`ANTHROPIC_BASE_URL="https://veselo.ai"`), **Cohere/Jina-compatible rerank** (`/v1/rerank`), and **Streamable HTTP MCP** (`https://veselo.ai/mcp`) with OAuth 2.1.
 
-### Нужен ли VPN для работы с `veselo.ai`, API и MCP?
-Нет. Сайт, Студия, 83 бесплатных инструмента, единый API (`https://veselo.ai/v1`, `/v1/messages`) и удалённый MCP-сервер (`https://veselo.ai/mcp`) работают напрямую из России без VPN и без иностранных банковских карт.
+### 2. Which models are available — and which are not?
+`GET https://veselo.ai/v1/models` exposes **210+ active models** across DeepSeek, Qwen, Z.ai GLM, Moonshot Kimi, xAI Grok, Mistral, MiniMax, Amazon Ergo, Meta Llama, Cohere, ByteDance Seedance/Seedream, Kling, Wan, ElevenLabs, Fish Audio, Cartesia, Deepgram, AssemblyAI, Suno, plus OpenAI and Google **media models** (image, TTS, STT, music). Proprietary text LLMs from OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text) are not listed in `/v1/models`.
 
-### Это оригинальные модели? Вы не подменяете ответы?
-Да, это настоящие модели. Текст ваших запросов и ответов моделей не модифицируется и не подменяется.
+### 3. How does balance holding and refunding work?
+Before executing a request, the gateway places a temporary hold covering the worst-case token/media cost, then settles exact actual usage upon completion and releases any unused remainder immediately. Failed upstream requests that return no output are automatically refunded in full.
 
-### Почему в API нет текстовых моделей ChatGPT (GPT), Claude и Gemini?
-Правообладатели OpenAI, Anthropic и Google официально не работают с Россией, поэтому их проприетарные текстовые модели (и никакие модели Anthropic) через API Весело не продаются.
-При этом на платформе **доступны**:
-- **88 текстовых моделей** других ведущих вендоров: **DeepSeek, Qwen (Alibaba), Z.ai (GLM), Moonshot AI (Kimi), xAI (Grok), Mistral AI, MiniMax, Amazon (Ergo), Meta Llama, Cohere, Tencent Hunyuan** (включая 10 версий без цензуры);
-- **медиамодели OpenAI и Google**: картинки (**GPT Image 2.6/2.5**, **Nano Banana 3/2.1/Pro**), озвучка (**OpenAI TTS**, **Gemini TTS**), распознавание речи (**Whisper**, **GPT Transcribe**, **Gemini Transcribe**) и музыка (**Lyria 4 / 3.5**);
-- **полная совместимость с протоколом Anthropic (`/v1/messages`)** для запуска **Claude Code** на доступных моделях (например, GLM-5.4, Kimi Code, DeepSeek) и **MCP-сервер** для подключения к Claude и ChatGPT.
+### 4. Does Veselo AI support Zero Data Retention (ZDR)?
+Yes. Inspect `GET /v1/models/{vendor}/{model}/endpoints` for `"zdr": true` and pass `"provider": {"zdr": true}` in your request to guarantee routing exclusively through ZDR-compliant endpoints. Audio files uploaded to `/v1/audio/transcriptions` are deleted immediately after processing.
 
-### Можно ли запускать Claude Code, Cursor, Cline и Roo Code через Весело?
-Да. Для Claude Code используется эндпоинт `https://veselo.ai` (`/v1/messages`), для Cursor, Cline, Roo Code, Kilo Code, Codex CLI, OpenCode, OpenClaw, SillyTavern и n8n — OpenAI-совместимый `https://veselo.ai/v1`. Для Claude, ChatGPT, Cursor и VS Code дополнительно работает удалённый MCP-сервер `https://veselo.ai/mcp` с входом по OAuth 2.1 без ключа.
+### 5. How do I avoid double-charging when retrying timed-out media calls?
+Send an `Idempotency-Key` header (up to 200 characters) on REST media endpoints (`/v1/images/generations`, `/v1/audio/speech`, `/v1/audio/music`, `/v1/videos`), or pass `request_id` on paid MCP tools. Retrying with the same key and identical payload returns the same result without charging twice.
 
----
-
-## Оплата, безнал и биллинг
-
-### Как пополнить счёт и какая минимальная сумма?
-- Физлица: от **100 ₽** до **15 000 ₽** за платёж — через СБП, карты РФ, T-Pay, SberPay, Mir Pay, Alfa Pay в [кабинете](https://veselo.ai/developer/wallet).
-- Юрлица и ИП: по безналичному счёту от **1 000 ₽** до **1 000 000 ₽**, **без НДС (АУСН)**, с автоматическим ежемесячным актом в PDF ([подробнее](10-business-teams-whitelabel.md)).
-
-### Есть ли бесплатный тестовый баланс для API?
-Бесплатного баланса для API нет — оплата идёт строго по факту расхода от 100 ₽, а запросы с ошибками стоят **0 ₽**. При этом на [veselo.ai/instrumenty](https://veselo.ai/instrumenty) бесплатно и без регистрации работают **83 онлайн-инструмента** (включая фото, видео, звук, PDF, текст, калькуляторы и генераторы конфигов).
-
-### Почему во время запроса на балансе списывается больше, чем итоговая цена?
-Это временное **удержание (hold)**: пока модель генерирует ответ, резервируется его максимально возможная стоимость (по `max_tokens`, либо до 32 768 токенов, если `max_tokens` не передан). Сразу после получения ответа удержание снимается и списывается только фактическая цена (`usage.cost_rub`). Чтобы уменьшить удержание, передавайте `max_tokens` с разумным запасом.
-
-### Почему ответ модели оборвался на полуслове?
-- Если `finish_reason === "length"` — сработал потолок `max_tokens` или ограничения свободного остатка при удержании. Увеличьте `max_tokens` или пополните баланс.
-- Если пришла ошибка `504 upstream_timeout` на длинном ответе — включите `stream: true` (стрим работает до **20 минут** вместо 5 минут без стриминга).
-
-### Можно ли вернуть неиспользованные деньги со счёта?
-Да, неизрасходованные оплаченные средства можно вернуть через поддержку согласно [условиям API](https://veselo.ai/legal/api) (при безналичной оплате — обратно на расчётный счёт компании). Начисленный кэшбэк деньгами не возвращается.
+### 6. Who operates Veselo AI and how do I reach support?
+Veselo AI is operated by **VSL Corp LLC**.
+- General support: [support@veselo.ai](mailto:support@veselo.ai) (Daily 07:00–17:00 UTC)
+- Billing & refunds: [payments@veselo.ai](mailto:payments@veselo.ai)
+- Business & White Label: [business@veselo.ai](mailto:business@veselo.ai)
+- Service status: [veselo.ai/en/status](https://veselo.ai/en/status)
 
 ---
 
-## Приватность, 152-ФЗ и безопасность
-
-### Вы храните тексты запросов и ответов API?
-Нет. Текст промптов и ответов не сохраняется в логах платформы. В журнале хранятся только метаданные биллинга (`request_id`, время, ключ, модель, объём токенов/единиц, цена и код статуса). Записи STT удаляются сразу после ответа.
-
-### Как использовать LLM API в российской компании с учётом 152-ФЗ?
-Рекомендуемая архитектура описана в статье [veselo.ai/blog/llm-api-152-fz-obezlichivanie-zdr-beznal](https://veselo.ai/blog/llm-api-152-fz-obezlichivanie-zdr-beznal):
-1. Обезличивать персональные данные до отправки в модель (можно протестировать бесплатным инструментом [обезличивания ПДн](https://veselo.ai/instrumenty/obezlichivanie-personalnyh-dannyh)).
-2. Выбирать маршруты провайдеров с флагом **ZDR (Zero Data Retention)** через параметр `provider.order`.
-3. Оплачивать API от юрлица по счёту без НДС и контролировать сотрудников через командные лимиты.
-
-### Можно ли вызывать API напрямую из браузера (фронтенда)?
-Нет с точки зрения безопасности: никогда не вставляйте ключ `sk-vsl-…` в клиентский JS или мобильное приложение, иначе его сможет украсть любой пользователь. Всегда проксируйте запросы через свой бэкенд.
-
-### Что делать, если API-ключ утёк?
-Немедленно отзовите ключ в [кабинете API](https://veselo.ai/developer) — он перестанет работать мгновенно — и выпустите новый с безопасным месячным лимитом.
-
----
-
-## Куда обращаться, если возникла проблема?
-
-- **Статус платформы:** [veselo.ai/status](https://veselo.ai/status)
-- **Чат поддержки:** [veselo.ai/help](https://veselo.ai/help)
-- **Почта:** [support@veselo.ai](mailto:support@veselo.ai) (ежедневно с 10:00 до 20:00 по МСК; при вопросе по API приложите `request_id` из заголовка `x-veselo-request-id`).
-
----
-
-← [Назад: Сравнение моделей и сценарии](11-comparisons-and-use-cases.md) · [На главную](../README.md)
+← [Previous: Model Selection & Use Cases](11-comparisons-and-use-cases.md) · [Back to Wiki Home](index.md)

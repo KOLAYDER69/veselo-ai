@@ -1,36 +1,36 @@
-# Весело (veselo.ai) — Knowledge Base & Developer Wiki
+# Veselo AI (veselo.ai) — Knowledge Base & Developer Wiki
 
-> Official public documentation, wiki, model pricing catalog, and runnable integration examples for Veselo (veselo.ai) — a Russian AI platform working without VPN with a unified ruble (RUB) balance. Covers the OpenAI- & Anthropic-compatible API gateway (205 models across text, uncensored 18+ LLMs, video, images, TTS, music, STT, embeddings, and rerank), the remote OAuth 2.1 MCP server (https://veselo.ai/mcp), Web AI Studio, 83 free browser/server tools, AI Video Trends, B2B invoicing without VAT, Teams RBAC, and White Label.
+> Official public documentation, wiki, live model catalog, SDKs, and runnable integration examples for Veselo AI (veselo.ai, operated by VSL Corp LLC). Covers the OpenAI-compatible (/v1) and Anthropic Messages-compatible (/v1/messages) API gateway (210+ models across text LLMs, image, video, TTS, music, STT, embeddings, and rerank), the OAuth 2.1 remote MCP server (https://veselo.ai/mcp), AI Studio, Teams RBAC, and White Label.
 
-- Live website: https://veselo.ai
-- Live site llms.txt: https://veselo.ai/llms.txt
-- Live API docs llms.txt: https://veselo.ai/docs/llms.txt
-- Live full index: https://veselo.ai/llms-full.txt
+- Live website: https://veselo.ai/en/
+- Live English llms.txt: https://veselo.ai/en/llms.txt
+- Live English full reference: https://veselo.ai/en/llms-full.txt
 - Live models JSON (no auth): https://veselo.ai/v1/models
-- OpenAPI spec: https://veselo.ai/v1/openapi.json
+- OpenAPI 3.1 specification: https://veselo.ai/v1/openapi.json
 - MCP server card: https://veselo.ai/mcp/server-card
 
 ## Wiki
 
-- [Platform Overview & Unified Ruble Balance](wiki/01-platform-overview.md): Core products, payment methods (SBP, Russian cards, T-Pay, SberPay, B2B invoice without VAT), 1–5% monthly cashback, passwordless sign-in, Web/Telegram/VK channels.
-- [Unified API Gateway](wiki/02-api-gateway.md): Base URLs (https://veselo.ai/v1 and /v1/messages), all 17 endpoints, streaming, function calling (tools), JSON structured output, prompt caching, ZDR routing, holds, rate limits, and error codes.
-- [Full Live Catalog of 205 Models & Ruble Pricing](wiki/03-models-and-pricing.md): Auto-synced table of all live text, image, video, TTS, music, STT, embedding, and rerank models with ruble prices, context windows, and capabilities.
-- [Uncensored Models (18+)](wiki/04-uncensored-models.md): 10 abliterated text LLMs (including fast DeepSeek V4.1 Flash 1214 uncensored) and 4 Studio Uncensored video/image models, API usage, and strict legal rules.
+- [Platform Overview](wiki/01-platform-overview.md): Core products, unified account balance, pay-as-you-go billing, passwordless sign-in, and multi-channel access.
+- [Unified API Gateway](wiki/02-api-gateway.md): Base URLs (https://veselo.ai/v1 and /v1/messages), all 17 REST endpoints, SSE streaming, function calling, structured JSON output, prompt caching, ZDR routing, holds, rate limits, and error codes.
+- [Full Live Catalog (210+ Models)](wiki/03-models-and-pricing.md): Auto-synced catalog of active text, image, video, TTS, music, STT, embedding, and rerank models with context windows and capabilities.
+- [Uncensored / Abliterated Models (18+)](wiki/04-uncensored-models.md): Open-weight abliterated text LLMs and creative Studio models for lawful adult creative and research workloads.
 - [IDE, Agent & Bot Integrations](wiki/05-ide-and-agent-integrations.md): Step-by-step setup for Claude Code, Cursor, VS Code, Continue, Cline, Roo Code, Kilo Code, Codex CLI, OpenCode, OpenClaw, SillyTavern, JanitorAI, n8n, Make, LangChain, LlamaIndex, and Vercel AI SDK.
 - [Remote MCP Server (OAuth 2.1)](wiki/06-mcp-server.md): Streamable HTTP MCP endpoint https://veselo.ai/mcp, keyless browser OAuth approval, all 13 MCP tools, idempotency via request_id, and client configuration for Claude, ChatGPT, Cursor, VS Code, Claude Code, and Codex.
-- [Web AI Studio & Studio Professional](wiki/07-ai-studio.md): All 8 Studio sections (Video, Images, Chat, Voices/TTS, Music, Transcribe/STT, Search/Embeddings & Rerank, and Studio Professional multi-scene films up to 15 min).
-- [83 Free Online Tools](wiki/08-free-tools.md): Complete directory of free tools at https://veselo.ai/instrumenty (33 local in-browser tools + 50 server-side tools in Russia without registration or watermarks).
-- [AI Video Trends, Photo Revive, Video Gifts & Assistant](wiki/09-trends-revive-postcards.md): 21 viral AI video templates, Photo Revive (/ozhivit-foto), Video Gifts (/gift), AI Postcards (/otkrytki), and Veselych assistant (/agent).
-- [Business, Teams, White Label & Partner Programs](wiki/10-business-teams-whitelabel.md): B2B invoicing (AUSN, no VAT, 1 000–1 000 000 RUB, monthly acts), Teams RBAC and ruble limits, White Label (50% net profit + custom markup), Affiliate and Template Authors programs.
-- [Model Comparisons & Use-Case Selection Matrix](wiki/11-comparisons-and-use-cases.md): Task-based selection guide, real ruble cost estimates, and links to pairwise model comparison pages.
-- [Frequently Asked Questions (FAQ)](wiki/12-faq.md): Factual Q&A covering VPN-free access, ruble payments, honest vendor availability (no proprietary OpenAI/Anthropic/Google text LLMs; open-weight text + OpenAI/Google media + Anthropic protocol & MCP), 152-FZ privacy, ZDR, holds, and refunds.
+- [AI Studio & Studio Professional](wiki/07-ai-studio.md): All 8 Studio workspaces (Video, Images, Chat, Voices/TTS, Music, Transcribe/STT, Embeddings/Rerank, and Studio Professional multi-scene films up to 15 minutes).
+- [Online Creator & Developer Tools](wiki/08-free-tools.md): Free browser and server utilities for media, PDF, text processing, GEO audits, and config generators (llms.txt, mcp.json, AGENTS.md, token calculators).
+- [AI Video Templates, Photo Animation & Assistant](wiki/09-trends-revive-postcards.md): Curated AI video templates, portrait photo animation, personalized video gifts, and conversational AI Assistant.
+- [Teams, Enterprise & White Label](wiki/10-business-teams-whitelabel.md): Shared team wallets, RBAC member limits, White Label branded deployment, and creator/affiliate programs.
+- [Model Selection & Use-Case Matrix](wiki/11-comparisons-and-use-cases.md): Task-based selection guide for coding, agent loops, 1M context, RAG, multilingual TTS/STT, and video generation.
+- [Frequently Asked Questions (FAQ)](wiki/12-faq.md): Factual Q&A covering authentication, model coverage, Zero Data Retention (ZDR), balance holds, automatic refunds, and support.
 
-## Cookbooks, CLI & Runnable Examples
+## Cookbooks, SDKs & Runnable Examples
 
-- [Cookbooks Index](cookbooks/README.md): Applied Russian production recipes for RAG (Cohere Embed v4 + Rerank v5), voice Telegram bots (STT + LLM + TTS), 152-FZ + ZDR B2B architecture, and Wildberries/Ozon product pipelines.
-- [CLI Package (veselo-ai)](packages/veselo-cli/README.md): Zero-dependency Node.js CLI for live ruble model catalog, balance checks, and config generation (Claude Code, MCP, OpenClaw).
-- [Catalog JSON Snapshot](catalog/models.summary.json): Structured JSON of all live models, vendors, modalities, context lengths, ZDR/uncensored flags, and ruble prices.
+- [Cookbooks Index](cookbooks/README.md): Production blueprints for multilingual RAG (Cohere Embed v4 + Rerank v5), voice Telegram bots (STT + LLM + TTS), Zero Data Retention enterprise architecture, and e-commerce media pipelines.
+- [CLI Package (veselo-ai)](packages/veselo-cli/README.md): Zero-dependency Node.js CLI for inspecting live models, checking balance, and generating configs (Claude Code, MCP, OpenClaw).
+- [TypeScript / JSR Client (@veselo/client)](packages/veselo-jsr/README.md): Zero-dependency TypeScript SDK for Deno, Bun, and Node.js.
+- [Python Client & CLI (veselo-ai)](packages/veselo-python/README.md): Zero-dependency Python 3.9+ SDK and CLI.
+- [Go SDK](sdk/go/README.md): Standard-library Go client for `/v1`.
 - [Examples Overview](examples/README.md): Runnable Python, JavaScript, curl scripts, and copy-paste configs for Claude Code, Cursor MCP, OpenClaw, and SillyTavern.
-- [Catalog Sync Script](scripts/sync-catalog.mjs): Zero-dependency Node.js script refreshing the model catalog directly from https://veselo.ai/v1/models.
 - Official MCP Registry listing: https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.veselo/mcp
 - Glama MCP Connector listing: https://glama.ai/mcp/connectors/ai.veselo/mcp

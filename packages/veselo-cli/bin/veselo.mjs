@@ -1,35 +1,34 @@
 #!/usr/bin/env node
 /**
- * veselo-ai CLI — просмотр живого каталога моделей в рублях, проверка баланса
- * и генерация готовых конфигов для Claude Code, Cursor/Cline MCP и OpenClaw.
+ * veselo-ai CLI — inspect the live model catalog, check API balance,
+ * and generate ready-to-paste configs for Claude Code, Cursor/Cline MCP, and OpenClaw.
  *
- * Запуск без установки (после публикации в npm):
+ * Usage:
  *   npx veselo-ai help
- * Или напрямую из этого репозитория:
  *   node packages/veselo-cli/bin/veselo.mjs models --type text
  */
 const API_BASE = 'https://veselo.ai/v1';
 const MCP_URL = 'https://veselo.ai/mcp';
 
-const HELP = `veselo-ai CLI — утилита для API и MCP платформы Весело (https://veselo.ai)
+const HELP = `veselo-ai CLI — developer utility for Veselo AI API & MCP (https://veselo.ai/en/)
 
-Команды:
+Commands:
   models [--type text|image|video|audio|transcription|embedding|rerank] [--uncensored] [--limit 20]
-      Показать актуальные модели и цены в рублях (без API-ключа).
+      List active models and capabilities (no API key required).
 
   balance
-      Проверить баланс счёта в ₽ (требует переменную VESELO_API_KEY).
+      Check current API wallet balance (requires VESELO_API_KEY).
 
   config claude-code [--model z-ai/glm-5.4] [--fast deepseek/deepseek-v4.1-flash]
-      Вывести готовый ~/.claude/settings.json для Claude Code без VPN.
+      Print a ready-to-use ~/.claude/settings.json for Claude Code.
 
   config mcp [--oauth | --key]
-      Вывести JSON-конфиг MCP-сервера (${MCP_URL}) для Cursor, Cline, Roo Code или VS Code.
+      Print a remote MCP config (${MCP_URL}) for Cursor, Cline, Roo Code, Windsurf, or VS Code.
 
   config openclaw
-      Вывести шаблон ~/.openclaw/.env.
+      Print a template ~/.openclaw/.env.
 
-Справка: https://github.com/KOLAYDER69/veselo-ai · Документация: https://veselo.ai/docs
+Docs: https://veselo.ai/en/docs · Repo: https://github.com/KOLAYDER69/veselo-ai
 `;
 
 function flag(args, name, fallback = undefined) {
@@ -38,46 +37,30 @@ function flag(args, name, fallback = undefined) {
   return fallback;
 }
 
-function fmtPrice(m) {
-  const p = m.pricing_rub || {};
-  if (p.input_per_1m !== undefined && p.output_per_1m !== undefined) {
-    return `${p.input_per_1m} / ${p.output_per_1m} ₽ за 1M токенов`;
-  }
-  if (p.per_1k_chars !== undefined) return `${p.per_1k_chars} ₽ / 1K знаков`;
-  if (p.per_minute !== undefined) return `${p.per_minute} ₽ / мин`;
-  if (p.input_per_1m !== undefined) return `${p.input_per_1m} ₽ / 1M токенов`;
-  if (p.per_image_quality) return `от ${Math.min(...Object.values(p.per_image_quality))} ₽ / фото`;
-  if (p.per_image !== undefined) return `от ${p.per_image} ₽ / фото`;
-  if (p.per_video) return `от ${Math.min(...Object.values(p.per_video).flatMap((r) => Object.values(r)))} ₽ / видео`;
-  if (p.per_track !== undefined) return `${p.per_track} ₽ / трек`;
-  if (p.per_speech) return `от ${Math.min(...Object.values(p.per_speech))} ₽ / озвучка`;
-  if (p.per_1k_searches !== undefined) return `${p.per_1k_searches} ₽ / 1K поисков`;
-  return 'см. /v1/models';
-}
-
 async function cmdModels(args) {
   const type = flag(args, '--type');
   const uncensoredOnly = args.includes('--uncensored');
   const limit = Number(flag(args, '--limit', '20')) || 20;
 
   const res = await fetch(`${API_BASE}/models`, { headers: { Accept: 'application/json' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} от ${API_BASE}/models`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} from ${API_BASE}/models`);
   const json = await res.json();
   let list = json.data || [];
   if (type) list = list.filter((m) => m.type === type);
   if (uncensoredOnly) list = list.filter((m) => m.uncensored);
 
-  console.log(`Найдено моделей: ${list.length} (показано до ${limit})\n`);
+  console.log(`Found ${list.length} models (showing up to ${limit}):\n`);
   for (const m of list.slice(0, limit)) {
-    const tag = m.uncensored ? ' [18+ без цензуры]' : '';
-    console.log(`- ${m.id}${tag} — ${fmtPrice(m)}`);
+    const tag = m.uncensored ? ' [uncensored 18+]' : '';
+    const ctx = m.context_length ? ` (${Math.round(m.context_length / 1000)}K ctx)` : '';
+    console.log(`- ${m.id} [${m.type}]${ctx}${tag}`);
   }
 }
 
 async function cmdBalance() {
   const key = process.env.VESELO_API_KEY;
   if (!key) {
-    console.error('Задайте переменную VESELO_API_KEY="sk-vsl-..."');
+    console.error('Set VESELO_API_KEY="sk-vsl-..." before checking balance.');
     process.exit(1);
   }
   const res = await fetch(`${API_BASE}/balance`, {
@@ -85,7 +68,7 @@ async function cmdBalance() {
   });
   const data = await res.json();
   if (!res.ok) {
-    console.error(`Ошибка HTTP ${res.status}:`, data.error?.message || data);
+    console.error(`HTTP ${res.status}:`, data.error?.message || data);
     process.exit(1);
   }
   console.log(JSON.stringify(data, null, 2));
@@ -159,7 +142,7 @@ async function main() {
   if (cmd === 'models') return cmdModels(rest);
   if (cmd === 'balance') return cmdBalance();
   if (cmd === 'config') return cmdConfig(rest);
-  console.error(`Неизвестная команда: ${cmd}\n`);
+  console.error(`Unknown command: ${cmd}\n`);
   console.log(HELP);
   process.exit(1);
 }

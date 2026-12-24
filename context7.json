@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Veselo AI",
+  "description": "Unified OpenAI- and Anthropic-compatible AI API gateway (210+ text, image, video, TTS, music, STT, embedding & rerank models), OAuth 2.1 remote MCP server (ai.veselo/mcp), SDKs, and CLI.",
+  "folders": [
+    "wiki",
+    "cookbooks",
+    "examples",
+    "packages",
+    "sdk"
+  ],
+  "excludeFolders": [
+    "catalog",
+    "datasets",
+    ".github"
+  ],
+  "rules": [
+    "Use https://veselo.ai/v1 as the OpenAI-compatible base URL and https://veselo.ai (without /v1) as the Anthropic Messages API base URL.",
+    "Use https://veselo.ai/mcp for remote Streamable HTTP MCP connections with OAuth 2.1 or Bearer API key authentication.",
+    "Verify active model IDs via GET https://veselo.ai/v1/models before hardcoding model slugs."
+  ]
+}

@@ -1,6 +1,6 @@
-"""Вызов функций (tools) и структурированный JSON-ответ через API Весело.
+"""Structured JSON output and function calling (tools) via the Veselo AI API.
 
-Запуск:
+Usage:
     export VESELO_API_KEY="sk-vsl-..."
     python3 examples/python/structured_json_and_tools.py
 """
@@ -21,8 +21,8 @@ def demo_structured_json() -> None:
             {
                 "role": "user",
                 "content": (
-                    "Извлеки из текста поля name, city и budget_rub в JSON: "
-                    "«Иван из Казани планирует бюджет 45000 рублей на запуск чат-бота»."
+                    "Extract name, city, and budget_usd as JSON from this text: "
+                    "'Alex from Berlin plans a $1,200 budget to launch a support chatbot.'"
                 ),
             }
         ],
@@ -30,7 +30,7 @@ def demo_structured_json() -> None:
         max_tokens=300,
     )
     data = json.loads(response.choices[0].message.content)
-    print("Structured JSON:", json.dumps(data, ensure_ascii=False))
+    print("Structured JSON:", json.dumps(data))
 
 
 def demo_function_calling() -> None:
@@ -39,11 +39,11 @@ def demo_function_calling() -> None:
             "type": "function",
             "function": {
                 "name": "get_order_status",
-                "description": "Возвращает статус заказа по его номеру.",
+                "description": "Returns the current status of an order by its ID.",
                 "parameters": {
                     "type": "object",
                     "properties": {
-                        "order_id": {"type": "string", "description": "Номер заказа, например ORD-1042"},
+                        "order_id": {"type": "string", "description": "Order identifier, e.g. ORD-1042"},
                     },
                     "required": ["order_id"],
                 },
@@ -53,17 +53,12 @@ def demo_function_calling() -> None:
 
     response = client.chat.completions.create(
         model="deepseek/deepseek-v4.1-flash",
-        messages=[{"role": "user", "content": "Проверь, где сейчас заказ ORD-1042?"}],
+        messages=[{"role": "user", "content": "Check the current status of order ORD-1042."}],
         tools=tools,
         tool_choice="auto",
         max_tokens=300,
     )
-    message = response.choices[0].message
-    if message.tool_calls:
-        call = message.tool_calls[0]
-        print("Tool call:", call.function.name, call.function.arguments)
-    else:
-        print("Text reply:", message.content)
+    print("Tool calls:", response.choices[0].message.tool_calls)
 
 
 if __name__ == "__main__":

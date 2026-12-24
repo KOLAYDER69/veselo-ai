@@ -1,93 +1,51 @@
-# 02. Единый API-шлюз (`veselo.ai/v1` и `/v1/messages`)
+# Unified API Gateway
 
-**API Весело** — единый шлюз к **205 моделям** от **28 вендоров** с оплатой в рублях и работой без VPN. Совместим с протоколами **OpenAI** (`/v1`) и **Anthropic Messages** (`/v1/messages`).
+The Veselo AI gateway exposes **17 REST endpoints** under `https://veselo.ai/v1`, compatible with both **OpenAI SDKs** and **Anthropic Messages SDKs / Claude Code**.
 
-- **Базовый URL (OpenAI):** `https://veselo.ai/v1`
-- **Базовый URL (Anthropic / Claude Code):** `https://veselo.ai` (клиент обращается к `POST /v1/messages`)
-- **OpenAPI 3.1 спецификация:** [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json)
-- **Живой список моделей (без ключа):** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models)
-- **Полная документация API одним файлом для ИИ:** [`https://veselo.ai/docs/llms.txt`](https://veselo.ai/docs/llms.txt)
+- **OpenAI-compatible base URL:** `https://veselo.ai/v1`
+- **Anthropic Messages base URL:** `https://veselo.ai` (SDK appends `/v1/messages`)
+- **OpenAPI 3.1 schema:** [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json)
 
-## Авторизация и ключи
+## Authentication
 
-Ключи имеют формат `sk-vsl-…` и выпускаются в кабинете [veselo.ai/developer](https://veselo.ai/developer):
+Send your API key (`sk-vsl-...`, created in [veselo.ai/developer](https://veselo.ai/developer)) via either:
 
-- Передача ключа: заголовок `Authorization: Bearer sk-vsl-…` (основной) или `x-api-key: sk-vsl-…` (для SDK Anthropic и совместимых клиентов).
-- Лимиты на ключи: до **20 активных ключей** на аккаунт, выпуск до **10 новых ключей в час**.
-- Для каждого ключа можно задать **месячный лимит расхода** от **1 ₽** до **1 000 000 ₽** (считается по московскому времени). При исчерпании лимита API возвращает `403 key_limit_reached`.
-- Отзыв ключа срабатывает немедленно. Просмотреть уже выпущенный ключ повторно можно через подтверждение одноразовым кодом в кабинете.
+- `Authorization: Bearer sk-vsl-...` (all endpoints)
+- `x-api-key: sk-vsl-...` (`POST /v1/messages` Anthropic compatibility)
 
-## Все 17 эндпоинтов API
+Public discovery endpoints (`GET /v1/models`, `GET /v1/models/{vendor}/{model}`, `GET /v1/models/{vendor}/{model}/endpoints`, `GET /v1/audio/voices`, `GET /v1/openapi.json`) require no authentication.
 
-| Метод | Путь | Назначение |
+## Endpoint Reference
+
+| Method | Path | Purpose |
 |---|---|---|
-| `GET` | `/v1/models` | Полный каталог активных моделей с ценами в ₽ и параметрами (без ключа) |
-| `GET` | `/v1/models/{vendor}/{model}` | Карточка одной модели |
-| `GET` | `/v1/models/{vendor}/{model}/endpoints` | Доступные маршруты провайдеров модели (цены, ZDR, квантизация) |
-| `POST` | `/v1/chat/completions` | Чат, стриминг SSE, `tools`, JSON-схемы, vision (картинки во входе), рассуждения |
-| `POST` | `/v1/messages` | Формат Anthropic Messages API (совместим с Claude Code и Anthropic SDK) |
-| `POST` | `/v1/images/generations` | Генерация изображений (GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine) |
-| `POST` | `/v1/videos` | Запуск асинхронной генерации видео (Seedance, Kling, Wan, Muse, HappyWan, MAGI-2, MiniMax H3) |
-| `GET` | `/v1/videos/{id}` | Статус видеозадачи (`queued`, `in_progress`, `completed`, `failed`) и ссылка на MP4 |
-| `POST` | `/v1/audio/speech` | Озвучка текста (TTS) — возвращает аудиофайл (MP3 и др.) |
-| `GET` | `/v1/audio/voices` | Каталог голосов озвучки с фильтрацией по модели, языку и полу |
-| `POST` | `/v1/audio/transcriptions` | Распознавание речи (STT) из аудиофайла до 25 МБ и до 2 часов (`text`, `srt`, `vtt`) |
-| `POST` | `/v1/audio/music` | Генерация музыкального трека (Suno v6, Google Lyria 4 / 3.5) |
-| `POST` | `/v1/embeddings` | Векторные представления текста (Cohere Embed v4 / Multilingual v3 / English v3, до 96 строк) |
-| `POST` | `/v1/rerank` | Семантическое переранжирование документов для RAG (Cohere Rerank v5 / v4, до 1 000 документов) |
-| `GET` | `/v1/balance` | Доступный остаток счёта в ₽ (бесплатный запрос для проверки ключа) |
-| `GET` | `/v1/usage` | Детализация расхода по дням и моделям (`?days=1..90`, по умолчанию 30) |
-| `GET` | `/v1/openapi.json` | Машиночитаемая OpenAPI-схема |
+| `GET` | `/v1/models` | List all 210+ live models, capabilities, modalities, and unit rates |
+| `GET` | `/v1/models/{vendor}/{model}` | Inspect metadata for a single model |
+| `GET` | `/v1/models/{vendor}/{model}/endpoints` | List routing endpoints and ZDR flags |
+| `POST` | `/v1/chat/completions` | OpenAI-compatible chat completions (JSON or SSE stream) |
+| `POST` | `/v1/messages` | Anthropic Messages completions for Claude Code & Anthropic SDKs |
+| `POST` | `/v1/images/generations` | Text-to-image generation (`url` or `b64_json`) |
+| `POST` | `/v1/videos` | Start an asynchronous AI video job (`202 Accepted`) |
+| `GET` | `/v1/videos/{id}` | Poll job progress and retrieve final video & poster URLs |
+| `POST` | `/v1/audio/speech` | Text-to-speech binary audio (`mp3`, `wav`, `opus`, `aac`, `flac`, `pcm`) |
+| `GET` | `/v1/audio/voices` | Search TTS voices by model, ISO 639-1 language, and gender |
+| `POST` | `/v1/audio/music` | Generate AI music tracks (`url` or `b64_json`) |
+| `POST` | `/v1/audio/transcriptions` | Speech-to-text & subtitle generation (`json`, `verbose_json`, `diarized_json`, `text`, `srt`, `vtt`) |
+| `POST` | `/v1/embeddings` | Semantic text embeddings (`float` or `base64`) |
+| `POST` | `/v1/rerank` | Cohere/Jina-compatible document reranking |
+| `GET` | `/v1/balance` | Inspect available balance, active holds, and team wallet info |
+| `GET` | `/v1/usage` | Daily spend and token breakdown by model (`days=1..90`) |
+| `GET` | `/v1/openapi.json` | OpenAPI 3.1 specification |
 
-## Ключевые возможности шлюза
+## Key Gateway Features
 
-1. **Прозрачная цена в каждом ответе:** фактическая стоимость запроса в рублях возвращается в теле ответа (`usage.cost_rub`) и в HTTP-заголовке `x-veselo-cost-rub`; свободный остаток — в `x-veselo-balance-rub`; идентификатор запроса — в `x-veselo-request-id`.
-2. **Стриминг (`stream: true`):** серверные события SSE до **20 минут** на один поток (первый чанк — до 2 минут, пауза посреди потока — до 3 минут). Без стриминга тайм-аут составляет 5 минут.
-3. **Кэширование промптов (Prompt Caching):** токены входа из кэша списываются по сниженной цене `cached_input_per_1m` (видно в `usage.prompt_tokens_details.cached_tokens`). Для продолжения длинного диалога на том же ключе и модели (в течение 3 минут) шлюз автоматически учитывает прошлую долю кэша при расчёте удержания.
-4. **Выбор провайдера и ZDR (Zero Data Retention):** у поддерживаемых моделей можно передать `provider: { "order": ["<id>"], "allow_fallbacks": false }` — например, чтобы маршрутизировать трафик только через узлы с флагом `zdr: true`, не хранящие содержимое запросов.
-5. **Идемпотентность для медиа:** заголовок `Idempotency-Key` (для видео, картинок, озвучки и музыки) гарантирует, что повторный запрос после сетевого обрыва или 504 вернёт уже готовый результат без повторного списания.
-6. **Умное удержание (Hold) и `max_tokens`:** перед выполнением текстового запроса на балансе временно удерживается максимально возможная цена, а после ответа списывается только фактическая стоимость. Рекомендуется всегда указывать разумный `max_tokens` (например, `2048`–`8192`) — это уменьшает размер временного удержания и позволяет запускать больше параллельных запросов при небольшом балансе.
-
-## Лимиты и тайм-ауты
-
-| Параметр | Лимит |
-|---|---|
-| Частота запросов (`POST`, включая платный MCP) | **60 запросов в минуту** на ключ |
-| Параллельных запросов в полёте | **10 одновременно** на ключ (включая стримы) |
-| Максимальный размер тела запроса | **25 МБ** |
-| Сообщений в `messages` | до **2 000** |
-| Потолок ответа без указания `max_tokens` | до **32 768 токенов** (или меньше по контексту / балансу, но не ниже 1 024) |
-| Параллельных медиазадач Студии по API | до **10** на аккаунт |
-| Файл для распознавания речи (STT) | до **25 МБ** и до **2 часов** аудио (до 4 одновременно на аккаунт) |
-| Озвучка не из Студии | до `audio.max_chars` (обычно **4 096 знаков**) |
-| Эмбеддинги | до **96 строк** за запрос |
-| Переранжирование (`POST /v1/rerank`) | до **1 000 документов** (в MCP — до 100) |
-
-## Коды ошибок и стратегия повторов
-
-Любой неудавшийся запрос стоит **0 ₽** (удержание снимается полностью; исключение — поток, оборванный клиентом посреди уже начавшейся генерации).
-
-| HTTP | Код | Повторять? | Действие клиента |
-|---|---|---|---|
-| `400` | `invalid_request` | Нет | Исправить параметры, формат сообщений или модель |
-| `401` | `missing_api_key` / `invalid_api_key` | Нет | Проверить заголовок `Authorization` / `x-api-key` и статус ключа |
-| `402` | `insufficient_balance` | Нет | Пополнить счёт (ссылка в `topup_url`) или снизить `max_tokens` |
-| `403` | `key_limit_reached` / `account_blocked` | Нет | Поднять месячный лимит ключа в кабинете |
-| `404` | `model_not_found` | Нет | Сверить `id` с `GET /v1/models` |
-| `409` | `idempotency_conflict` | По ситуации | Предыдущий запрос с этим `Idempotency-Key` ещё идёт (подождать) или использован с другим телом |
-| `413` | `payload_too_large` | Нет | Уменьшить запрос до 25 МБ (сжать аудио / передать изображение ссылкой) |
-| `429` | `rate_limited` | **Да** | Подождать число секунд из заголовка `Retry-After` |
-| `500` / `502` | `internal_error` / `upstream_error` | **Да** | Экспоненциальная пауза (1, 2, 4, 8, 16 с + jitter, до 5 попыток) |
-| `503` | `model_unavailable` | **Да** | Повторить с паузой, взять модель из поля `alternatives` или повторить медиа с тем же `Idempotency-Key` |
-| `504` | `upstream_timeout` | **Да** | Для текста включить `stream: true`; для медиа повторить с тем же `Idempotency-Key` |
-
-## Приватность данных в API
-
-- Содержимое промптов и ответов **не сохраняется** в журналах платформы. В биллинговом журнале хранятся только `request_id`, время, ключ, модель, число токенов/единиц, цена и код ответа.
-- Аудиозаписи для STT удаляются с сервера сразу после возврата ответа (в том числе при ошибке).
-- Имя пользователя, почта и платёжные реквизиты аккаунта **никогда** не передаются вместе с запросом к модели.
-- Подробно: [veselo.ai/docs/privacy](https://veselo.ai/docs/privacy) и [разбор внедрения по 152-ФЗ](https://veselo.ai/blog/llm-api-152-fz-obezlichivanie-zdr-beznal).
+- **Streaming (SSE):** pass `"stream": true` on `/v1/chat/completions` or `/v1/messages`. Pass `"stream_options": {"include_usage": true}` to receive token usage in the final chunk.
+- **Tool Calling & Structured JSON:** full OpenAI `tools` / `tool_choice` / `response_format` and Anthropic `tools` / `thinking` block support on capable models.
+- **Prompt Caching:** models exposing cached input pricing automatically discount cache hits (`prompt_tokens_details.cached_tokens`).
+- **Zero Data Retention (ZDR) & Routing:** pass `"provider": {"zdr": true}` to restrict execution strictly to Zero Data Retention endpoints, or control routing with `order`, `only`, `ignore`, and `allow_fallbacks`.
+- **Idempotency:** pass `Idempotency-Key` (up to 200 chars) on `/v1/images/generations`, `/v1/audio/speech`, `/v1/audio/music`, and `/v1/videos` so retries after network drops never double-charge.
+- **Response Headers:** every call returns `x-request-id` (`req_...`) and standard `x-ratelimit-*` headers.
 
 ---
 
-← [Назад: Обзор платформы](01-platform-overview.md) · [На главную](../README.md) · [Далее: Каталог 205 моделей и цены →](03-models-and-pricing.md)
+← [Previous: Platform Overview](01-platform-overview.md) · [Next: Live Model Catalog →](03-models-and-pricing.md)

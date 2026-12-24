@@ -1,6 +1,6 @@
-"""RAG-пайплайн на API Весело: эмбеддинги Cohere Embed v4 + переранжирование Cohere Rerank v5.
+"""RAG retrieval pipeline on Veselo AI: Cohere Embed v4 embeddings + Cohere Rerank v5.
 
-Запуск:
+Usage:
     export VESELO_API_KEY="sk-vsl-..."
     python3 examples/python/embeddings_and_rerank.py
 """
@@ -13,12 +13,12 @@ API_BASE = "https://veselo.ai/v1"
 API_KEY = os.environ["VESELO_API_KEY"]
 
 DOCUMENTS = [
-    "Возврат неизрасходованных средств по счёту выполняется через поддержку по условиям оферты.",
-    "Доставка заказов по Москве занимает 1–2 рабочих дня.",
-    "Оплатить API Весело можно по СБП, картой российского банка или по безналичному счёту без НДС.",
-    "Удалённый MCP-сервер доступен по адресу https://veselo.ai/mcp и поддерживает вход по OAuth 2.1.",
+    "Unused balance refunds are handled via support according to the Payment Terms.",
+    "Standard express shipping arrives within 1-2 business days.",
+    "Team wallets let administrators set per-member monthly API spend caps.",
+    "The remote MCP server at https://veselo.ai/mcp supports keyless OAuth 2.1 login.",
 ]
-QUERY = "Как оплатить API от компании без НДС?"
+QUERY = "How can I connect Veselo MCP without pasting an API key?"
 
 
 def cosine_similarity(a: list[float], b: list[float]) -> float:
@@ -31,7 +31,6 @@ def cosine_similarity(a: list[float], b: list[float]) -> float:
 def main() -> None:
     client = OpenAI(base_url=API_BASE, api_key=API_KEY)
 
-    # 1. Получаем эмбеддинги запроса и документов
     emb = client.embeddings.create(
         model="cohere/embed-v4.0",
         input=[QUERY, *DOCUMENTS],
@@ -39,12 +38,11 @@ def main() -> None:
     query_vec = emb.data[0].embedding
     doc_vecs = [item.embedding for item in emb.data[1:]]
 
-    print("1) Косинусная близость (cohere/embed-v4.0):")
+    print("1) Cosine similarity (cohere/embed-v4.0):")
     for idx, vec in enumerate(doc_vecs):
-        print(f"   [{idx}] score={cosine_similarity(query_vec, vec):.4f} — {DOCUMENTS[idx]}")
+        print(f"   [{idx}] score={cosine_similarity(query_vec, vec):.4f} -- {DOCUMENTS[idx]}")
 
-    # 2. Точное переранжирование топ-кандидатов через /v1/rerank
-    res = requests.post(
+    rerank = requests.post(
         f"{API_BASE}/rerank",
         headers={"Authorization": f"Bearer {API_KEY}"},
         json={
@@ -52,13 +50,14 @@ def main() -> None:
             "query": QUERY,
             "documents": DOCUMENTS,
             "top_n": 2,
+            "return_documents": True,
         },
-        timeout=60,
+        timeout=30,
     )
-    res.raise_for_status()
-    print("\n2) Переранжирование (cohere/rerank-v5.0-fast):")
-    for item in res.json()["results"]:
-        print(f"   [{item['index']}] score={item['relevance_score']:.4f} — {DOCUMENTS[item['index']]}")
+    rerank.raise_for_status()
+    print("\n2) Cross-encoder rerank (cohere/rerank-v5.0-fast):")
+    for item in rerank.json()["results"]:
+        print(f"   [{item['index']}] score={item['relevance_score']:.4f} -- {item['document']['text']}")
 
 
 if __name__ == "__main__":

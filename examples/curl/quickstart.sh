@@ -1,28 +1,28 @@
 #!/usr/bin/env bash
-# Быстрая проверка API Весело (https://veselo.ai/v1) через curl.
-# Использование:
+# Quick verification script for the Veselo AI API (https://veselo.ai/v1) using curl.
+# Usage:
 #   export VESELO_API_KEY="sk-vsl-..."
 #   bash examples/curl/quickstart.sh
 set -euo pipefail
 
 API_BASE="https://veselo.ai/v1"
 
-echo "==> 1. Публичный каталог моделей (без авторизации, первые 5)"
+echo "==> 1. Public model catalog (no auth required)"
 curl -sS "${API_BASE}/models" | head -c 500
 echo -e "\n"
 
 if [ -z "${VESELO_API_KEY:-}" ]; then
-  echo "Установите переменную VESELO_API_KEY для авторизованных запросов:"
+  echo "Set VESELO_API_KEY to run authenticated endpoints:"
   echo '  export VESELO_API_KEY="sk-vsl-..."'
   exit 0
 fi
 
-echo "==> 2. Проверка баланса (бесплатный запрос)"
+echo "==> 2. Account balance check (free read endpoint)"
 curl -sS "${API_BASE}/balance" \
   -H "Authorization: Bearer ${VESELO_API_KEY}"
 echo -e "\n"
 
-echo "==> 3. Текстовый запрос (POST /v1/chat/completions)"
+echo "==> 3. Chat completion (POST /v1/chat/completions)"
 curl -sS "${API_BASE}/chat/completions" \
   -H "Authorization: Bearer ${VESELO_API_KEY}" \
   -H "Content-Type: application/json" \
@@ -30,22 +30,23 @@ curl -sS "${API_BASE}/chat/completions" \
     "model": "deepseek/deepseek-v4.1-flash",
     "max_tokens": 200,
     "messages": [
-      {"role": "user", "content": "Привет! Назови 3 преимущества оплаты API в рублях."}
+      {"role": "user", "content": "Give 3 key benefits of using a unified multi-modal AI gateway."}
     ]
   }'
 echo -e "\n"
 
-echo "==> 4. Семантическое переранжирование (POST /v1/rerank)"
+echo "==> 4. Semantic document rerank (POST /v1/rerank)"
 curl -sS "${API_BASE}/rerank" \
   -H "Authorization: Bearer ${VESELO_API_KEY}" \
   -H "Content-Type: application/json" \
   -d '{
     "model": "cohere/rerank-v5.0-fast",
-    "query": "Как оплатить API от ООО без НДС?",
+    "query": "How does remote MCP authentication work?",
+    "top_n": 2,
     "documents": [
-      "Оплата для юрлиц и ИП по счёту от 1 000 ₽ без НДС (АУСН).",
-      "Доставка товаров по Москве занимает один день."
-    ],
-    "top_n": 1
+      "Veselo AI MCP uses Streamable HTTP with OAuth 2.1 PKCE and Dynamic Client Registration.",
+      "Video jobs return HTTP 202 and can be polled via GET /v1/videos/{id}.",
+      "Embeddings return float or base64 vectors compatible with OpenAI SDKs."
+    ]
   }'
-echo ""
+echo -e "\n"

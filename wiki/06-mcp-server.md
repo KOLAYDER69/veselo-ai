@@ -1,59 +1,33 @@
-# 06. Удалённый MCP-сервер (`https://veselo.ai/mcp`)
+# Remote MCP Server (`ai.veselo/mcp`)
 
-**MCP-сервер Весело** позволяет ИИ-помощникам (**Claude, ChatGPT, Claude Code, Cursor, VS Code, Codex, Cline, Roo Code**) напрямую генерировать видео, рисовать картинки, озвучивать текст, писать музыку, расшифровывать аудио, переранжировать документы, спрашивать другие языковые модели и проверять баланс с оплатой в рублях и без VPN.
+Veselo AI provides a stateless **Streamable HTTP** Model Context Protocol (MCP) server at **`https://veselo.ai/mcp`** supporting **OAuth 2.1** (PKCE `S256` + RFC 7591 Dynamic Client Registration) as well as standard Bearer API keys.
 
 - **Endpoint:** `https://veselo.ai/mcp`
-- **Протокол:** Streamable HTTP, JSON-RPC 2.0, без сессий (`2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`)
-- **Карточка сервера (MCP Server Card):** [`https://veselo.ai/mcp/server-card`](https://veselo.ai/mcp/server-card)
-- **Авторизация:**
-  1. **Без ключа (OAuth 2.1)** — клиент открывает `veselo.ai`, вы входите (Telegram, Яндекс ID, VK ID или почта), выбираете личный или командный счёт, при желании ставите месячный лимит в ₽ и нажимаете «Разрешить».
-  2. **По API-ключу** — заголовок `Authorization: Bearer sk-vsl-…` для клиентов без браузерного OAuth.
-- **Быстрое подключение в один клик:** [veselo.ai/connect](https://veselo.ai/connect)
-- **Официальная документация:** [veselo.ai/docs/mcp](https://veselo.ai/docs/mcp)
+- **Server Card (SEP-2127):** [`https://veselo.ai/mcp/server-card`](https://veselo.ai/mcp/server-card)
+- **OAuth Protected Resource Metadata (RFC 9728):** `https://veselo.ai/.well-known/oauth-protected-resource/mcp`
+- **OAuth Authorization Server Metadata (RFC 8414):** `https://veselo.ai/.well-known/oauth-authorization-server`
+- **One-Click Connect Page:** [`https://veselo.ai/en/connect`](https://veselo.ai/en/connect)
+- **Official MCP Registry:** `ai.veselo/mcp` (`v1.2.0`) · [Glama Listing](https://glama.ai/mcp/connectors/ai.veselo/mcp)
 
-## Все 13 инструментов MCP-сервера
+## Recommended Setup: OAuth 2.1 (Keyless)
 
-| Инструмент | Оплата | Аргументы | Что делает |
-|---|---|---|---|
-| `list_models` | Бесплатно | `type`, `query`, `limit` | Возвращает актуальные модели и цены в ₽ (`text`, `image`, `video`, `audio`, `transcription`, `embedding`, `rerank`) |
-| `get_model` | Бесплатно | `id` | Подробная карточка модели: пределы, цены, голоса, форматы, ссылка на страницу |
-| `list_voices` | Бесплатно | `model`, `language`, `gender`, `query`, `limit`, `cursor` | Каталог голосов озвучки с фильтрами по языку и полу |
-| `get_balance` | Бесплатно | — | Доступный остаток счёта в ₽ |
-| `get_usage` | Бесплатно | `days` (1–90, по умолчанию 30) | Сводка расхода по дням и моделям |
-| `get_video` | Бесплатно | `id` | Проверка статуса видеозадачи и получение ссылки на готовый MP4 |
-| `chat` | Платно | `model`; `prompt` или `messages`; `system`, `max_tokens`, `temperature`, `provider` | Запрос к любой текстовой модели каталога, возвращает ответ и цену в ₽ |
-| `generate_image` | Платно | `model`, `prompt`; `aspect_ratio`, `quality`, `n`, `request_id` | Генерация изображений (GPT Image, Nano Banana, Seedream, Qwen Image, Grok Imagine) |
-| `generate_video` | Платно | `model`, `prompt`; `duration`, `resolution`, `aspect_ratio`, `audio`, `request_id` | Запуск генерации видео (Seedance, Kling, Wan, Muse, HappyWan, MAGI-2, MiniMax H3) |
-| `generate_speech` | Платно | `model`, `input`; `voice`, `response_format`, `instructions`, `request_id` | Синтез речи любой моделью TTS (ElevenLabs, Fish Audio, Gemini TTS, Seed TTS, MiniMax и др.) |
-| `generate_music` | Платно | `model`, `prompt`, `request_id` | Генерация музыкального трека (Suno v6, Google Lyria 4 / 3.5) |
-| `transcribe_audio` | Платно | `url`, `model`; `language`, `format` (`text`/`srt`/`vtt`), `request_id` | Распознавание речи по прямой `https://`-ссылке (до 25 МБ) |
-| `rerank_documents` | Платно | `query`, `documents` (до 100); `top_n`, `model`, `request_id` | Сортировка документов по семантической релевантности (Cohere Rerank) |
+Add the remote URL to your MCP client configuration (Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf, or Codex):
 
-## Защита от двойного списания (`request_id`)
-
-Все платные медиа- и сервисные инструменты (кроме `chat`) принимают необязательный параметр `request_id` (строка до 200 символов, аналог `Idempotency-Key`):
-
-- Повторный вызов после сетевого обрыва с тем же `request_id` и теми же аргументами вернёт готовый результат без повторной оплаты.
-- Повторный вызов того же `request_id` с другими аргументами вернёт ошибку `idempotency_conflict`.
-- Ошибки инструментов не списывают деньги со счёта.
-
-## Примеры подключения
-
-### Claude, ChatGPT и Codex (OAuth 2.1 без ключа)
-Добавьте удалённый MCP-сервер с адресом `https://veselo.ai/mcp` в настройках интеграций/коннекторов приложения и подтвердите вход в браузере (подробные шаги и кнопки быстрого добавления — на [veselo.ai/connect](https://veselo.ai/connect)).
-
-### Claude Code (CLI)
-```bash
-# Без ключа (через OAuth-вход в браузере):
-claude mcp add --transport http veselo https://veselo.ai/mcp
-
-# Или с API-ключом:
-claude mcp add --transport http veselo https://veselo.ai/mcp \
-  --header "Authorization: Bearer $VESELO_API_KEY"
+```json
+{
+  "mcpServers": {
+    "veselo": {
+      "url": "https://veselo.ai/mcp"
+    }
+  }
+}
 ```
 
-### Cursor / Cline / Roo Code (`mcp.json`)
-Готовый файл конфигурации лежит в [`examples/configs/cursor-mcp.json`](../examples/configs/cursor-mcp.json):
+On first connection, the server responds with `401 Unauthorized` + `WWW-Authenticate: Bearer resource_metadata="..."`. Your client opens the browser approval screen where you sign in, set an optional monthly spend cap, and approve access.
+
+## Alternative Setup: Bearer API Key
+
+For MCP clients without OAuth 2.1 support:
 
 ```json
 {
@@ -62,17 +36,31 @@ claude mcp add --transport http veselo https://veselo.ai/mcp \
       "type": "streamableHttp",
       "url": "https://veselo.ai/mcp",
       "headers": {
-        "Authorization": "Bearer sk-vsl-ТВОЙ_КЛЮЧ"
+        "Authorization": "Bearer sk-vsl-YOUR_API_KEY"
       }
     }
   }
 }
 ```
 
-### Управление подключёнными приложениями
+## Available MCP Tools (13 Tools)
 
-Все активные OAuth-подключения MCP отображаются в [кабинете API](https://veselo.ai/developer): для каждого клиента можно изменить месячный лимит расхода или мгновенно отозвать доступ кнопкой «Отключить».
+| Tool | Description | Idempotent (`request_id`) |
+|---|---|---|
+| `list_models` | Filter active models by type (`text`, `image`, `video`, `audio`, `transcription`, `embedding`, `rerank`) or search query | — |
+| `get_model` | Retrieve full parameters, modalities, and rates for a model | — |
+| `list_voices` | Browse TTS voices by model, ISO 639-1 language, and gender | — |
+| `chat` | Run a completion on any active text LLM | — |
+| `generate_image` | Generate images from a prompt | Yes |
+| `generate_video` | Start an async AI video generation job | Yes |
+| `get_video` | Poll status and retrieve video download URL | — |
+| `generate_speech` | Synthesize text-to-speech audio | Yes |
+| `generate_music` | Compose an AI music track | Yes |
+| `transcribe_audio` | Transcribe a public HTTPS audio/video URL | Yes |
+| `rerank_documents` | Rerank up to 100 documents against a query | Yes |
+| `get_balance` | Check available account/team balance | — |
+| `get_usage` | Inspect recent API and MCP spend | — |
 
 ---
 
-← [Назад: Интеграции с IDE и агентами](05-ide-and-agent-integrations.md) · [На главную](../README.md) · [Далее: Веб-Студия ИИ →](07-ai-studio.md)
+← [Previous: IDE & Agent Integrations](05-ide-and-agent-integrations.md) · [Next: AI Studio & Studio Pro →](07-ai-studio.md)

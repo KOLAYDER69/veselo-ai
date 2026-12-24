@@ -1,210 +1,210 @@
-id,type,name,vendor,context_length,max_output_tokens,price_unit,price_primary_rub,price_secondary_rub,cached_input_per_1m_rub,capabilities,uncensored,zdr,url,updated_at
-deepseek/deepseek-v4.1-flash,text,DeepSeek V4.1 Flash 1017,DeepSeek,1048576,262144,per_1m_tokens,1.61,10.3,0.23,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/deepseek/deepseek-v4.1-flash,2026-12-24
-minimax/minimax-m3.1-flash,text,MiniMax M3.1 Flash,MiniMax,1048576,512000,per_1m_tokens,2.29,9.15,0.23,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/minimax/minimax-m3.1-flash,2026-12-24
-deepseek/deepseek-v4.1-flash-1214,text,DeepSeek V4.1 Flash 1214,DeepSeek,1048576,131072,per_1m_tokens,4.58,13.73,0.35,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-1214,2026-12-24
-tencent/hy-mt2-lite,text,Hy-MT2 Lite,Tencent (Hunyuan),8000,4000,per_1m_tokens,5.04,20.25,,,false,false,https://veselo.ai/models/tencent/hy-mt2-lite,2026-12-24
-qwen/qwen4-35b-a3b-uncensored,text,Qwen4 35B A3B без цензуры,Qwen (Alibaba),1048576,1000000,per_1m_tokens,6.04,19.31,0.91,json_mode;long_context_1m;prompt_cache;reasoning;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/qwen/qwen4-35b-a3b-uncensored,2026-12-24
-z-ai/glm-4.7-flashx,text,GLM-4.7 FlashX,Z.ai (GLM),200000,128000,per_1m_tokens,8.01,45.75,1.15,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-4.7-flashx,2026-12-24
-z-ai/glm-4-air,text,GLM-4 Air,Z.ai (GLM),,,per_1m_tokens,8.17,8.17,,,false,false,https://veselo.ai/models/z-ai/glm-4-air,2026-12-24
-tencent/hy-mt2-plus,text,Hy-MT2 Plus,Tencent (Hunyuan),8000,4000,per_1m_tokens,8.47,33.75,,,false,false,https://veselo.ai/models/tencent/hy-mt2-plus,2026-12-24
-tencent/hy-mt2-pro,text,Hy-MT2 Pro,Tencent (Hunyuan),8000,4000,per_1m_tokens,8.47,33.75,,,false,false,https://veselo.ai/models/tencent/hy-mt2-pro,2026-12-24
-mistralai/mistral-small-2503,text,Mistral Small 3.1,Mistral AI,131072,4096,per_1m_tokens,11.44,34.32,,json_mode;tools;vision,false,false,https://veselo.ai/models/mistralai/mistral-small-2503,2026-12-24
-qwen/qwen3.5-flash,text,Qwen3.5 Flash,Qwen (Alibaba),,,per_1m_tokens,11.44,45.75,1.15,prompt_cache,false,false,https://veselo.ai/models/qwen/qwen3.5-flash,2026-12-24
-deepseek/deepseek-v4.1-flash-1214-uncensored,text,DeepSeek V4.1 Flash 1214 без цензуры,DeepSeek,1048576,1000000,per_1m_tokens,13.28,45.86,2.3,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-1214-uncensored,2026-12-24
-deepseek/deepseek-v4.1-flash-uncensored,text,DeepSeek V4.1 Flash 1214 без цензуры (авто),DeepSeek,1048576,1000000,per_1m_tokens,13.28,45.86,2.3,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-uncensored,2026-12-24
-deepseek/deepseek-v4.1-flash-uncensored-express,text,DeepSeek V4.1 Flash 1214 Express без цензуры,DeepSeek,1048576,131072,per_1m_tokens,13.73,51.47,2.86,json_mode;long_context_1m;prompt_cache;reasoning;tools;uncensored;vision,true,false,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-uncensored-express,2026-12-24
-z-ai/glm-5.3-flash-uncensored,text,GLM 5.3 Flash без цензуры,Z.ai (GLM),1048576,1000000,per_1m_tokens,14.48,60.34,3.02,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/z-ai/glm-5.3-flash-uncensored,2026-12-24
-tencent/hy3,text,Tencent Hy3,Tencent (Hunyuan),256000,128000,per_1m_tokens,15.1,60.39,3.78,prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/tencent/hy3,2026-12-24
-z-ai/glm-4-long,text,GLM-4 Long,Z.ai (GLM),,,per_1m_tokens,16.34,16.34,,,false,false,https://veselo.ai/models/z-ai/glm-4-long,2026-12-24
-z-ai/glm-5.3-flash,text,GLM-5.3 Flash,Z.ai (GLM),1000000,128000,per_1m_tokens,17.16,57.19,3.44,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/z-ai/glm-5.3-flash,2026-12-24
-bytedance/dola-seed-sc,text,Dola Seed SC,ByteDance,,,per_1m_tokens,22.88,91.5,4.58,prompt_cache;tools,false,false,https://veselo.ai/models/bytedance/dola-seed-sc,2026-12-24
-meta-llama/llama-4-scout-17b-16e-instruct,text,Llama 4 Scout,Meta Llama,10000000,8192,per_1m_tokens,22.88,89.22,,long_context_1m;vision,false,false,https://veselo.ai/models/meta-llama/llama-4-scout-17b-16e-instruct,2026-12-24
-x-ai/grok-4-1-fast-non-reasoning,text,Grok 4.1 Fast без рассуждений,xAI (Grok),2000000,32768,per_1m_tokens,22.88,57.19,,long_context_1m;tools,false,false,https://veselo.ai/models/x-ai/grok-4-1-fast-non-reasoning,2026-12-24
-x-ai/grok-4-1-fast-reasoning,text,Grok 4.1 Fast,xAI (Grok),2000000,32768,per_1m_tokens,22.88,57.19,,long_context_1m;reasoning;tools,false,false,https://veselo.ai/models/x-ai/grok-4-1-fast-reasoning,2026-12-24
-z-ai/glm-4.5-air,text,GLM-4.5 Air,Z.ai (GLM),128000,96000,per_1m_tokens,22.88,125.82,3.44,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-4.5-air,2026-12-24
-qwen/qwen3.8-27b-uncensored,text,Qwen3.8 27B без цензуры,Qwen (Alibaba),524288,32768,per_1m_tokens,25.34,177.38,22.81,json_mode;prompt_cache;reasoning;tools;uncensored;web_search;zdr,true,true,https://veselo.ai/models/qwen/qwen3.8-27b-uncensored,2026-12-24
-meta-llama/llama-4-maverick-17b-128e-instruct-fp8,text,Llama 4 Maverick,Meta Llama,1000000,8192,per_1m_tokens,28.6,114.38,,long_context_1m;vision,false,false,https://veselo.ai/models/meta-llama/llama-4-maverick-17b-128e-instruct-fp8,2026-12-24
-moonshotai/kimi-k3.1-pro,text,Kimi K3.1 Pro,Moonshot AI (Kimi),1048576,131072,per_1m_tokens,28.6,285.94,17.16,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/moonshotai/kimi-k3.1-pro,2026-12-24
-qwen/qwen3.5-35b-a3b,text,Qwen3.5 35B-A3B,Qwen (Alibaba),262144,65536,per_1m_tokens,28.6,228.75,,json_mode;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.5-35b-a3b,2026-12-24
-qwen/qwen3.6-flash,text,Qwen3.6 Flash,Qwen (Alibaba),1000000,65536,per_1m_tokens,28.6,171.56,2.86,json_mode;long_context_1m;prompt_cache;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.6-flash,2026-12-24
-deepseek/deepseek-v4-flash,text,DeepSeek V4 Flash,DeepSeek,1000000,65536,per_1m_tokens,34.32,137.25,0.69,long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/deepseek/deepseek-v4-flash,2026-12-24
-deepseek/deepseek-v4-flash-vision-exp,text,DeepSeek V4 Flash Vision Exp,DeepSeek,1000000,,per_1m_tokens,34.32,137.25,0.69,long_context_1m;prompt_cache;tools;vision,false,false,https://veselo.ai/models/deepseek/deepseek-v4-flash-vision-exp,2026-12-24
-minimax/minimax-m2.7,text,MiniMax M2.7,MiniMax,,,per_1m_tokens,34.32,137.25,6.87,prompt_cache;tools,false,false,https://veselo.ai/models/minimax/minimax-m2.7,2026-12-24
-qwen/qwen3.5-27b,text,Qwen3.5 27B,Qwen (Alibaba),262144,65536,per_1m_tokens,34.32,274.5,,json_mode;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.5-27b,2026-12-24
-deepseek/deepseek-v4.1-flash-1017-uncensored,text,DeepSeek V4.1 Flash 1017 без цензуры,DeepSeek,1048576,943718,per_1m_tokens,36.2,144.8,3.62,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored,2026-12-24
-z-ai/glm-5.3-flashx,text,GLM-5.3 FlashX,Z.ai (GLM),1000000,128000,per_1m_tokens,42.32,142.97,8.58,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/z-ai/glm-5.3-flashx,2026-12-24
-qwen/qwen3.6-35b-a3b,text,Qwen3.6 35B-A3B,Qwen (Alibaba),262144,65536,per_1m_tokens,42.89,257.34,,tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.6-35b-a3b,2026-12-24
-mistralai/mistral-medium-2505,text,Mistral Medium 3,Mistral AI,131072,32768,per_1m_tokens,45.75,137.25,,json_mode;tools;vision,false,false,https://veselo.ai/models/mistralai/mistral-medium-2505,2026-12-24
-qwen/qwen3.5-122b-a10b,text,Qwen3.5 122B-A10B,Qwen (Alibaba),,,per_1m_tokens,45.75,366,,,false,false,https://veselo.ai/models/qwen/qwen3.5-122b-a10b,2026-12-24
-qwen/qwen3.5-plus,text,Qwen3.5 Plus,Qwen (Alibaba),1000000,65536,per_1m_tokens,45.75,274.5,4.58,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.5-plus,2026-12-24
-deepseek/deepseek-v4-flash-0731,text,DeepSeek V4 Flash 0731,DeepSeek,,,per_1m_tokens,50.33,150.98,5.04,prompt_cache,false,false,https://veselo.ai/models/deepseek/deepseek-v4-flash-0731,2026-12-24
-mistralai/mistral-large-3,text,Mistral Large 3,Mistral AI,262144,32768,per_1m_tokens,57.19,171.56,5.72,json_mode;prompt_cache;tools;vision,false,false,https://veselo.ai/models/mistralai/mistral-large-3,2026-12-24
-qwen/qwen3.6-plus,text,Qwen3.6 Plus,Qwen (Alibaba),1000000,65536,per_1m_tokens,57.19,343.12,5.72,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.6-plus,2026-12-24
-z-ai/glm-4v-plus,text,GLM-4V Plus,Z.ai (GLM),,,per_1m_tokens,65.36,65.36,,vision,false,false,https://veselo.ai/models/z-ai/glm-4v-plus,2026-12-24
-minimax/minimax-m3,text,MiniMax M3,MiniMax,1000000,32768,per_1m_tokens,68.63,274.5,13.73,long_context_1m;prompt_cache;tools,false,false,https://veselo.ai/models/minimax/minimax-m3,2026-12-24
-moonshotai/kimi-k2.5,text,Kimi K2.5,Moonshot AI (Kimi),262144,32768,per_1m_tokens,68.63,343.12,11.44,prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/moonshotai/kimi-k2.5,2026-12-24
-qwen/qwen3.5-397b-a17b,text,Qwen3.5 397B-A17B,Qwen (Alibaba),262144,65536,per_1m_tokens,68.63,411.75,,json_mode;reasoning;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.5-397b-a17b,2026-12-24
-qwen/qwen3.6-27b,text,Qwen3.6 27B,Qwen (Alibaba),262144,65536,per_1m_tokens,68.63,68.63,,json_mode;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.6-27b,2026-12-24
-z-ai/glm-4.5,text,GLM-4.5,Z.ai (GLM),128000,96000,per_1m_tokens,68.63,251.63,12.59,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-4.5,2026-12-24
-z-ai/glm-4.6,text,GLM-4.6,Z.ai (GLM),200000,128000,per_1m_tokens,68.63,251.63,12.59,prompt_cache;reasoning,false,false,https://veselo.ai/models/z-ai/glm-4.6,2026-12-24
-z-ai/glm-4.7,text,GLM-4.7,Z.ai (GLM),200000,128000,per_1m_tokens,68.63,251.63,12.59,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-4.7,2026-12-24
-deepseek/deepseek-v4.1-flash-express,text,DeepSeek V4.1 Flash 1214 Express,DeepSeek,1048576,1048576,per_1m_tokens,78.2,312.77,1.57,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision;web_search;zdr,false,true,https://veselo.ai/models/deepseek/deepseek-v4.1-flash-express,2026-12-24
-mistralai/mistral-large-4,text,Mistral Large 4,Mistral AI,1000000,32768,per_1m_tokens,80.07,240.19,8.01,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/mistralai/mistral-large-4,2026-12-24
-meta-llama/llama-3.3-70b-instruct,text,Llama 3.3 70B,Meta Llama,128000,8192,per_1m_tokens,81.21,81.21,,,false,false,https://veselo.ai/models/meta-llama/llama-3.3-70b-instruct,2026-12-24
-z-ai/glm-4-plus,text,GLM-4 Plus,Z.ai (GLM),,,per_1m_tokens,81.7,81.7,,,false,false,https://veselo.ai/models/z-ai/glm-4-plus,2026-12-24
-z-ai/glm-3-turbo,text,GLM-3 Turbo,Z.ai (GLM),,,per_1m_tokens,81.71,81.71,,,false,false,https://veselo.ai/models/z-ai/glm-3-turbo,2026-12-24
-tencent/hy4-preview,text,Tencent Hy4 Preview,Tencent (Hunyuan),1000000,64000,per_1m_tokens,95.39,286.05,4.81,long_context_1m;prompt_cache,false,false,https://veselo.ai/models/tencent/hy4-preview,2026-12-24
-moonshotai/kimi-k2.6,text,Kimi K2.6,Moonshot AI (Kimi),262144,32768,per_1m_tokens,108.66,457.5,18.3,prompt_cache;reasoning,false,false,https://veselo.ai/models/moonshotai/kimi-k2.6,2026-12-24
-moonshotai/kimi-k2.7-code,text,Kimi K2.7 Code,Moonshot AI (Kimi),262144,32768,per_1m_tokens,108.66,457.5,21.74,prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/moonshotai/kimi-k2.7-code,2026-12-24
-amazon/ergo-1.0,text,Amazon Ergo 1.0,Amazon,1048576,131072,per_1m_tokens,114.38,343.12,4.58,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/amazon/ergo-1.0,2026-12-24
-moonshotai/kimi-k3.1-pro-fast,text,Kimi K3.1 Pro Fast,Moonshot AI (Kimi),1048576,131072,per_1m_tokens,114.38,514.68,17.16,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/moonshotai/kimi-k3.1-pro-fast,2026-12-24
-z-ai/glm-5,text,GLM-5,Z.ai (GLM),200000,128000,per_1m_tokens,114.38,366,22.88,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5,2026-12-24
-z-ai/glm-5.3-uncensored,text,GLM 5.3 без цензуры,Z.ai (GLM),1048576,1000000,per_1m_tokens,120.67,241.33,18.1,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;web_search;zdr,true,true,https://veselo.ai/models/z-ai/glm-5.3-uncensored,2026-12-24
-z-ai/glm-4.5-airx,text,GLM-4.5 AirX,Z.ai (GLM),,,per_1m_tokens,125.82,514.68,25.17,prompt_cache,false,false,https://veselo.ai/models/z-ai/glm-4.5-airx,2026-12-24
-amazon/ergo-uncensored,text,Ergo без цензуры,Amazon,1048576,131072,per_1m_tokens,132.74,401.82,39.82,json_mode;long_context_1m;prompt_cache;reasoning;tools;uncensored;web_search,true,false,https://veselo.ai/models/amazon/ergo-uncensored,2026-12-24
-z-ai/glm-5-turbo,text,GLM-5 Turbo,Z.ai (GLM),200000,128000,per_1m_tokens,137.25,457.5,27.45,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5-turbo,2026-12-24
-z-ai/glm-5.4-uncensored,text,GLM 5.4 без цензуры,Z.ai (GLM),1048576,131072,per_1m_tokens,137.25,251.63,18.3,json_mode;long_context_1m;prompt_cache;reasoning;tools;uncensored;vision,true,false,https://veselo.ai/models/z-ai/glm-5.4-uncensored,2026-12-24
-z-ai/glm-5v-turbo,text,GLM-5V Turbo,Z.ai (GLM),200000,128000,per_1m_tokens,137.25,457.5,27.45,json_mode;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/z-ai/glm-5v-turbo,2026-12-24
-x-ai/grok-4.20-0309-non-reasoning,text,Grok 4.20 без рассуждений,xAI (Grok),1000000,32768,per_1m_tokens,142.97,285.94,22.88,json_mode;long_context_1m;prompt_cache;tools;vision,false,false,https://veselo.ai/models/x-ai/grok-4.20-0309-non-reasoning,2026-12-24
-x-ai/grok-4.20-0309-reasoning,text,Grok 4.20 Reasoning,xAI (Grok),1000000,32768,per_1m_tokens,142.97,285.94,22.88,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/x-ai/grok-4.20-0309-reasoning,2026-12-24
-x-ai/grok-4.3,text,Grok 4.3,xAI (Grok),1000000,32768,per_1m_tokens,142.97,285.94,22.88,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/x-ai/grok-4.3,2026-12-24
-deepseek/deepseek-v4-pro-0813,text,DeepSeek V4 Pro 0813,DeepSeek,,,per_1m_tokens,150.98,452.92,5.04,prompt_cache,false,false,https://veselo.ai/models/deepseek/deepseek-v4-pro-0813,2026-12-24
-z-ai/glm-5.1,text,GLM-5.1,Z.ai (GLM),200000,128000,per_1m_tokens,160.13,503.25,29.74,json_mode;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5.1,2026-12-24
-z-ai/glm-5.2,text,GLM-5.2,Z.ai (GLM),1000000,128000,per_1m_tokens,160.13,503.25,29.74,json_mode;long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5.2,2026-12-24
-z-ai/glm-5.3,text,GLM-5.3,Z.ai (GLM),1000000,128000,per_1m_tokens,160.13,503.25,29.74,json_mode;long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5.3,2026-12-24
-z-ai/glm-5.4,text,GLM-5.4,Z.ai (GLM),1000000,128000,per_1m_tokens,160.13,503.25,29.74,json_mode;long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/z-ai/glm-5.4,2026-12-24
-qwen/qwen4-max,text,Qwen4 Max,Qwen (Alibaba),1000000,131072,per_1m_tokens,161.61,484.95,8.13,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/qwen/qwen4-max,2026-12-24
-z-ai/glm-4-airx,text,GLM-4 AirX,Z.ai (GLM),,,per_1m_tokens,163.4,163.4,,,false,false,https://veselo.ai/models/z-ai/glm-4-airx,2026-12-24
-moonshotai/kimi-k3.1-pro-uncensored,text,Kimi K3.1 Pro без цензуры,Moonshot AI (Kimi),1048576,1048576,per_1m_tokens,168.93,337.86,16.9,json_mode;long_context_1m;prompt_cache;reasoning;structured_outputs;tools;uncensored;vision;web_search;zdr,true,true,https://veselo.ai/models/moonshotai/kimi-k3.1-pro-uncensored,2026-12-24
-mistralai/mistral-medium-3.5,text,Mistral Medium 3.5,Mistral AI,262144,32768,per_1m_tokens,171.56,514.68,,json_mode;reasoning;tools;vision,false,false,https://veselo.ai/models/mistralai/mistral-medium-3.5,2026-12-24
-deepseek/deepseek-v4-pro,text,DeepSeek V4 Pro,DeepSeek,1000000,384000,per_1m_tokens,199.01,398.02,1.66,json_mode;long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/deepseek/deepseek-v4-pro,2026-12-24
-moonshotai/kimi-k2.7-code-highspeed,text,Kimi K2.7 Code Highspeed,Moonshot AI (Kimi),262144,32768,per_1m_tokens,217.31,914.99,43.47,prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/moonshotai/kimi-k2.7-code-highspeed,2026-12-24
-qwen/qwen3.8-max,text,Qwen3.8 Max,Qwen (Alibaba),1000000,131072,per_1m_tokens,228.75,686.24,19.45,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/qwen/qwen3.8-max,2026-12-24
-x-ai/grok-4.6,text,Grok 4.6,xAI (Grok),500000,32768,per_1m_tokens,228.75,686.24,57.19,json_mode;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/x-ai/grok-4.6,2026-12-24
-x-ai/grok-4.7,text,Grok 4.7,xAI (Grok),500000,32768,per_1m_tokens,228.75,686.24,57.19,json_mode;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/x-ai/grok-4.7,2026-12-24
-z-ai/glm-4.5-x,text,GLM-4.5 X,Z.ai (GLM),,,per_1m_tokens,251.63,1017.93,51.47,prompt_cache,false,false,https://veselo.ai/models/z-ai/glm-4.5-x,2026-12-24
-cohere/command-a-03-2025,text,Command A,Cohere,256000,8000,per_1m_tokens,285.94,1143.74,,,false,false,https://veselo.ai/models/cohere/command-a-03-2025,2026-12-24
-qwen/qwen3.7-max,text,Qwen3.7 Max,Qwen (Alibaba),1000000,131072,per_1m_tokens,285.94,857.8,28.6,json_mode;long_context_1m;prompt_cache;reasoning;tools,false,false,https://veselo.ai/models/qwen/qwen3.7-max,2026-12-24
-moonshotai/kimi-k3,text,Kimi K3,Moonshot AI (Kimi),1000000,32768,per_1m_tokens,343.12,1715.6,34.32,json_mode;long_context_1m;prompt_cache;reasoning;tools;vision,false,false,https://veselo.ai/models/moonshotai/kimi-k3,2026-12-24
-z-ai/glm-4v,text,GLM-4V,Z.ai (GLM),,,per_1m_tokens,816.96,816.96,,vision,false,false,https://veselo.ai/models/z-ai/glm-4v,2026-12-24
-z-ai/glm-4,text,GLM-4,Z.ai (GLM),,,per_1m_tokens,1633.94,1633.94,,,false,false,https://veselo.ai/models/z-ai/glm-4,2026-12-24
-amazon/polly-standard,tts,Amazon Polly Standard,Amazon,,,per_1k_chars,0.49,,,,false,false,https://veselo.ai/models/amazon/polly-standard,2026-12-24
-hexgrad/kokoro-82m,tts,Kokoro 82M,Hexgrad,,,per_1k_chars,1.21,,,,false,false,https://veselo.ai/models/hexgrad/kokoro-82m,2026-12-24
-soniox/tts-rt-v2,tts,Soniox TTS v2,Soniox,,,per_1k_chars,1.71,,,,false,false,https://veselo.ai/models/soniox/tts-rt-v2,2026-12-24
-deepgram/aura,tts,Deepgram Aura,Deepgram,,,per_1k_chars,1.81,,,,false,false,https://veselo.ai/models/deepgram/aura,2026-12-24
-inworld/inworld-tts-2-flash,tts,Inworld TTS-2 Flash,Inworld AI,,,per_1k_chars,1.81,,,,false,false,https://veselo.ai/models/inworld/inworld-tts-2-flash,2026-12-24
-openai/tts-1,tts,OpenAI TTS-1,OpenAI,,,per_1k_chars,1.81,,,,false,false,https://veselo.ai/models/openai/tts-1,2026-12-24
-x-ai/grok-tts,tts,Grok TTS,xAI (Grok),,,per_1k_chars,1.81,,,,false,false,https://veselo.ai/models/x-ai/grok-tts,2026-12-24
-amazon/polly-neural,tts,Amazon Polly Neural,Amazon,,,per_1k_chars,1.94,,,,false,false,https://veselo.ai/models/amazon/polly-neural,2026-12-24
-sprag/chorus,tts,Sprag Chorus,Sprag,,,per_1k_chars,1.96,,,,false,false,https://veselo.ai/models/sprag/chorus,2026-12-24
-inworld/inworld-tts-2,tts,Inworld TTS-2,Inworld AI,,,per_1k_chars,3.02,,,,false,false,https://veselo.ai/models/inworld/inworld-tts-2,2026-12-24
-amazon/polly-generative,tts,Amazon Polly Generative,Amazon,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/amazon/polly-generative,2026-12-24
-deepgram/aura-2,tts,Deepgram Aura-2,Deepgram,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/deepgram/aura-2,2026-12-24
-fishaudio/s1,tts,Fish Audio S1,Fish Audio,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/fishaudio/s1,2026-12-24
-fishaudio/s2-pro,tts,Fish Audio S2 Pro,Fish Audio,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/fishaudio/s2-pro,2026-12-24
-fishaudio/s2.1-pro,tts,Fish Audio S2.1 Pro,Fish Audio,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/fishaudio/s2.1-pro,2026-12-24
-fishaudio/s3-pro,tts,Fish Audio S3 Pro,Fish Audio,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/fishaudio/s3-pro,2026-12-24
-openai/tts-1-hd,tts,OpenAI TTS-1 HD,OpenAI,,,per_1k_chars,3.62,,,,false,false,https://veselo.ai/models/openai/tts-1-hd,2026-12-24
-cartesia/sonic-3,tts,Cartesia Sonic 3,Cartesia,,,per_1k_chars,4.52,,,,false,false,https://veselo.ai/models/cartesia/sonic-3,2026-12-24
-cartesia/sonic-3.5,tts,Cartesia Sonic 3.5,Cartesia,,,per_1k_chars,4.52,,,,false,false,https://veselo.ai/models/cartesia/sonic-3.5,2026-12-24
-cartesia/sonic-3.6,tts,Cartesia Sonic 3.6,Cartesia,,,per_1k_chars,4.52,,,,false,false,https://veselo.ai/models/cartesia/sonic-3.6,2026-12-24
-elevenlabs/eleven-v4-turbo,tts,Eleven v4 Turbo,ElevenLabs,,,per_1k_chars,4.83,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-v4-turbo,2026-12-24
-elevenlabs/eleven-flash-v2,tts,Eleven Flash v2,ElevenLabs,,,per_1k_chars,6.04,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-flash-v2,2026-12-24
-elevenlabs/eleven-flash-v2.5,tts,Eleven Flash v2.5,ElevenLabs,,,per_1k_chars,6.04,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-flash-v2.5,2026-12-24
-elevenlabs/eleven-turbo-v2,tts,Eleven Turbo v2,ElevenLabs,,,per_1k_chars,6.04,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-turbo-v2,2026-12-24
-elevenlabs/eleven-turbo-v2.5,tts,Eleven Turbo v2.5,ElevenLabs,,,per_1k_chars,6.04,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-turbo-v2.5,2026-12-24
-minimax/speech-01-turbo,tts,MiniMax Speech-01 Turbo,MiniMax,,,per_1k_chars,7.24,,,,false,false,https://veselo.ai/models/minimax/speech-01-turbo,2026-12-24
-minimax/speech-02-turbo,tts,MiniMax Speech-02 Turbo,MiniMax,,,per_1k_chars,7.24,,,,false,false,https://veselo.ai/models/minimax/speech-02-turbo,2026-12-24
-minimax/speech-2.6-turbo,tts,MiniMax Speech 2.6 Turbo,MiniMax,,,per_1k_chars,7.24,,,,false,false,https://veselo.ai/models/minimax/speech-2.6-turbo,2026-12-24
-minimax/speech-2.8-turbo,tts,MiniMax Speech 2.8 Turbo,MiniMax,,,per_1k_chars,7.24,,,,false,false,https://veselo.ai/models/minimax/speech-2.8-turbo,2026-12-24
-elevenlabs/eleven-v4,tts,Eleven v4,ElevenLabs,,,per_1k_chars,9.66,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-v4,2026-12-24
-bytedance/seed-audio-1.5,tts,Seed Audio 1.5,ByteDance,,,per_speech,10,161,,,false,false,https://veselo.ai/models/bytedance/seed-audio-1.5,2026-12-24
-bytedance/seed-tts-3.0,tts,Seed TTS 3.0,ByteDance,,,per_speech,10,86,,,false,false,https://veselo.ai/models/bytedance/seed-tts-3.0,2026-12-24
-google/gemini-2.5-flash-tts,tts,Gemini 2.5 Flash TTS,Google,,,per_speech,10,21,,,false,false,https://veselo.ai/models/google/gemini-2.5-flash-tts,2026-12-24
-google/gemini-2.5-pro-tts,tts,Gemini 2.5 Pro TTS,Google,,,per_speech,10,43,,,false,false,https://veselo.ai/models/google/gemini-2.5-pro-tts,2026-12-24
-google/gemini-3.1-flash-tts,tts,Gemini 3.1 Flash TTS,Google,,,per_speech,10,43,,,false,false,https://veselo.ai/models/google/gemini-3.1-flash-tts,2026-12-24
-google/gemini-3.8-flash-lite-tts,tts,Gemini 3.8 Flash Lite TTS,Google,,,per_speech,10,21,,,false,false,https://veselo.ai/models/google/gemini-3.8-flash-lite-tts,2026-12-24
-google/gemini-3.8-flash-tts,tts,Gemini 3.8 Flash TTS,Google,,,per_speech,10,21,,,false,false,https://veselo.ai/models/google/gemini-3.8-flash-tts,2026-12-24
-amazon/polly-long-form,tts,Amazon Polly Long-Form,Amazon,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/amazon/polly-long-form,2026-12-24
-elevenlabs/eleven-multilingual-v2,tts,Eleven Multilingual v2,ElevenLabs,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-multilingual-v2,2026-12-24
-elevenlabs/eleven-v3,tts,Eleven v3,ElevenLabs,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/elevenlabs/eleven-v3,2026-12-24
-fishaudio/drama-3,tts,Fish Audio Drama 3,Fish Audio,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/fishaudio/drama-3,2026-12-24
-minimax/speech-01-hd,tts,MiniMax Speech-01 HD,MiniMax,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/minimax/speech-01-hd,2026-12-24
-minimax/speech-02-hd,tts,MiniMax Speech-02 HD,MiniMax,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/minimax/speech-02-hd,2026-12-24
-minimax/speech-2.6-hd,tts,MiniMax Speech 2.6 HD,MiniMax,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/minimax/speech-2.6-hd,2026-12-24
-minimax/speech-2.8-hd,tts,MiniMax Speech 2.8 HD,MiniMax,,,per_1k_chars,12.07,,,,false,false,https://veselo.ai/models/minimax/speech-2.8-hd,2026-12-24
-x-ai/grok-video-1.0,video,Grok Video 1.0,xAI (Grok),,,per_video,10,32,,audio_output,false,false,https://veselo.ai/models/x-ai/grok-video-1.0,2026-12-24
-x-ai/grok-video-1.5,video,Grok Video 1.5,xAI (Grok),,,per_video,10,64,,audio_output,false,false,https://veselo.ai/models/x-ai/grok-video-1.5,2026-12-24
-alibaba/happywan,video,HappyWan,Alibaba,,,per_video,21,1263,,audio_output,false,false,https://veselo.ai/models/alibaba/happywan,2026-12-24
-meta/muse-video-2,video,Muse Video 2,Meta,,,per_video,21,64,,audio_output,false,false,https://veselo.ai/models/meta/muse-video-2,2026-12-24
-bytedance/seedance-2.0-mini,video,Seedance 2.0 Mini,ByteDance,,,per_video,32,205,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.0-mini,2026-12-24
-kwaivgi/kling-4.5-preview,video,Kling 4.5 Preview,Kling (Kuaishou),,,per_video,32,1544,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-4.5-preview,2026-12-24
-kwaivgi/kling-2.6,video,Kling 2.6,Kling (Kuaishou),,,per_video,43,129,,,false,false,https://veselo.ai/models/kwaivgi/kling-2.6,2026-12-24
-alibaba/wan-3.0,video,Wan 3.0,Alibaba,,,per_video,53,1047,,audio_output,false,false,https://veselo.ai/models/alibaba/wan-3.0,2026-12-24
-bytedance/seedance-2.0-fast,video,Seedance 2.0 Fast,ByteDance,,,per_video,53,323,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.0-fast,2026-12-24
-bytedance/seedance-2.5-flash,video,Seedance 2.5 Flash,ByteDance,,,per_video,53,799,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.5-flash,2026-12-24
-kwaivgi/kling-4.0-flash,video,Kling 4.0 Flash,Kling (Kuaishou),,,per_video,53,334,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-4.0-flash,2026-12-24
-alibaba/wan-3.0-prime,video,Wan 3.0 Prime,Alibaba,,,per_video,64,1468,,audio_output,false,false,https://veselo.ai/models/alibaba/wan-3.0-prime,2026-12-24
-bytedance/seedance-2.0,video,Seedance 2.0,ByteDance,,,per_video,64,982,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.0,2026-12-24
-sand-ai/magi-2,video,MAGI-2,Sand AI,,,per_video,64,421,,audio_output,false,false,https://veselo.ai/models/sand-ai/magi-2,2026-12-24
-bytedance/seedance-2.6-flash,video,Seedance 2.6 Flash,ByteDance,,,per_video,75,1069,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.6-flash,2026-12-24
-kwaivgi/kling-o1,video,Kling O1,Kling (Kuaishou),,,per_video,75,205,,,false,false,https://veselo.ai/models/kwaivgi/kling-o1,2026-12-24
-minimax/minimax-h3,video,MiniMax H3,MiniMax,,,per_video,75,345,,audio_output,false,false,https://veselo.ai/models/minimax/minimax-h3,2026-12-24
-alibaba/wan-3.0-prime-uncensored,video,Wan 3.0 Prime Uncensored,Alibaba,,,per_video,84,1909,,audio_output;uncensored,true,false,https://veselo.ai/models/alibaba/wan-3.0-prime-uncensored,2026-12-24
-alibaba/wan-2.6,video,Wan 2.6,Alibaba,,,per_video,97,269,,audio_output,false,false,https://veselo.ai/models/alibaba/wan-2.6,2026-12-24
-alibaba/wan-2.7,video,Wan 2.7,Alibaba,,,per_video,97,399,,audio_output,false,false,https://veselo.ai/models/alibaba/wan-2.7,2026-12-24
-bytedance/seedance-2.5,video,Seedance 2.5,ByteDance,,,per_video,97,2980,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.5,2026-12-24
-minimax/minimax-h3-uncensored,video,MiniMax H3 Uncensored,MiniMax,,,per_video,98,449,,audio_output;uncensored,true,false,https://veselo.ai/models/minimax/minimax-h3-uncensored,2026-12-24
-kwaivgi/kling-3.0-omni,video,Kling 3.0 Omni,Kling (Kuaishou),,,per_video,107,1101,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-3.0-omni,2026-12-24
-kwaivgi/kling-3.0-turbo,video,Kling 3.0 Turbo,Kling (Kuaishou),,,per_video,107,367,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-3.0-turbo,2026-12-24
-kwaivgi/kling-3.0,video,Kling 3.0,Kling (Kuaishou),,,per_video,118,1101,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-3.0,2026-12-24
-bytedance/seedance-2.5-uncensored,video,Seedance 2.5 Uncensored,ByteDance,,,per_video,126,3874,,audio_output;uncensored,true,false,https://veselo.ai/models/bytedance/seedance-2.5-uncensored,2026-12-24
-kwaivgi/kling-4.0,video,Kling 4.0,Kling (Kuaishou),,,per_video,140,1231,,audio_output,false,false,https://veselo.ai/models/kwaivgi/kling-4.0,2026-12-24
-bytedance/seedance-2.6,video,Seedance 2.6,ByteDance,,,per_video,183,3261,,audio_output,false,false,https://veselo.ai/models/bytedance/seedance-2.6,2026-12-24
-qwen/qwen3-asr-1.7b,stt,Qwen3-ASR 1.7B,Qwen (Alibaba),,,per_minute,0.16,,,timestamps,false,false,https://veselo.ai/models/qwen/qwen3-asr-1.7b,2026-12-24
-soniox/stt-async-v5,stt,Soniox STT v5,Soniox,,,per_minute,0.21,,,timestamps,false,false,https://veselo.ai/models/soniox/stt-async-v5,2026-12-24
-soniox/stt-async-v6,stt,Soniox STT v6,Soniox,,,per_minute,0.21,,,timestamps,false,false,https://veselo.ai/models/soniox/stt-async-v6,2026-12-24
-x-ai/grok-stt,stt,Grok STT,xAI (Grok),,,per_minute,0.21,,,timestamps,false,false,https://veselo.ai/models/x-ai/grok-stt,2026-12-24
-google/gemini-2.5-flash,stt,Gemini 2.5 Flash (распознавание речи),Google,,,per_minute,0.24,,,timestamps,false,false,https://veselo.ai/models/google/gemini-2.5-flash,2026-12-24
-qwen/qwen3-asr-flash,stt,Qwen3-ASR Flash,Qwen (Alibaba),,,per_minute,0.26,,,timestamps,false,false,https://veselo.ai/models/qwen/qwen3-asr-flash,2026-12-24
-qwen/qwen3-asr-flash-filetrans,stt,Qwen3-ASR Flash Filetrans,Qwen (Alibaba),,,per_minute,0.26,,,timestamps,false,false,https://veselo.ai/models/qwen/qwen3-asr-flash-filetrans,2026-12-24
-cartesia/ink-whisper,stt,Cartesia Ink Whisper,Cartesia,,,per_minute,0.28,,,timestamps,false,false,https://veselo.ai/models/cartesia/ink-whisper,2026-12-24
-assemblyai/universal-2,stt,AssemblyAI Universal-2,AssemblyAI,,,per_minute,0.31,,,timestamps,false,false,https://veselo.ai/models/assemblyai/universal-2,2026-12-24
-inworld/inworld-stt-1,stt,Inworld STT-1,Inworld AI,,,per_minute,0.31,,,timestamps,false,false,https://veselo.ai/models/inworld/inworld-stt-1,2026-12-24
-elevenlabs/scribe-v2,stt,ElevenLabs Scribe v2,ElevenLabs,,,per_minute,0.41,,,timestamps,false,false,https://veselo.ai/models/elevenlabs/scribe-v2,2026-12-24
-elevenlabs/scribe-v3,stt,ElevenLabs Scribe v3,ElevenLabs,,,per_minute,0.41,,,timestamps,false,false,https://veselo.ai/models/elevenlabs/scribe-v3,2026-12-24
-assemblyai/universal-3.5-pro,stt,AssemblyAI Universal-3.5 Pro,AssemblyAI,,,per_minute,0.43,,,timestamps,false,false,https://veselo.ai/models/assemblyai/universal-3.5-pro,2026-12-24
-deepgram/nova-3,stt,Deepgram Nova-3,Deepgram,,,per_minute,0.58,,,timestamps,false,false,https://veselo.ai/models/deepgram/nova-3,2026-12-24
-google/gemini-3.5-transcribe,stt,Gemini 3.5 Transcribe,Google,,,per_minute,0.61,,,timestamps,false,false,https://veselo.ai/models/google/gemini-3.5-transcribe,2026-12-24
-deepgram/nova,stt,Deepgram Nova,Deepgram,,,per_minute,0.72,,,timestamps,false,false,https://veselo.ai/models/deepgram/nova,2026-12-24
-deepgram/nova-2,stt,Deepgram Nova-2,Deepgram,,,per_minute,0.72,,,timestamps,false,false,https://veselo.ai/models/deepgram/nova-2,2026-12-24
-amazon/transcribe,stt,Amazon Transcribe,Amazon,,,per_minute,0.73,,,timestamps,false,false,https://veselo.ai/models/amazon/transcribe,2026-12-24
-fishaudio/transcribe-1,stt,Fish Audio Transcribe 1,Fish Audio,,,per_minute,0.73,,,timestamps,false,false,https://veselo.ai/models/fishaudio/transcribe-1,2026-12-24
-deepgram/base,stt,Deepgram Base,Deepgram,,,per_minute,1.51,,,timestamps,false,false,https://veselo.ai/models/deepgram/base,2026-12-24
-deepgram/enhanced,stt,Deepgram Enhanced,Deepgram,,,per_minute,1.75,,,timestamps,false,false,https://veselo.ai/models/deepgram/enhanced,2026-12-24
-bytedance/seedream-5.5,image,Seedream 5.5,ByteDance,,,per_image,10,10,,,false,false,https://veselo.ai/models/bytedance/seedream-5.5,2026-12-24
-google/nano-banana,image,Nano Banana,Google,,,per_image,10,10,,,false,false,https://veselo.ai/models/google/nano-banana,2026-12-24
-google/nano-banana-2,image,Nano Banana 2,Google,,,per_image,10,10,,,false,false,https://veselo.ai/models/google/nano-banana-2,2026-12-24
-google/nano-banana-2-lite,image,Nano Banana 2 Lite,Google,,,per_image,10,10,,,false,false,https://veselo.ai/models/google/nano-banana-2-lite,2026-12-24
-google/nano-banana-2.1,image,Nano Banana 2.1,Google,,,per_image,10,10,,,false,false,https://veselo.ai/models/google/nano-banana-2.1,2026-12-24
-google/nano-banana-3,image,Nano Banana 3,Google,,,per_image,10,32,,,false,false,https://veselo.ai/models/google/nano-banana-3,2026-12-24
-google/nano-banana-pro,image,Nano Banana Pro,Google,,,per_image,10,21,,,false,false,https://veselo.ai/models/google/nano-banana-pro,2026-12-24
-openai/gpt-image-2,image,GPT Image 2,OpenAI,,,per_image,10,10,,,false,false,https://veselo.ai/models/openai/gpt-image-2,2026-12-24
-openai/gpt-image-2.5-flare,image,GPT Image 2.5 Flare,OpenAI,,,per_image,10,10,,,false,false,https://veselo.ai/models/openai/gpt-image-2.5-flare,2026-12-24
-openai/gpt-image-2.5-sunburst,image,GPT Image 2.5 Sunburst,OpenAI,,,per_image,10,10,,,false,false,https://veselo.ai/models/openai/gpt-image-2.5-sunburst,2026-12-24
-openai/gpt-image-2.6-flare,image,GPT Image 2.6 Flare,OpenAI,,,per_image,10,10,,,false,false,https://veselo.ai/models/openai/gpt-image-2.6-flare,2026-12-24
-openai/gpt-image-2.6-sunburst,image,GPT Image 2.6 Sunburst,OpenAI,,,per_image,10,10,,,false,false,https://veselo.ai/models/openai/gpt-image-2.6-sunburst,2026-12-24
-qwen/qwen-image-2.0,image,Qwen Image 2.0,Qwen (Alibaba),,,per_image,10,21,,,false,false,https://veselo.ai/models/qwen/qwen-image-2.0,2026-12-24
-x-ai/grok-imagine,image,Grok Imagine,xAI (Grok),,,per_image,10,10,,,false,false,https://veselo.ai/models/x-ai/grok-imagine,2026-12-24
-bytedance/seedream-5.5-uncensored,image,Seedream 5.5 Uncensored,ByteDance,,,per_image,13,13,,uncensored,true,false,https://veselo.ai/models/bytedance/seedream-5.5-uncensored,2026-12-24
-x-ai/grok-imagine-2,image,Grok Imagine 2.0,xAI (Grok),,,per_image,21,21,,,false,false,https://veselo.ai/models/x-ai/grok-imagine-2,2026-12-24
-cohere/embed-english-v3.0,embedding,Cohere Embed English v3,Cohere,512,,per_1m_tokens,11.44,,,,false,false,https://veselo.ai/models/cohere/embed-english-v3.0,2026-12-24
-cohere/embed-multilingual-v3.0,embedding,Cohere Embed Multilingual v3,Cohere,512,,per_1m_tokens,11.44,,,,false,false,https://veselo.ai/models/cohere/embed-multilingual-v3.0,2026-12-24
-cohere/embed-v4.0,embedding,Cohere Embed v4,Cohere,128000,,per_1m_tokens,13.73,,,,false,false,https://veselo.ai/models/cohere/embed-v4.0,2026-12-24
-cohere/rerank-v5.0-fast,rerank,Cohere Rerank v5 Fast,Cohere,32768,,per_1m_tokens,2.29,,,,false,false,https://veselo.ai/models/cohere/rerank-v5.0-fast,2026-12-24
-cohere/rerank-v5.0-pro,rerank,Cohere Rerank v5 Pro,Cohere,32768,,per_1m_tokens,5.72,,,,false,false,https://veselo.ai/models/cohere/rerank-v5.0-pro,2026-12-24
-cohere/rerank-v4.0-fast,rerank,Cohere Rerank v4 Fast,Cohere,32768,,per_1k_searches,228.75,,,,false,false,https://veselo.ai/models/cohere/rerank-v4.0-fast,2026-12-24
-cohere/rerank-v4.0-pro,rerank,Cohere Rerank v4 Pro,Cohere,32768,,per_1k_searches,285.94,,,,false,false,https://veselo.ai/models/cohere/rerank-v4.0-pro,2026-12-24
-google/lyria-3.5,music,Lyria 3.5,Google,,,per_track,21,,,,false,false,https://veselo.ai/models/google/lyria-3.5,2026-12-24
-google/lyria-4,music,Lyria 4,Google,,,per_track,21,,,,false,false,https://veselo.ai/models/google/lyria-4,2026-12-24
-suno/suno-v6,music,Suno v6,Suno,,,per_request,21,,,,false,false,https://veselo.ai/models/suno/suno-v6,2026-12-24
+id,name,vendor_slug,vendor,type,context_length,max_output_tokens,input_modalities,output_modalities,supports_vision,supports_tools,supports_reasoning,supports_json,supports_prompt_cache,zdr,uncensored,billing_unit,synced_at
+amazon/ergo-1.0,Amazon Ergo 1.0,amazon,Amazon,text,1048576,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+amazon/ergo-uncensored,Ergo Uncensored,amazon,Amazon,text,1048576,131072,text,text,false,true,true,true,true,false,true,per_1m_tokens,2026-12-24
+bytedance/dola-seed-sc,Dola Seed SC,bytedance,ByteDance,text,,,text,text,false,true,false,false,true,false,false,per_1m_tokens,2026-12-24
+cohere/command-a-03-2025,Command A,cohere,Cohere,text,256000,8000,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4-flash,DeepSeek V4 Flash,deepseek,DeepSeek,text,1000000,65536,text,text,false,true,true,false,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,DeepSeek,text,,,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,deepseek,DeepSeek,text,1000000,,text|image,text,true,true,false,false,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,deepseek,DeepSeek,text,1000000,384000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,deepseek,DeepSeek,text,,,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash 1017,deepseek,DeepSeek,text,1048576,262144,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-1017-uncensored,DeepSeek V4.1 Flash 1017 Uncensored,deepseek,DeepSeek,text,1048576,943718,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,deepseek,DeepSeek,text,1048576,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-1214-uncensored,DeepSeek V4.1 Flash 1214 Uncensored,deepseek,DeepSeek,text,1048576,1000000,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-express,DeepSeek V4.1 Flash 1214 Express,deepseek,DeepSeek,text,1048576,1048576,text|image,text,true,true,true,true,true,true,false,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-uncensored,DeepSeek V4.1 Flash 1214 Uncensored (Auto),deepseek,DeepSeek,text,1048576,1000000,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+deepseek/deepseek-v4.1-flash-uncensored-express,DeepSeek V4.1 Flash 1214 Express Uncensored,deepseek,DeepSeek,text,1048576,131072,text|image,text,true,true,true,true,true,false,true,per_1m_tokens,2026-12-24
+meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B,meta-llama,Meta Llama,text,128000,8192,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+meta-llama/llama-4-maverick-17b-128e-instruct-fp8,Llama 4 Maverick,meta-llama,Meta Llama,text,1000000,8192,text|image,text,true,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+meta-llama/llama-4-scout-17b-16e-instruct,Llama 4 Scout,meta-llama,Meta Llama,text,10000000,8192,text|image,text,true,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+minimax/minimax-m2.7,MiniMax M2.7,minimax,MiniMax,text,,,text,text,false,true,false,false,true,false,false,per_1m_tokens,2026-12-24
+minimax/minimax-m3,MiniMax M3,minimax,MiniMax,text,1000000,32768,text,text,false,true,false,false,true,false,false,per_1m_tokens,2026-12-24
+minimax/minimax-m3.1-flash,MiniMax M3.1 Flash,minimax,MiniMax,text,1048576,512000,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+mistralai/mistral-large-3,Mistral Large 3,mistralai,Mistral AI,text,262144,32768,text|image,text,true,true,false,true,true,false,false,per_1m_tokens,2026-12-24
+mistralai/mistral-large-4,Mistral Large 4,mistralai,Mistral AI,text,1000000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+mistralai/mistral-medium-2505,Mistral Medium 3,mistralai,Mistral AI,text,131072,32768,text|image,text,true,true,false,true,false,false,false,per_1m_tokens,2026-12-24
+mistralai/mistral-medium-3.5,Mistral Medium 3.5,mistralai,Mistral AI,text,262144,32768,text|image,text,true,true,true,true,false,false,false,per_1m_tokens,2026-12-24
+mistralai/mistral-small-2503,Mistral Small 3.1,mistralai,Mistral AI,text,131072,4096,text|image,text,true,true,false,true,false,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k2.5,Kimi K2.5,moonshotai,Moonshot AI (Kimi),text,262144,32768,text,text,false,true,true,false,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k2.6,Kimi K2.6,moonshotai,Moonshot AI (Kimi),text,262144,32768,text,text,false,false,true,false,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k2.7-code,Kimi K2.7 Code,moonshotai,Moonshot AI (Kimi),text,262144,32768,text,text,false,true,true,false,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k2.7-code-highspeed,Kimi K2.7 Code Highspeed,moonshotai,Moonshot AI (Kimi),text,262144,32768,text,text,false,true,true,false,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k3,Kimi K3,moonshotai,Moonshot AI (Kimi),text,1000000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,moonshotai,Moonshot AI (Kimi),text,1048576,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k3.1-pro-fast,Kimi K3.1 Pro Fast,moonshotai,Moonshot AI (Kimi),text,1048576,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+moonshotai/kimi-k3.1-pro-uncensored,Kimi K3.1 Pro Uncensored,moonshotai,Moonshot AI (Kimi),text,1048576,1048576,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+qwen/qwen3.5-122b-a10b,Qwen3.5 122B-A10B,qwen,Qwen (Alibaba),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.5-27b,Qwen3.5 27B,qwen,Qwen (Alibaba),text,262144,65536,text|image,text,true,true,false,true,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.5-35b-a3b,Qwen3.5 35B-A3B,qwen,Qwen (Alibaba),text,262144,65536,text|image,text,true,true,false,true,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.5-397b-a17b,Qwen3.5 397B-A17B,qwen,Qwen (Alibaba),text,262144,65536,text|image,text,true,true,true,true,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.5-flash,Qwen3.5 Flash,qwen,Qwen (Alibaba),text,,,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.5-plus,Qwen3.5 Plus,qwen,Qwen (Alibaba),text,1000000,65536,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.6-27b,Qwen3.6 27B,qwen,Qwen (Alibaba),text,262144,65536,text|image,text,true,true,false,true,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.6-35b-a3b,Qwen3.6 35B-A3B,qwen,Qwen (Alibaba),text,262144,65536,text|image,text,true,true,false,false,false,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.6-flash,Qwen3.6 Flash,qwen,Qwen (Alibaba),text,1000000,65536,text|image,text,true,true,false,true,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.6-plus,Qwen3.6 Plus,qwen,Qwen (Alibaba),text,1000000,65536,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.7-max,Qwen3.7 Max,qwen,Qwen (Alibaba),text,1000000,131072,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen3.8-27b-uncensored,Qwen3.8 27B Uncensored,qwen,Qwen (Alibaba),text,524288,32768,text,text,false,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+qwen/qwen3.8-max,Qwen3.8 Max,qwen,Qwen (Alibaba),text,1000000,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+qwen/qwen4-35b-a3b-uncensored,Qwen4 35B A3B Uncensored,qwen,Qwen (Alibaba),text,1048576,1000000,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+qwen/qwen4-max,Qwen4 Max,qwen,Qwen (Alibaba),text,1000000,131072,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+tencent/hy-mt2-lite,Hy-MT2 Lite,tencent,Tencent (Hunyuan),text,8000,4000,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+tencent/hy-mt2-plus,Hy-MT2 Plus,tencent,Tencent (Hunyuan),text,8000,4000,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+tencent/hy-mt2-pro,Hy-MT2 Pro,tencent,Tencent (Hunyuan),text,8000,4000,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+tencent/hy3,Tencent Hy3,tencent,Tencent (Hunyuan),text,256000,128000,text,text,false,true,true,false,true,false,false,per_1m_tokens,2026-12-24
+tencent/hy4-preview,Tencent Hy4 Preview,tencent,Tencent (Hunyuan),text,1000000,64000,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4-1-fast-non-reasoning,Grok 4.1 Fast (Non-Reasoning),x-ai,xAI (Grok),text,2000000,32768,text,text,false,true,false,false,false,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4-1-fast-reasoning,Grok 4.1 Fast,x-ai,xAI (Grok),text,2000000,32768,text,text,false,true,true,false,false,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4.20-0309-non-reasoning,Grok 4.20 (Non-Reasoning),x-ai,xAI (Grok),text,1000000,32768,text|image,text,true,true,false,true,true,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4.20-0309-reasoning,Grok 4.20 Reasoning,x-ai,xAI (Grok),text,1000000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4.3,Grok 4.3,x-ai,xAI (Grok),text,1000000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4.6,Grok 4.6,x-ai,xAI (Grok),text,500000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+x-ai/grok-4.7,Grok 4.7,x-ai,xAI (Grok),text,500000,32768,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-3-turbo,GLM-3 Turbo,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4,GLM-4,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4-air,GLM-4 Air,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4-airx,GLM-4 AirX,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4-long,GLM-4 Long,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4-plus,GLM-4 Plus,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.5,GLM-4.5,z-ai,Z.ai (GLM),text,128000,96000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.5-air,GLM-4.5 Air,z-ai,Z.ai (GLM),text,128000,96000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.5-airx,GLM-4.5 AirX,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.5-x,GLM-4.5 X,z-ai,Z.ai (GLM),text,,,text,text,false,false,false,false,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.6,GLM-4.6,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,false,true,false,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.7,GLM-4.7,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4.7-flashx,GLM-4.7 FlashX,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4v,GLM-4V,z-ai,Z.ai (GLM),text,,,text|image,text,true,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-4v-plus,GLM-4V Plus,z-ai,Z.ai (GLM),text,,,text|image,text,true,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5,GLM-5,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5-turbo,GLM-5 Turbo,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.1,GLM-5.1,z-ai,Z.ai (GLM),text,200000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.2,GLM-5.2,z-ai,Z.ai (GLM),text,1000000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.3,GLM-5.3,z-ai,Z.ai (GLM),text,1000000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.3-flash,GLM-5.3 Flash,z-ai,Z.ai (GLM),text,1000000,128000,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.3-flash-uncensored,GLM 5.3 Flash Uncensored,z-ai,Z.ai (GLM),text,1048576,1000000,text|image,text,true,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+z-ai/glm-5.3-flashx,GLM-5.3 FlashX,z-ai,Z.ai (GLM),text,1000000,128000,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.3-uncensored,GLM 5.3 Uncensored,z-ai,Z.ai (GLM),text,1048576,1000000,text,text,false,true,true,true,true,true,true,per_1m_tokens,2026-12-24
+z-ai/glm-5.4,GLM-5.4,z-ai,Z.ai (GLM),text,1000000,128000,text,text,false,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+z-ai/glm-5.4-uncensored,GLM 5.4 Uncensored,z-ai,Z.ai (GLM),text,1048576,131072,text|image,text,true,true,true,true,true,false,true,per_1m_tokens,2026-12-24
+z-ai/glm-5v-turbo,GLM-5V Turbo,z-ai,Z.ai (GLM),text,200000,128000,text|image,text,true,true,true,true,true,false,false,per_1m_tokens,2026-12-24
+amazon/polly-generative,Amazon Polly Generative,amazon,Amazon,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+amazon/polly-long-form,Amazon Polly Long-Form,amazon,Amazon,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+amazon/polly-neural,Amazon Polly Neural,amazon,Amazon,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+amazon/polly-standard,Amazon Polly Standard,amazon,Amazon,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+bytedance/seed-audio-1.5,Seed Audio 1.5,bytedance,ByteDance,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+bytedance/seed-tts-3.0,Seed TTS 3.0,bytedance,ByteDance,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+cartesia/sonic-3,Cartesia Sonic 3,cartesia,Cartesia,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+cartesia/sonic-3.5,Cartesia Sonic 3.5,cartesia,Cartesia,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+cartesia/sonic-3.6,Cartesia Sonic 3.6,cartesia,Cartesia,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+deepgram/aura,Deepgram Aura,deepgram,Deepgram,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+deepgram/aura-2,Deepgram Aura-2,deepgram,Deepgram,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-flash-v2,Eleven Flash v2,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-flash-v2.5,Eleven Flash v2.5,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-multilingual-v2,Eleven Multilingual v2,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-turbo-v2,Eleven Turbo v2,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-turbo-v2.5,Eleven Turbo v2.5,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-v3,Eleven v3,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-v4,Eleven v4,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+elevenlabs/eleven-v4-turbo,Eleven v4 Turbo,elevenlabs,ElevenLabs,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+fishaudio/drama-3,Fish Audio Drama 3,fishaudio,Fish Audio,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+fishaudio/s1,Fish Audio S1,fishaudio,Fish Audio,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+fishaudio/s2-pro,Fish Audio S2 Pro,fishaudio,Fish Audio,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+fishaudio/s2.1-pro,Fish Audio S2.1 Pro,fishaudio,Fish Audio,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+fishaudio/s3-pro,Fish Audio S3 Pro,fishaudio,Fish Audio,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+google/gemini-2.5-flash-tts,Gemini 2.5 Flash TTS,google,Google,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+google/gemini-2.5-pro-tts,Gemini 2.5 Pro TTS,google,Google,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+google/gemini-3.1-flash-tts,Gemini 3.1 Flash TTS,google,Google,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+google/gemini-3.8-flash-lite-tts,Gemini 3.8 Flash Lite TTS,google,Google,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+google/gemini-3.8-flash-tts,Gemini 3.8 Flash TTS,google,Google,tts,,,text,audio,false,false,false,true,false,false,false,per_clip,2026-12-24
+hexgrad/kokoro-82m,Kokoro 82M,hexgrad,Hexgrad,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+inworld/inworld-tts-2,Inworld TTS-2,inworld,Inworld AI,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+inworld/inworld-tts-2-flash,Inworld TTS-2 Flash,inworld,Inworld AI,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-01-hd,MiniMax Speech-01 HD,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-01-turbo,MiniMax Speech-01 Turbo,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-02-hd,MiniMax Speech-02 HD,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-02-turbo,MiniMax Speech-02 Turbo,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-2.6-hd,MiniMax Speech 2.6 HD,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-2.6-turbo,MiniMax Speech 2.6 Turbo,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-2.8-hd,MiniMax Speech 2.8 HD,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+minimax/speech-2.8-turbo,MiniMax Speech 2.8 Turbo,minimax,MiniMax,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+openai/tts-1,OpenAI TTS-1,openai,OpenAI,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+openai/tts-1-hd,OpenAI TTS-1 HD,openai,OpenAI,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+soniox/tts-rt-v2,Soniox TTS v2,soniox,Soniox,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+sprag/chorus,Sprag Chorus,sprag,Sprag,tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+x-ai/grok-tts,Grok TTS,x-ai,xAI (Grok),tts,,,text,audio,false,false,false,true,false,false,false,per_1k_chars,2026-12-24
+alibaba/happywan,HappyWan,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+alibaba/wan-2.6,Wan 2.6,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+alibaba/wan-2.7,Wan 2.7,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+alibaba/wan-3.0,Wan 3.0,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+alibaba/wan-3.0-prime,Wan 3.0 Prime,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+alibaba/wan-3.0-prime-uncensored,Wan 3.0 Prime Uncensored,alibaba,Alibaba,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.0,Seedance 2.0,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.0-fast,Seedance 2.0 Fast,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.0-mini,Seedance 2.0 Mini,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.5,Seedance 2.5,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.5-flash,Seedance 2.5 Flash,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.5-uncensored,Seedance 2.5 Uncensored,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.6,Seedance 2.6,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+bytedance/seedance-2.6-flash,Seedance 2.6 Flash,bytedance,ByteDance,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-2.6,Kling 2.6,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-3.0,Kling 3.0,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-3.0-omni,Kling 3.0 Omni,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-3.0-turbo,Kling 3.0 Turbo,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-4.0,Kling 4.0,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-4.0-flash,Kling 4.0 Flash,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-4.5-preview,Kling 4.5 Preview,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+kwaivgi/kling-o1,Kling O1,kwaivgi,Kling (Kuaishou),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+meta/muse-video-2,Muse Video 2,meta,Meta,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+minimax/minimax-h3,MiniMax H3,minimax,MiniMax,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+minimax/minimax-h3-uncensored,MiniMax H3 Uncensored,minimax,MiniMax,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+sand-ai/magi-2,MAGI-2,sand-ai,Sand AI,video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+x-ai/grok-video-1.0,Grok Video 1.0,x-ai,xAI (Grok),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+x-ai/grok-video-1.5,Grok Video 1.5,x-ai,xAI (Grok),video,,,text,video,false,false,false,false,false,false,false,per_video,2026-12-24
+amazon/transcribe,Amazon Transcribe,amazon,Amazon,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+assemblyai/universal-2,AssemblyAI Universal-2,assemblyai,AssemblyAI,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+assemblyai/universal-3.5-pro,AssemblyAI Universal-3.5 Pro,assemblyai,AssemblyAI,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+cartesia/ink-whisper,Cartesia Ink Whisper,cartesia,Cartesia,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+deepgram/base,Deepgram Base,deepgram,Deepgram,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+deepgram/enhanced,Deepgram Enhanced,deepgram,Deepgram,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+deepgram/nova,Deepgram Nova,deepgram,Deepgram,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+deepgram/nova-2,Deepgram Nova-2,deepgram,Deepgram,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+deepgram/nova-3,Deepgram Nova-3,deepgram,Deepgram,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+elevenlabs/scribe-v2,ElevenLabs Scribe v2,elevenlabs,ElevenLabs,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+elevenlabs/scribe-v3,ElevenLabs Scribe v3,elevenlabs,ElevenLabs,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+fishaudio/transcribe-1,Fish Audio Transcribe 1,fishaudio,Fish Audio,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+google/gemini-2.5-flash,Gemini 2.5 Flash,google,Google,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+google/gemini-3.5-transcribe,Gemini 3.5 Transcribe,google,Google,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+inworld/inworld-stt-1,Inworld STT-1,inworld,Inworld AI,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+qwen/qwen3-asr-1.7b,Qwen3-ASR 1.7B,qwen,Qwen (Alibaba),stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+qwen/qwen3-asr-flash,Qwen3-ASR Flash,qwen,Qwen (Alibaba),stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+qwen/qwen3-asr-flash-filetrans,Qwen3-ASR Flash Filetrans,qwen,Qwen (Alibaba),stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+soniox/stt-async-v5,Soniox STT v5,soniox,Soniox,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+soniox/stt-async-v6,Soniox STT v6,soniox,Soniox,stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+x-ai/grok-stt,Grok STT,x-ai,xAI (Grok),stt,,,audio,text,false,false,false,true,false,false,false,per_minute,2026-12-24
+bytedance/seedream-5.5,Seedream 5.5,bytedance,ByteDance,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+bytedance/seedream-5.5-uncensored,Seedream 5.5 Uncensored,bytedance,ByteDance,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana,Nano Banana,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana-2,Nano Banana 2,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana-2-lite,Nano Banana 2 Lite,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana-2.1,Nano Banana 2.1,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana-3,Nano Banana 3,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+google/nano-banana-pro,Nano Banana Pro,google,Google,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+openai/gpt-image-2,GPT Image 2,openai,OpenAI,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+openai/gpt-image-2.5-flare,GPT Image 2.5 Flare,openai,OpenAI,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+openai/gpt-image-2.5-sunburst,GPT Image 2.5 Sunburst,openai,OpenAI,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+openai/gpt-image-2.6-flare,GPT Image 2.6 Flare,openai,OpenAI,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+openai/gpt-image-2.6-sunburst,GPT Image 2.6 Sunburst,openai,OpenAI,image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+qwen/qwen-image-2.0,Qwen Image 2.0,qwen,Qwen (Alibaba),image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+x-ai/grok-imagine,Grok Imagine,x-ai,xAI (Grok),image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+x-ai/grok-imagine-2,Grok Imagine 2.0,x-ai,xAI (Grok),image,,,text,image,false,false,false,true,false,false,false,per_image,2026-12-24
+cohere/embed-english-v3.0,Cohere Embed English v3,cohere,Cohere,embedding,512,,text,embeddings,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+cohere/embed-multilingual-v3.0,Cohere Embed Multilingual v3,cohere,Cohere,embedding,512,,text,embeddings,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+cohere/embed-v4.0,Cohere Embed v4,cohere,Cohere,embedding,128000,,text,embeddings,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+cohere/rerank-v4.0-fast,Cohere Rerank v4 Fast,cohere,Cohere,rerank,32768,,text,scores,false,false,false,false,false,false,false,per_1k_searches,2026-12-24
+cohere/rerank-v4.0-pro,Cohere Rerank v4 Pro,cohere,Cohere,rerank,32768,,text,scores,false,false,false,false,false,false,false,per_1k_searches,2026-12-24
+cohere/rerank-v5.0-fast,Cohere Rerank v5 Fast,cohere,Cohere,rerank,32768,,text,scores,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+cohere/rerank-v5.0-pro,Cohere Rerank v5 Pro,cohere,Cohere,rerank,32768,,text,scores,false,false,false,false,false,false,false,per_1m_tokens,2026-12-24
+google/lyria-3.5,Lyria 3.5,google,Google,music,,,text,audio,false,false,false,true,false,false,false,per_track,2026-12-24
+google/lyria-4,Lyria 4,google,Google,music,,,text,audio,false,false,false,true,false,false,false,per_track,2026-12-24
+suno/suno-v6,Suno v6,suno,Suno,music,,,text,audio,false,false,false,true,false,false,false,per_track,2026-12-24

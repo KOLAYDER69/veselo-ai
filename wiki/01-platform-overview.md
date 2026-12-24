@@ -1,56 +1,21 @@
-# 01. Обзор платформы Весело и единый счёт в рублях
+# Platform Overview
 
-**Весело ([veselo.ai](https://veselo.ai))** — российская платформа для работы с нейросетями на русском языке без VPN, зарубежных карт и обязательных подписок. Все направления сервиса работают с единого рублёвого счёта и общего аккаунта.
+**[Veselo AI (veselo.ai)](https://veselo.ai/en/)** — operated by **VSL Corp LLC** — brings multi-modal AI generation and developer APIs under a single pay-as-you-go account with no mandatory monthly subscription.
 
-## Пять направлений платформы
+## Core Products
 
-| Направление | Адрес | Кому подходит | Как тарифицируется |
-|---|---|---|---|
-| **API нейросетей** | [veselo.ai/models](https://veselo.ai/models), [veselo.ai/docs](https://veselo.ai/docs) | Разработчики, компании, ИИ-агенты, IDE, боты | Оплата по факту расхода в ₽ (за токены, знаки, минуты, кадры или ролики) |
-| **Удалённый MCP-сервер** | [veselo.ai/connect](https://veselo.ai/connect) (`https://veselo.ai/mcp`) | Пользователи Claude, ChatGPT, Cursor, VS Code, Claude Code, Codex | Подключение без ключа по OAuth 2.1; тратит единый или командный счёт |
-| **Веб-Студия ИИ** | [veselo.ai/studio](https://veselo.ai/studio) | Авторы, маркетологи, дизайнеры, команды без кода | Фиксированная цена в ₽ на кнопке до запуска (от 9 ₽ за фото/озвучку, от 19 ₽ за видео/трек) |
-| **Бесплатные инструменты** | [veselo.ai/instrumenty](https://veselo.ai/instrumenty) | Всем — фото, видео, звук, PDF, текст, разработчики, 152-ФЗ и GEO | **83 инструмента бесплатно**, без регистрации и водяных знаков (33 в браузере без лимита, 50 на сервере РФ — до 50 обработок/день) |
-| **Тренды, оживление фото, подарки, White Label** | [veselo.ai](https://veselo.ai), [veselo.ai/ozhivit-foto](https://veselo.ai/ozhivit-foto), [veselo.ai/whitelabel](https://veselo.ai/whitelabel) | Частные пользователи, блогеры, партнёры | Готовые сюжеты от 219 ₽, «Оживить фото» от 99 ₽, White Label — 50% чистой прибыли + своя наценка |
+1. **Unified AI API Gateway (`https://veselo.ai/v1` & `/v1/messages`)** — 210+ active models spanning text LLMs, image generation, video generation, TTS, music, speech-to-text, embeddings, and document reranking behind one API key.
+2. **Remote MCP Server (`https://veselo.ai/mcp`)** — Streamable HTTP Model Context Protocol server (`ai.veselo/mcp`) supporting keyless **OAuth 2.1** authorization in Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf, and Codex.
+3. **Web AI Studio (`https://veselo.ai/en/studio`)** — browser workspaces for text-to-video, image generation, LLM chat, neural voiceovers, music composition, audio transcription, semantic search, and multi-scene film editing (**Studio Professional**).
+4. **Teams & White Label** — shared team wallets with role-based permissions and spend caps, plus turnkey White Label deployment under your own domain and branding.
 
-## Единый счёт, оплата и кэшбэк
+## Unified Pay-As-You-Go Account
 
-Один баланс действует сразу для запросов к API, инструментов MCP, проб в каталоге моделей, Студии ИИ, «Оживить фото» и видеотрендов. Отдельных кошельков или подписок нет.
-
-### Способы пополнения
-
-- **Физлица:** СБП, банковские карты РФ, T-Pay, SberPay, Mir Pay, Alfa Pay — от **100 ₽** до **15 000 ₽** за одну операцию прямо на [veselo.ai/developer/wallet](https://veselo.ai/developer/wallet). В Telegram-боте также доступна оплата через Telegram Stars.
-- **Юрлица и ИП (B2B):** безналичный расчёт по счёту с расчётного счёта компании — от **1 000 ₽** до **1 000 000 ₽** за счёт, **без НДС** (режим АУСН), автоматическая сверка поступления и ежемесячный акт в PDF ([подробнее](10-business-teams-whitelabel.md)).
-- **Возвраты:** при технической ошибке генерации ролика, картинки или API-запроса деньги не списываются либо автоматически возвращаются на счёт. Неизрасходованный оплаченный остаток можно вернуть через поддержку согласно [условиям API](https://veselo.ai/legal/api) и [правилам оплаты](https://veselo.ai/legal/payment).
-
-### Ежемесячный кэшбэк до 5%
-
-Кэшбэк начисляется 1-го числа следующего месяца на счёт аккаунта от всех фактических трат за календарный месяц (по московскому времени) — учитываются и запросы API, и заказы на сайте:
-
-| Расход за месяц | Ставка кэшбэка |
-|---|---:|
-| от 100 ₽ | 1% |
-| от 1 000 ₽ | 2% |
-| от 5 000 ₽ | 3% |
-| от 20 000 ₽ | 4% |
-| от 50 000 ₽ | 5% |
-
-Кэшбэк расходуется в первую очередь при следующих запросах и деньгами не выводится.
-
-## Вход и каналы работы
-
-- **Беспарольный вход:** по коду на электронную почту, через Telegram, Яндекс ID или VK ID.
-- **Общий аккаунт на всех площадках:**
-  - Сайт: [veselo.ai](https://veselo.ai)
-  - Telegram-бот и мини-приложение: [@veseloai](https://t.me/veseloai) (готовые ролики и уведомления приходят прямо в чат)
-  - Приложение ВКонтакте: [vk.com/app54874004](https://vk.com/app54874004)
-- **Формат Markdown для ИИ-агентов и программ:** к любому адресу на `veselo.ai` можно дописать `.md` (например, `https://veselo.ai/index.md` или `https://veselo.ai/whitelabel.md`) либо передать заголовок `Accept: text/markdown` — сервер отдаст чистый текст страницы без вёрстки.
-
-## Поддержка и мониторинг
-
-- Статус всех сервисов (API, Студия, «Оживить фото», «Инструменты», оплата): [veselo.ai/status](https://veselo.ai/status)
-- Поддержка: чат на [veselo.ai/help](https://veselo.ai/help) и почта [support@veselo.ai](mailto:support@veselo.ai) (ежедневно с 10:00 до 20:00 по МСК)
-- Официальные каналы новостей: Telegram [@veselo_tebe](https://t.me/veselo_tebe), ВКонтакте [vk.com/veseloai](https://vk.com/veseloai), Одноклассники [ok.ru/group/70000061701355](https://ok.ru/group/70000061701355)
+- **One balance across every product:** API requests, remote MCP tool calls, and AI Studio jobs draw from the same wallet.
+- **No subscriptions or expiring seat tiers:** pay only for actual token, character, second, image, or video usage.
+- **Automatic refunds on failed jobs:** if an upstream model errors before returning a result, held funds are released back to your balance automatically.
+- **Passwordless sign-in:** sign in via email link, Google, GitHub, or Telegram (`@veseloai`).
 
 ---
 
-[На главную](../README.md) · [Далее: Единый API-шлюз →](02-api-gateway.md)
+[Next: Unified API Gateway →](02-api-gateway.md)
