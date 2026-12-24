@@ -1,11 +1,11 @@
 {
   "source": "https://veselo.ai/v1/models",
-  "updated_at": "2026-12-21",
-  "total_models": 205,
+  "updated_at": "2026-12-24",
+  "total_models": 209,
   "counts_by_kind": {
-    "text": 88,
+    "text": 89,
     "image": 16,
-    "video": 25,
+    "video": 28,
     "tts": 45,
     "music": 3,
     "transcription": 21,
@@ -13,6 +13,22 @@
     "rerank": 4
   },
   "models": [
+    {
+      "id": "z-ai/glm-5.4-uncensored",
+      "name": "GLM 5.4 без цензуры",
+      "vendor": "Z.ai (GLM)",
+      "kind": "text",
+      "context_length": 1048576,
+      "max_output_tokens": 131072,
+      "uncensored": true,
+      "zdr": false,
+      "pricing_rub": {
+        "input_per_1m": 137.25,
+        "output_per_1m": 251.63,
+        "cached_input_per_1m": 18.3
+      },
+      "url": "https://veselo.ai/models/z-ai/glm-5.4-uncensored"
+    },
     {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo 1.0",
@@ -76,22 +92,6 @@
         "cached_input_per_1m": 2.86
       },
       "url": "https://veselo.ai/models/deepseek/deepseek-v4.1-flash-uncensored-express"
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "name": "Qwen4 35B A3B",
-      "vendor": "Qwen (Alibaba)",
-      "kind": "text",
-      "context_length": 1048576,
-      "max_output_tokens": 66560,
-      "uncensored": false,
-      "zdr": false,
-      "pricing_rub": {
-        "input_per_1m": 4.58,
-        "output_per_1m": 16.02,
-        "cached_input_per_1m": 0.81
-      },
-      "url": "https://veselo.ai/models/qwen/qwen4-35b-a3b"
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -158,6 +158,23 @@
       "url": "https://veselo.ai/models/moonshotai/kimi-k2.7-code-highspeed"
     },
     {
+      "id": "qwen/qwen4-max",
+      "name": "Qwen4 Max",
+      "vendor": "Qwen (Alibaba)",
+      "kind": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 131072,
+      "uncensored": false,
+      "zdr": false,
+      "pricing_rub": {
+        "input_per_1m": 161.61,
+        "output_per_1m": 484.95,
+        "cached_input_per_1m": 8.13,
+        "cache_write_per_1m": 323.34
+      },
+      "url": "https://veselo.ai/models/qwen/qwen4-max"
+    },
+    {
       "id": "amazon/ergo-uncensored",
       "name": "Ergo без цензуры",
       "vendor": "Amazon",
@@ -215,9 +232,9 @@
       "uncensored": false,
       "zdr": true,
       "pricing_rub": {
-        "input_per_1m": 39.1,
-        "output_per_1m": 156.39,
-        "cached_input_per_1m": 0.79
+        "input_per_1m": 78.2,
+        "output_per_1m": 312.77,
+        "cached_input_per_1m": 1.57
       },
       "url": "https://veselo.ai/models/deepseek/deepseek-v4.1-flash-express"
     },
@@ -243,7 +260,7 @@
       "vendor": "Moonshot AI (Kimi)",
       "kind": "text",
       "context_length": 1048576,
-      "max_output_tokens": 1000000,
+      "max_output_tokens": 1048576,
       "uncensored": true,
       "zdr": true,
       "pricing_rub": {
@@ -1594,8 +1611,8 @@
         "per_image": 10,
         "per_image_quality": {
           "1K": 10,
-          "2K": 21,
-          "4K": 43
+          "2K": 10,
+          "4K": 10
         }
       },
       "url": "https://veselo.ai/models/openai/gpt-image-2.6-flare"
@@ -2098,6 +2115,121 @@
         }
       },
       "url": "https://veselo.ai/models/bytedance/seedance-2.5-flash"
+    },
+    {
+      "id": "x-ai/grok-video-1.5",
+      "name": "Grok Video 1.5",
+      "vendor": "xAI (Grok)",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "pricing_rub": {
+        "per_video": {
+          "480p": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 21,
+            "7": 21,
+            "8": 21,
+            "9": 21,
+            "10": 21,
+            "11": 21,
+            "12": 32,
+            "13": 32,
+            "14": 32,
+            "15": 32
+          },
+          "720p": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 17,
+            "5": 17,
+            "6": 21,
+            "7": 32,
+            "8": 32,
+            "9": 32,
+            "10": 43,
+            "11": 43,
+            "12": 43,
+            "13": 43,
+            "14": 53,
+            "15": 53
+          },
+          "1080p": {
+            "1": 10,
+            "2": 10,
+            "3": 17,
+            "4": 17,
+            "5": 21,
+            "6": 32,
+            "7": 32,
+            "8": 43,
+            "9": 43,
+            "10": 43,
+            "11": 53,
+            "12": 53,
+            "13": 53,
+            "14": 64,
+            "15": 64
+          }
+        }
+      },
+      "url": "https://veselo.ai/models/x-ai/grok-video-1.5"
+    },
+    {
+      "id": "x-ai/grok-video-1.0",
+      "name": "Grok Video 1.0",
+      "vendor": "xAI (Grok)",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "pricing_rub": {
+        "per_video": {
+          "480p": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 21,
+            "7": 21,
+            "8": 21,
+            "9": 21,
+            "10": 21,
+            "11": 21,
+            "12": 21,
+            "13": 32,
+            "14": 32,
+            "15": 32
+          },
+          "720p": {
+            "1": 10,
+            "2": 10,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 21,
+            "7": 21,
+            "8": 21,
+            "9": 21,
+            "10": 21,
+            "11": 21,
+            "12": 21,
+            "13": 32,
+            "14": 32,
+            "15": 32
+          }
+        }
+      },
+      "url": "https://veselo.ai/models/x-ai/grok-video-1.0"
     },
     {
       "id": "meta/muse-video-2",
@@ -2921,6 +3053,41 @@
         }
       },
       "url": "https://veselo.ai/models/kwaivgi/kling-4.0"
+    },
+    {
+      "id": "kwaivgi/kling-4.0-flash",
+      "name": "Kling 4.0 Flash",
+      "vendor": "Kling (Kuaishou)",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "pricing_rub": {
+        "per_video": {
+          "720p": {
+            "3": 53,
+            "4": 75,
+            "5": 86,
+            "6": 107,
+            "7": 118,
+            "8": 140,
+            "9": 151,
+            "10": 172,
+            "11": 183,
+            "12": 205,
+            "13": 215,
+            "14": 237,
+            "15": 248,
+            "16": 269,
+            "17": 280,
+            "18": 302,
+            "19": 313,
+            "20": 334
+          }
+        }
+      },
+      "url": "https://veselo.ai/models/kwaivgi/kling-4.0-flash"
     },
     {
       "id": "kwaivgi/kling-3.0",

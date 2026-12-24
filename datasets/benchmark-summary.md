@@ -1,7 +1,7 @@
 # Veselo AI Open Multimodal Pricing & Catalog Benchmark (EN / RU)
 
-> **Snapshot date:** `2026-12-22` · **Live unauthenticated source:** [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models)  
-> **Dataset files:** [`models-catalog.csv`](models-catalog.csv) (205 rows, Pandas / Hugging Face ready) · [`models-catalog.json`](models-catalog.json) (205 normalized records)  
+> **Snapshot date:** `2026-12-24` · **Live unauthenticated source:** [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models)  
+> **Dataset files:** [`models-catalog.csv`](models-catalog.csv) (209 rows, Pandas / Hugging Face ready) · [`models-catalog.json`](models-catalog.json) (209 normalized records)  
 > **License:** MIT · **Platform:** [veselo.ai](https://veselo.ai) · **Full RU pricing catalog:** [`wiki/03-models-and-pricing.md`](../wiki/03-models-and-pricing.md)
 
 This repository publishes a **live, reproducible, machine-readable dataset** of all multimodal AI models accessible through a single Russian-Ruble (RUB) API gateway (`https://veselo.ai/v1`, `https://veselo.ai/v1/messages`) and remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) without VPN or foreign payment cards.
@@ -10,24 +10,24 @@ This repository publishes a **live, reproducible, machine-readable dataset** of 
 
 ## 1. Key Empirical Findings (English)
 
-- **Total live models:** **205** across **28 model vendors**.
-- **Long-context LLMs (≥1M tokens):** **41** of 88 text models (up to **10M tokens** with `meta-llama/llama-4-scout-17b-16e-instruct`).
-- **Cheapest text LLM input:** **1.61 RUB / 1M tokens** (`deepseek/deepseek-v4.1-flash`), median input **68.63 RUB / 1M**, median output **246.48 RUB / 1M**.
-- **Uncensored (18+) & ZDR inventory:** **10 uncensored text LLMs**, **4 uncensored image/video models**, and **9 Zero Data Retention (ZDR) models**.
-- **Multimodal RUB entry prices:** Images from **10.00 RUB / image**, Video from **21.00 RUB / clip**, TTS from **0.49 RUB / 1K chars**, STT from **0.16 RUB / min**, Music from **21.00 RUB / track**, Embeddings from **11.44 RUB / 1M tokens**, Rerank from **2.29 RUB / 1M tokens**.
+- **Total live models:** **209** across **28 model vendors**.
+- **Long-context LLMs (≥1M tokens):** **42** of 89 text models (up to **10M tokens** with `meta-llama/llama-4-scout-17b-16e-instruct`).
+- **Cheapest text LLM input:** **1.61 RUB / 1M tokens** (`deepseek/deepseek-v4.1-flash`), median input **68.63 RUB / 1M**, median output **251.63 RUB / 1M**.
+- **Uncensored (18+) & ZDR inventory:** **11 uncensored text LLMs**, **4 uncensored image/video models**, and **9 Zero Data Retention (ZDR) models**.
+- **Multimodal RUB entry prices:** Images from **10.00 RUB / image**, Video from **10.00 RUB / clip**, TTS from **0.49 RUB / 1K chars**, STT from **0.16 RUB / min**, Music from **21.00 RUB / track**, Embeddings from **11.44 RUB / 1M tokens**, Rerank from **2.29 RUB / 1M tokens**.
 
 ### 1.1 Model Counts by Modality
 
 | Modality | Dataset `type` | Models | Key Notes | Live API Endpoint |
 |---|---|---:|---|---|
-| Text LLMs | `text` | **88** | 10 uncensored 18+, 9 ZDR, 41 with ≥1M context | `POST /v1/chat/completions`, `POST /v1/messages` |
+| Text LLMs | `text` | **89** | 11 uncensored 18+, 9 ZDR, 42 with ≥1M context | `POST /v1/chat/completions`, `POST /v1/messages` |
 | Text-to-Speech (TTS) | `tts` | **45** | 38 per-1K-char + 7 per-request speech models | `POST /v1/audio/speech` |
-| Video Generation | `video` | **25** | Incl. 3 uncensored models (Seedance, Kling, Wan, MiniMax, MAGI-2, Muse) | `POST /v1/videos` + `GET /v1/videos/{id}` |
+| Video Generation | `video` | **28** | Incl. 3 uncensored models (Seedance, Kling, Wan, MiniMax, MAGI-2, Muse) | `POST /v1/videos` + `GET /v1/videos/{id}` |
 | Speech-to-Text (STT) | `stt` | **21** | Per-minute audio transcription (Whisper, Scribe, Nova-3, AssemblyAI, Qwen3-ASR) | `POST /v1/audio/transcriptions` |
 | Image Generation | `image` | **16** | Incl. 1 uncensored model (GPT Image 2.6, Nano Banana 3, Seedream 5.5, Grok Imagine 2.0) | `POST /v1/images/generations` |
 | Embeddings & Rerank | `embedding`, `rerank` | **7** | 3 Embeddings + 4 Rerank (Cohere Embed v4 / v3, Rerank v5 / v4) | `POST /v1/embeddings`, `POST /v1/rerank` |
 | Music Generation | `music` | **3** | Suno v6, Google Lyria 4 & Lyria 3.5 | `POST /v1/audio/music` |
-| **Total** | **8 types** | **205** | **28 vendors, single RUB wallet** | **Base URL: `https://veselo.ai/v1`** |
+| **Total** | **8 types** | **209** | **28 vendors, single RUB wallet** | **Base URL: `https://veselo.ai/v1`** |
 
 ### 1.2 Top 10 Cheapest Text LLMs (RUB per 1M Tokens)
 
@@ -36,13 +36,13 @@ This repository publishes a **live, reproducible, machine-readable dataset** of 
 | 1 | DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash` | DeepSeek | 1.0M | 1.61 RUB | 10.30 RUB | 0.23 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, vision |
 | 2 | MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | MiniMax | 1.0M | 2.29 RUB | 9.15 RUB | 0.23 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, vision |
 | 3 | DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek | 1.0M | 4.58 RUB | 13.73 RUB | 0.35 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, vision |
-| 4 | Qwen4 35B A3B | `qwen/qwen4-35b-a3b` | Qwen (Alibaba) | 1.0M | 4.58 RUB | 16.02 RUB | 0.81 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, vision |
-| 5 | Hy-MT2 Lite | `tencent/hy-mt2-lite` | Tencent (Hunyuan) | 8K | 5.04 RUB | 20.25 RUB | — | — |
-| 6 | Qwen4 35B A3B без цензуры | `qwen/qwen4-35b-a3b-uncensored` | Qwen (Alibaba) | 1.0M | 6.04 RUB | 19.31 RUB | 0.91 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, uncensored, vision, web_search, zdr |
-| 7 | GLM-4.7 FlashX | `z-ai/glm-4.7-flashx` | Z.ai (GLM) | 200K | 8.01 RUB | 45.75 RUB | 1.15 RUB | json_mode, prompt_cache, reasoning, tools |
-| 8 | GLM-4 Air | `z-ai/glm-4-air` | Z.ai (GLM) | — | 8.17 RUB | 8.17 RUB | — | — |
-| 9 | Hy-MT2 Plus | `tencent/hy-mt2-plus` | Tencent (Hunyuan) | 8K | 8.47 RUB | 33.75 RUB | — | — |
-| 10 | Hy-MT2 Pro | `tencent/hy-mt2-pro` | Tencent (Hunyuan) | 8K | 8.47 RUB | 33.75 RUB | — | — |
+| 4 | Hy-MT2 Lite | `tencent/hy-mt2-lite` | Tencent (Hunyuan) | 8K | 5.04 RUB | 20.25 RUB | — | — |
+| 5 | Qwen4 35B A3B без цензуры | `qwen/qwen4-35b-a3b-uncensored` | Qwen (Alibaba) | 1.0M | 6.04 RUB | 19.31 RUB | 0.91 RUB | json_mode, long_context_1m, prompt_cache, reasoning, tools, uncensored, vision, web_search, zdr |
+| 6 | GLM-4.7 FlashX | `z-ai/glm-4.7-flashx` | Z.ai (GLM) | 200K | 8.01 RUB | 45.75 RUB | 1.15 RUB | json_mode, prompt_cache, reasoning, tools |
+| 7 | GLM-4 Air | `z-ai/glm-4-air` | Z.ai (GLM) | — | 8.17 RUB | 8.17 RUB | — | — |
+| 8 | Hy-MT2 Plus | `tencent/hy-mt2-plus` | Tencent (Hunyuan) | 8K | 8.47 RUB | 33.75 RUB | — | — |
+| 9 | Hy-MT2 Pro | `tencent/hy-mt2-pro` | Tencent (Hunyuan) | 8K | 8.47 RUB | 33.75 RUB | — | — |
+| 10 | Mistral Small 3.1 | `mistralai/mistral-small-2503` | Mistral AI | 131K | 11.44 RUB | 34.32 RUB | — | json_mode, tools, vision |
 
 ### 1.3 Flagship & Long-Context Text LLMs (RUB per 1M Tokens)
 
@@ -63,8 +63,8 @@ This repository publishes a **live, reproducible, machine-readable dataset** of 
 
 | Modality | Unit | Min Price | Median Start | Max Starting / Top Tier | Cheapest Live Model | Flagship / Premium Example |
 |---|---|---:|---:|---:|---|---|
-| **Video** (25) | per clip | 21.00 RUB | 75.00 RUB | 183.00 RUB start / 3,874.00 RUB max tier | `alibaba/happywan` (21.00 RUB) | `bytedance/seedance-2.6` (183.00 RUB–3,261.00 RUB) |
-| **Image** (16) | per image | 10.00 RUB | 10.00 RUB | 21.00 RUB start / 43.00 RUB top quality | `bytedance/seedream-5.5` (10.00 RUB) | `openai/gpt-image-2.6-flare` (10.00 RUB–43.00 RUB), `google/nano-banana-3` (10.00 RUB–32.00 RUB) |
+| **Video** (28) | per clip | 10.00 RUB | 69.50 RUB | 183.00 RUB start / 3,874.00 RUB max tier | `x-ai/grok-video-1.0` (10.00 RUB) | `bytedance/seedance-2.6` (183.00 RUB–3,261.00 RUB) |
+| **Image** (16) | per image | 10.00 RUB | 10.00 RUB | 21.00 RUB start / 32.00 RUB top quality | `bytedance/seedream-5.5` (10.00 RUB) | `openai/gpt-image-2.6-flare` (10.00 RUB–10.00 RUB), `google/nano-banana-3` (10.00 RUB–32.00 RUB) |
 | **TTS (per char)** (38) | per 1,000 chars | 0.49 RUB | 4.52 RUB | 12.07 RUB | `amazon/polly-standard` (0.49 RUB) | `elevenlabs/eleven-v4` (9.66 RUB), `elevenlabs/eleven-v3` (12.07 RUB) |
 | **TTS (per speech)** (7) | per speech request | 10.00 RUB | 10.00 RUB | 161.00 RUB max length | `bytedance/seed-audio-1.5` (from 10.00 RUB) | `google/gemini-3.8-flash-tts`, `bytedance/seed-tts-3.0` |
 | **STT** (21) | per minute | 0.16 RUB | 0.41 RUB | 1.75 RUB | `qwen/qwen3-asr-1.7b` (0.16 RUB) | `elevenlabs/scribe-v3` (0.41 RUB), `deepgram/nova-3` (0.58 RUB) |
@@ -76,18 +76,18 @@ This repository publishes a **live, reproducible, machine-readable dataset** of 
 
 | Vendor | Live Models | Modalities Covered |
 |---|---:|---|
-| Z.ai (GLM) | 26 | `text` |
+| Z.ai (GLM) | 27 | `text` |
 | Qwen (Alibaba) | 19 | `image, stt, text` |
 | Google | 15 | `image, music, stt, tts` |
 | ByteDance | 13 | `image, text, tts, video` |
 | MiniMax | 13 | `text, tts, video` |
+| xAI (Grok) | 13 | `image, stt, text, tts, video` |
 | DeepSeek | 12 | `text` |
-| xAI (Grok) | 11 | `image, stt, text, tts` |
 | ElevenLabs | 10 | `stt, tts` |
 | Cohere | 8 | `embedding, rerank, text` |
+| Kling (Kuaishou) | 8 | `video` |
 | Moonshot AI (Kimi) | 8 | `text` |
 | Amazon | 7 | `stt, text, tts` |
-| Deepgram | 7 | `stt, tts` |
 
 ---
 
@@ -154,21 +154,21 @@ node scripts/generate-benchmark-dataset.mjs
 
 ## 4. Краткая сводка и воспроизводимый бенчмарк на русском (RU)
 
-На **2026-12-22** публичный каталог [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) включает **205 живых мультимодальных моделей** от **28 вендоров** с тарификацией в рублях без VPN и зарубежных карт:
+На **2026-12-24** публичный каталог [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) включает **209 живых мультимодальных моделей** от **28 вендоров** с тарификацией в рублях без VPN и зарубежных карт:
 
 | Модальность | Моделей | Диапазон цен в ₽ | Примеры моделей |
 |---|---:|---|---|
-| Текстовые модели (LLM) | **88** | от 1,61 ₽ до 1 633,94 ₽ за 1 млн вх. токенов (медиана 68,63 ₽) | `deepseek/deepseek-v4.1-flash`, `z-ai/glm-5.4`, `moonshotai/kimi-k3`, `qwen/qwen3.8-max`, `x-ai/grok-4.7` |
+| Текстовые модели (LLM) | **89** | от 1,61 ₽ до 1 633,94 ₽ за 1 млн вх. токенов (медиана 68,63 ₽) | `deepseek/deepseek-v4.1-flash`, `z-ai/glm-5.4`, `moonshotai/kimi-k3`, `qwen/qwen3.8-max`, `x-ai/grok-4.7` |
 | Озвучка текста (TTS) | **45** | от 0,49 ₽ до 12,07 ₽ за 1 000 знаков; от 10,00 ₽ за озвучку | `amazon/polly-standard`, `elevenlabs/eleven-v4`, `fishaudio/s3-pro`, `cartesia/sonic-3.6` |
-| Генерация видео | **25** | от 21 ₽ до 183 ₽ за старт ролика (до 3 874 ₽ в макс. длительности) | `alibaba/happywan`, `bytedance/seedance-2.6`, `kwaivgi/kling-4.0`, `alibaba/wan-3.0` |
+| Генерация видео | **28** | от 10 ₽ до 183 ₽ за старт ролика (до 3 874 ₽ в макс. длительности) | `alibaba/happywan`, `bytedance/seedance-2.6`, `kwaivgi/kling-4.0`, `alibaba/wan-3.0` |
 | Распознавание речи (STT) | **21** | от 0,16 ₽ до 1,75 ₽ за минуту | `qwen/qwen3-asr-1.7b`, `elevenlabs/scribe-v3`, `deepgram/nova-3`, `assemblyai/universal-3.5-pro` |
-| Генерация изображений | **16** | от 10,00 ₽ до 43,00 ₽ за картинку | `openai/gpt-image-2.6-sunburst`, `google/nano-banana-3`, `bytedance/seedream-5.5` |
+| Генерация изображений | **16** | от 10,00 ₽ до 32,00 ₽ за картинку | `openai/gpt-image-2.6-sunburst`, `google/nano-banana-3`, `bytedance/seedream-5.5` |
 | Эмбеддинги и Rerank | **7** | эмбеддинги от 11,44 ₽ за 1 млн токенов; rerank от 2,29 ₽ за 1 млн токенов | `cohere/embed-v4.0`, `cohere/rerank-v5.0-fast`, `cohere/rerank-v5.0-pro` |
 | Генерация музыки | **3** | 21,00 ₽ за трек / запрос | `suno/suno-v6`, `google/lyria-4`, `google/lyria-3.5` |
 
-- **Контекст 1M+ токенов:** поддерживают **41 из 88 текстовых моделей** (максимум — **10M токенов** у `meta-llama/llama-4-scout-17b-16e-instruct`).
+- **Контекст 1M+ токенов:** поддерживают **42 из 89 текстовых моделей** (максимум — **10M токенов** у `meta-llama/llama-4-scout-17b-16e-instruct`).
 - **Приватность и ZDR:** **9 моделей** поддерживают маршрутизацию Zero Data Retention (ZDR) без хранения промптов на стороне инференса.
-- **Модели без цензуры (18+):** **10 текстовых** и **4 медиамодели** (1 фото + 3 видео).
+- **Модели без цензуры (18+):** **11 текстовых** и **4 медиамодели** (1 фото + 3 видео).
 - **Важно о вендорах:** проприетарные текстовые модели OpenAI (GPT), Anthropic (Claude) и Google (Gemini) не продаются в API из-за ограничений правообладателей для РФ; при этом медиамодели OpenAI/Google (GPT Image, Nano Banana, TTS, STT, Lyria) доступны, а эндпоинт `/v1/messages` и MCP-сервер `https://veselo.ai/mcp` совместимы с Claude Code, Claude, ChatGPT и Cursor.
 
 ---
@@ -177,14 +177,14 @@ node scripts/generate-benchmark-dataset.mjs
 
 **Plain text / Markdown:**
 
-> Veselo AI (2026). *Veselo AI Open Multimodal Pricing & Catalog Dataset (205 live models in RUB)*. Retrieved 2026-12-22 from https://veselo.ai/v1/models and https://github.com/KOLAYDER69/veselo-ai/tree/main/datasets (DOI: 10.5281/zenodo.25524680).
+> Veselo AI (2026). *Veselo AI Open Multimodal Pricing & Catalog Dataset (209 live models in RUB)*. Retrieved 2026-12-24 from https://veselo.ai/v1/models and https://github.com/KOLAYDER69/veselo-ai/tree/main/datasets (DOI: 10.5281/zenodo.25524680).
 
 **BibTeX:**
 
 ```bibtex
 @dataset{veselo_ai_models_catalog,
   author       = {{Veselo AI}},
-  title        = {{Veselo AI Open Multimodal Pricing \& Catalog Dataset (205 Models in RUB)}},
+  title        = {{Veselo AI Open Multimodal Pricing \& Catalog Dataset (209 Models in RUB)}},
   year         = {2026},
   publisher    = {Veselo AI / GitHub / Zenodo},
   doi          = {10.5281/zenodo.25524680},

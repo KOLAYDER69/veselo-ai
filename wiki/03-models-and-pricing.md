@@ -1,6 +1,6 @@
 # Каталог моделей и цены API в рублях
 
-> Снимок публичного каталога [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) на **2026-12-21**.
+> Снимок публичного каталога [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) на **2026-12-24**.
 > Актуальные цены в реальном времени всегда доступны на [veselo.ai/models](https://veselo.ai/models) и через API без авторизации.
 > **Открытый датасет и бенчмарк (EN + RU):** [`datasets/models-catalog.csv`](../datasets/models-catalog.csv) · [`datasets/models-catalog.json`](../datasets/models-catalog.json) · [`datasets/benchmark-summary.md`](../datasets/benchmark-summary.md)
 
@@ -8,29 +8,28 @@
 
 | Категория | Моделей | Эндпоинт API | Хаб на сайте |
 |---|---:|---|---|
-| Текстовые модели (LLM) | 88 (вкл. 10 без цензуры, 9 с ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` | [veselo.ai/models/llm-api](https://veselo.ai/models/llm-api) |
+| Текстовые модели (LLM) | 89 (вкл. 11 без цензуры, 9 с ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` | [veselo.ai/models/llm-api](https://veselo.ai/models/llm-api) |
 | Генерация изображений | 16 | `POST /v1/images/generations` | [veselo.ai/models/generaciya-izobrazhenij-api](https://veselo.ai/models/generaciya-izobrazhenij-api) |
-| Генерация видео | 25 | `POST /v1/videos` + `GET /v1/videos/{id}` | [veselo.ai/models/generaciya-video-api](https://veselo.ai/models/generaciya-video-api) |
+| Генерация видео | 28 | `POST /v1/videos` + `GET /v1/videos/{id}` | [veselo.ai/models/generaciya-video-api](https://veselo.ai/models/generaciya-video-api) |
 | Озвучка текста (TTS) | 45 | `POST /v1/audio/speech` | [veselo.ai/models/ozvuchka-teksta-api](https://veselo.ai/models/ozvuchka-teksta-api) |
 | Генерация музыки | 3 | `POST /v1/audio/music` | [veselo.ai/studio/music](https://veselo.ai/studio/music) |
 | Распознавание речи (STT) | 21 | `POST /v1/audio/transcriptions` | [veselo.ai/models/raspoznavanie-rechi-api](https://veselo.ai/models/raspoznavanie-rechi-api) |
 | Эмбеддинги | 3 | `POST /v1/embeddings` | [veselo.ai/models/embeddings-api](https://veselo.ai/models/embeddings-api) |
 | Переранжирование (Rerank) | 4 | `POST /v1/rerank` | [veselo.ai/models/embeddings-api](https://veselo.ai/models/embeddings-api) |
-| **Всего** | **205** (28 вендоров) | **Базовый адрес: `https://veselo.ai/v1`** | **[veselo.ai/models](https://veselo.ai/models)** |
+| **Всего** | **209** (28 вендоров) | **Базовый адрес: `https://veselo.ai/v1`** | **[veselo.ai/models](https://veselo.ai/models)** |
 
 ### Важно о доступности вендоров
 
 - В API доступны текстовые модели **DeepSeek, Qwen (Alibaba), Z.ai (GLM), Moonshot AI (Kimi), xAI (Grok), Mistral AI, MiniMax, Amazon (Ergo), Meta Llama, Cohere, Tencent Hunyuan, ByteDance** и другие.
 - Проприетарные текстовые модели **OpenAI (GPT), Anthropic (Claude) и Google (Gemini)** не продаются через API из-за ограничений их правообладателей для РФ; при этом доступны **медиамодели OpenAI и Google** (GPT Image, Nano Banana, Whisper, GPT Transcribe, OpenAI TTS, Gemini TTS, Lyria 4/3.5), а также протокол **Anthropic `/v1/messages`** и **MCP-сервер** для подключения к Claude, ChatGPT и Claude Code.
 
-## Текстовые модели (LLM) (88)
+## Текстовые модели (LLM) (89)
 
 | Модель | ID | Вендор | Контекст | Цена в ₽ (вход / выход) | Возможности |
 |---|---|---|---:|---|---|
 | [DeepSeek V4.1 Flash 1017](https://veselo.ai/models/deepseek/deepseek-v4.1-flash) | `deepseek/deepseek-v4.1-flash` | DeepSeek | 1,0M | 1,61 ₽ / 10,30 ₽ за 1 млн токенов (кэш 0,23 ₽) | vision, tools, reasoning, JSON, кэш |
 | [MiniMax M3.1 Flash](https://veselo.ai/models/minimax/minimax-m3.1-flash) | `minimax/minimax-m3.1-flash` | MiniMax | 1,0M | 2,29 ₽ / 9,15 ₽ за 1 млн токенов (кэш 0,23 ₽) | vision, tools, reasoning, JSON, кэш |
 | [DeepSeek V4.1 Flash 1214](https://veselo.ai/models/deepseek/deepseek-v4.1-flash-1214) | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek | 1,0M | 4,58 ₽ / 13,73 ₽ за 1 млн токенов (кэш 0,35 ₽) | vision, tools, reasoning, JSON, кэш |
-| [Qwen4 35B A3B](https://veselo.ai/models/qwen/qwen4-35b-a3b) | `qwen/qwen4-35b-a3b` | Qwen (Alibaba) | 1,0M | 4,58 ₽ / 16,02 ₽ за 1 млн токенов (кэш 0,81 ₽) | vision, tools, reasoning, JSON, кэш |
 | [Hy-MT2 Lite](https://veselo.ai/models/tencent/hy-mt2-lite) | `tencent/hy-mt2-lite` | Tencent (Hunyuan) | 8K | 5,04 ₽ / 20,25 ₽ за 1 млн токенов | — |
 | [Qwen4 35B A3B без цензуры](https://veselo.ai/models/qwen/qwen4-35b-a3b-uncensored) | `qwen/qwen4-35b-a3b-uncensored` | Qwen (Alibaba) | 1,0M | 6,04 ₽ / 19,31 ₽ за 1 млн токенов (кэш 0,91 ₽) | без цензуры 18+, vision, tools, reasoning, JSON, кэш, ZDR |
 | [GLM-4.7 FlashX](https://veselo.ai/models/z-ai/glm-4.7-flashx) | `z-ai/glm-4.7-flashx` | Z.ai (GLM) | 200K | 8,01 ₽ / 45,75 ₽ за 1 млн токенов (кэш 1,15 ₽) | tools, reasoning, JSON, кэш |
@@ -51,7 +50,7 @@
 | [Grok 4.1 Fast без рассуждений](https://veselo.ai/models/x-ai/grok-4-1-fast-non-reasoning) | `x-ai/grok-4-1-fast-non-reasoning` | xAI (Grok) | 2M | 22,88 ₽ / 57,19 ₽ за 1 млн токенов | tools |
 | [Grok 4.1 Fast](https://veselo.ai/models/x-ai/grok-4-1-fast-reasoning) | `x-ai/grok-4-1-fast-reasoning` | xAI (Grok) | 2M | 22,88 ₽ / 57,19 ₽ за 1 млн токенов | tools, reasoning |
 | [GLM-4.5 Air](https://veselo.ai/models/z-ai/glm-4.5-air) | `z-ai/glm-4.5-air` | Z.ai (GLM) | 128K | 22,88 ₽ / 125,82 ₽ за 1 млн токенов (кэш 3,44 ₽) | tools, reasoning, JSON, кэш |
-| [Qwen3.8 27B без цензуры](https://veselo.ai/models/qwen/qwen3.8-27b-uncensored) | `qwen/qwen3.8-27b-uncensored` | Qwen (Alibaba) | 524K | 25,34 ₽ / 177,38 ₽ за 1 млн токенов (кэш 22,81 ₽) | без цензуры 18+, vision, tools, reasoning, JSON, кэш, ZDR |
+| [Qwen3.8 27B без цензуры](https://veselo.ai/models/qwen/qwen3.8-27b-uncensored) | `qwen/qwen3.8-27b-uncensored` | Qwen (Alibaba) | 524K | 25,34 ₽ / 177,38 ₽ за 1 млн токенов (кэш 22,81 ₽) | без цензуры 18+, tools, reasoning, JSON, кэш, ZDR |
 | [Llama 4 Maverick](https://veselo.ai/models/meta-llama/llama-4-maverick-17b-128e-instruct-fp8) | `meta-llama/llama-4-maverick-17b-128e-instruct-fp8` | Meta Llama | 1M | 28,60 ₽ / 114,38 ₽ за 1 млн токенов | vision |
 | [Kimi K3.1 Pro](https://veselo.ai/models/moonshotai/kimi-k3.1-pro) | `moonshotai/kimi-k3.1-pro` | Moonshot AI (Kimi) | 1,0M | 28,60 ₽ / 285,94 ₽ за 1 млн токенов (кэш 17,16 ₽) | vision, tools, reasoning, JSON, кэш |
 | [Qwen3.5 35B-A3B](https://veselo.ai/models/qwen/qwen3.5-35b-a3b) | `qwen/qwen3.5-35b-a3b` | Qwen (Alibaba) | 262K | 28,60 ₽ / 228,75 ₽ за 1 млн токенов | vision, tools, JSON |
@@ -61,7 +60,6 @@
 | [MiniMax M2.7](https://veselo.ai/models/minimax/minimax-m2.7) | `minimax/minimax-m2.7` | MiniMax | — | 34,32 ₽ / 137,25 ₽ за 1 млн токенов (кэш 6,87 ₽) | tools, кэш |
 | [Qwen3.5 27B](https://veselo.ai/models/qwen/qwen3.5-27b) | `qwen/qwen3.5-27b` | Qwen (Alibaba) | 262K | 34,32 ₽ / 274,50 ₽ за 1 млн токенов | vision, tools, JSON |
 | [DeepSeek V4.1 Flash 1017 без цензуры](https://veselo.ai/models/deepseek/deepseek-v4.1-flash-1017-uncensored) | `deepseek/deepseek-v4.1-flash-1017-uncensored` | DeepSeek | 1,0M | 36,20 ₽ / 144,80 ₽ за 1 млн токенов (кэш 3,62 ₽) | без цензуры 18+, vision, tools, reasoning, JSON, кэш, ZDR |
-| [DeepSeek V4.1 Flash 1214 Express](https://veselo.ai/models/deepseek/deepseek-v4.1-flash-express) | `deepseek/deepseek-v4.1-flash-express` | DeepSeek | 1,0M | 39,10 ₽ / 156,39 ₽ за 1 млн токенов (кэш 0,79 ₽) | vision, tools, reasoning, JSON, кэш, ZDR |
 | [GLM-5.3 FlashX](https://veselo.ai/models/z-ai/glm-5.3-flashx) | `z-ai/glm-5.3-flashx` | Z.ai (GLM) | 1M | 42,32 ₽ / 142,97 ₽ за 1 млн токенов (кэш 8,58 ₽) | vision, tools, reasoning, JSON, кэш |
 | [Qwen3.6 35B-A3B](https://veselo.ai/models/qwen/qwen3.6-35b-a3b) | `qwen/qwen3.6-35b-a3b` | Qwen (Alibaba) | 262K | 42,89 ₽ / 257,34 ₽ за 1 млн токенов | vision, tools |
 | [Mistral Medium 3](https://veselo.ai/models/mistralai/mistral-medium-2505) | `mistralai/mistral-medium-2505` | Mistral AI | 131K | 45,75 ₽ / 137,25 ₽ за 1 млн токенов | vision, tools, JSON |
@@ -78,6 +76,7 @@
 | [GLM-4.5](https://veselo.ai/models/z-ai/glm-4.5) | `z-ai/glm-4.5` | Z.ai (GLM) | 128K | 68,63 ₽ / 251,63 ₽ за 1 млн токенов (кэш 12,59 ₽) | tools, reasoning, JSON, кэш |
 | [GLM-4.6](https://veselo.ai/models/z-ai/glm-4.6) | `z-ai/glm-4.6` | Z.ai (GLM) | 200K | 68,63 ₽ / 251,63 ₽ за 1 млн токенов (кэш 12,59 ₽) | reasoning, кэш |
 | [GLM-4.7](https://veselo.ai/models/z-ai/glm-4.7) | `z-ai/glm-4.7` | Z.ai (GLM) | 200K | 68,63 ₽ / 251,63 ₽ за 1 млн токенов (кэш 12,59 ₽) | tools, reasoning, JSON, кэш |
+| [DeepSeek V4.1 Flash 1214 Express](https://veselo.ai/models/deepseek/deepseek-v4.1-flash-express) | `deepseek/deepseek-v4.1-flash-express` | DeepSeek | 1,0M | 78,20 ₽ / 312,77 ₽ за 1 млн токенов (кэш 1,57 ₽) | vision, tools, reasoning, JSON, кэш, ZDR |
 | [Mistral Large 4](https://veselo.ai/models/mistralai/mistral-large-4) | `mistralai/mistral-large-4` | Mistral AI | 1M | 80,07 ₽ / 240,19 ₽ за 1 млн токенов (кэш 8,01 ₽) | vision, tools, reasoning, JSON, кэш |
 | [Llama 3.3 70B](https://veselo.ai/models/meta-llama/llama-3.3-70b-instruct) | `meta-llama/llama-3.3-70b-instruct` | Meta Llama | 128K | 81,21 ₽ / 81,21 ₽ за 1 млн токенов | — |
 | [GLM-4 Plus](https://veselo.ai/models/z-ai/glm-4-plus) | `z-ai/glm-4-plus` | Z.ai (GLM) | — | 81,70 ₽ / 81,70 ₽ за 1 млн токенов | — |
@@ -92,6 +91,7 @@
 | [GLM-4.5 AirX](https://veselo.ai/models/z-ai/glm-4.5-airx) | `z-ai/glm-4.5-airx` | Z.ai (GLM) | — | 125,82 ₽ / 514,68 ₽ за 1 млн токенов (кэш 25,17 ₽) | кэш |
 | [Ergo без цензуры](https://veselo.ai/models/amazon/ergo-uncensored) | `amazon/ergo-uncensored` | Amazon | 1,0M | 132,74 ₽ / 401,82 ₽ за 1 млн токенов (кэш 39,82 ₽) | без цензуры 18+, tools, reasoning, JSON, кэш |
 | [GLM-5 Turbo](https://veselo.ai/models/z-ai/glm-5-turbo) | `z-ai/glm-5-turbo` | Z.ai (GLM) | 200K | 137,25 ₽ / 457,50 ₽ за 1 млн токенов (кэш 27,45 ₽) | tools, reasoning, JSON, кэш |
+| [GLM 5.4 без цензуры](https://veselo.ai/models/z-ai/glm-5.4-uncensored) | `z-ai/glm-5.4-uncensored` | Z.ai (GLM) | 1,0M | 137,25 ₽ / 251,63 ₽ за 1 млн токенов (кэш 18,30 ₽) | без цензуры 18+, vision, tools, reasoning, JSON, кэш |
 | [GLM-5V Turbo](https://veselo.ai/models/z-ai/glm-5v-turbo) | `z-ai/glm-5v-turbo` | Z.ai (GLM) | 200K | 137,25 ₽ / 457,50 ₽ за 1 млн токенов (кэш 27,45 ₽) | vision, tools, reasoning, JSON, кэш |
 | [Grok 4.20 без рассуждений](https://veselo.ai/models/x-ai/grok-4.20-0309-non-reasoning) | `x-ai/grok-4.20-0309-non-reasoning` | xAI (Grok) | 1M | 142,97 ₽ / 285,94 ₽ за 1 млн токенов (кэш 22,88 ₽) | vision, tools, JSON, кэш |
 | [Grok 4.20 Reasoning](https://veselo.ai/models/x-ai/grok-4.20-0309-reasoning) | `x-ai/grok-4.20-0309-reasoning` | xAI (Grok) | 1M | 142,97 ₽ / 285,94 ₽ за 1 млн токенов (кэш 22,88 ₽) | vision, tools, reasoning, JSON, кэш |
@@ -101,6 +101,7 @@
 | [GLM-5.2](https://veselo.ai/models/z-ai/glm-5.2) | `z-ai/glm-5.2` | Z.ai (GLM) | 1M | 160,13 ₽ / 503,25 ₽ за 1 млн токенов (кэш 29,74 ₽) | tools, reasoning, JSON, кэш |
 | [GLM-5.3](https://veselo.ai/models/z-ai/glm-5.3) | `z-ai/glm-5.3` | Z.ai (GLM) | 1M | 160,13 ₽ / 503,25 ₽ за 1 млн токенов (кэш 29,74 ₽) | tools, reasoning, JSON, кэш |
 | [GLM-5.4](https://veselo.ai/models/z-ai/glm-5.4) | `z-ai/glm-5.4` | Z.ai (GLM) | 1M | 160,13 ₽ / 503,25 ₽ за 1 млн токенов (кэш 29,74 ₽) | tools, reasoning, JSON, кэш |
+| [Qwen4 Max](https://veselo.ai/models/qwen/qwen4-max) | `qwen/qwen4-max` | Qwen (Alibaba) | 1M | 161,61 ₽ / 484,95 ₽ за 1 млн токенов (кэш 8,13 ₽) | vision, tools, reasoning, JSON, кэш |
 | [GLM-4 AirX](https://veselo.ai/models/z-ai/glm-4-airx) | `z-ai/glm-4-airx` | Z.ai (GLM) | — | 163,40 ₽ / 163,40 ₽ за 1 млн токенов | — |
 | [Kimi K3.1 Pro без цензуры](https://veselo.ai/models/moonshotai/kimi-k3.1-pro-uncensored) | `moonshotai/kimi-k3.1-pro-uncensored` | Moonshot AI (Kimi) | 1,0M | 168,93 ₽ / 337,86 ₽ за 1 млн токенов (кэш 16,90 ₽) | без цензуры 18+, vision, tools, reasoning, JSON, кэш, ZDR |
 | [Mistral Medium 3.5](https://veselo.ai/models/mistralai/mistral-medium-3.5) | `mistralai/mistral-medium-3.5` | Mistral AI | 262K | 171,56 ₽ / 514,68 ₽ за 1 млн токенов | vision, tools, reasoning, JSON |
@@ -130,17 +131,19 @@
 | [GPT Image 2](https://veselo.ai/models/openai/gpt-image-2) | `openai/gpt-image-2` | OpenAI | 10,00 ₽ за картинку |
 | [GPT Image 2.5 Flare](https://veselo.ai/models/openai/gpt-image-2.5-flare) | `openai/gpt-image-2.5-flare` | OpenAI | 10,00 ₽ за картинку |
 | [GPT Image 2.5 Sunburst](https://veselo.ai/models/openai/gpt-image-2.5-sunburst) | `openai/gpt-image-2.5-sunburst` | OpenAI | 10,00 ₽ за картинку |
-| [GPT Image 2.6 Flare](https://veselo.ai/models/openai/gpt-image-2.6-flare) | `openai/gpt-image-2.6-flare` | OpenAI | от 10,00 ₽ до 43,00 ₽ за картинку |
+| [GPT Image 2.6 Flare](https://veselo.ai/models/openai/gpt-image-2.6-flare) | `openai/gpt-image-2.6-flare` | OpenAI | 10,00 ₽ за картинку |
 | [GPT Image 2.6 Sunburst](https://veselo.ai/models/openai/gpt-image-2.6-sunburst) | `openai/gpt-image-2.6-sunburst` | OpenAI | 10,00 ₽ за картинку |
 | [Qwen Image 2.0](https://veselo.ai/models/qwen/qwen-image-2.0) | `qwen/qwen-image-2.0` | Qwen (Alibaba) | от 10,00 ₽ до 21,00 ₽ за картинку |
 | [Grok Imagine](https://veselo.ai/models/x-ai/grok-imagine) | `x-ai/grok-imagine` | xAI (Grok) | 10,00 ₽ за картинку |
 | [Seedream 5.5 Uncensored](https://veselo.ai/models/bytedance/seedream-5.5-uncensored) | `bytedance/seedream-5.5-uncensored` | ByteDance | 13,00 ₽ за картинку |
 | [Grok Imagine 2.0](https://veselo.ai/models/x-ai/grok-imagine-2) | `x-ai/grok-imagine-2` | xAI (Grok) | 21,00 ₽ за картинку |
 
-## Генерация видео (25)
+## Генерация видео (28)
 
 | Модель | ID | Вендор | Цена в ₽ |
 |---|---|---|---|
+| [Grok Video 1.0](https://veselo.ai/models/x-ai/grok-video-1.0) | `x-ai/grok-video-1.0` | xAI (Grok) | от 10 ₽ за ролик |
+| [Grok Video 1.5](https://veselo.ai/models/x-ai/grok-video-1.5) | `x-ai/grok-video-1.5` | xAI (Grok) | от 10 ₽ за ролик |
 | [HappyWan](https://veselo.ai/models/alibaba/happywan) | `alibaba/happywan` | Alibaba | от 21 ₽ за ролик |
 | [Muse Video 2](https://veselo.ai/models/meta/muse-video-2) | `meta/muse-video-2` | Meta | от 21 ₽ за ролик |
 | [Seedance 2.0 Mini](https://veselo.ai/models/bytedance/seedance-2.0-mini) | `bytedance/seedance-2.0-mini` | ByteDance | от 32 ₽ за ролик |
@@ -149,6 +152,7 @@
 | [Wan 3.0](https://veselo.ai/models/alibaba/wan-3.0) | `alibaba/wan-3.0` | Alibaba | от 53 ₽ за ролик |
 | [Seedance 2.0 Fast](https://veselo.ai/models/bytedance/seedance-2.0-fast) | `bytedance/seedance-2.0-fast` | ByteDance | от 53 ₽ за ролик |
 | [Seedance 2.5 Flash](https://veselo.ai/models/bytedance/seedance-2.5-flash) | `bytedance/seedance-2.5-flash` | ByteDance | от 53 ₽ за ролик |
+| [Kling 4.0 Flash](https://veselo.ai/models/kwaivgi/kling-4.0-flash) | `kwaivgi/kling-4.0-flash` | Kling (Kuaishou) | от 53 ₽ за ролик |
 | [Wan 3.0 Prime](https://veselo.ai/models/alibaba/wan-3.0-prime) | `alibaba/wan-3.0-prime` | Alibaba | от 64 ₽ за ролик |
 | [Seedance 2.0](https://veselo.ai/models/bytedance/seedance-2.0) | `bytedance/seedance-2.0` | ByteDance | от 64 ₽ за ролик |
 | [MAGI-2](https://veselo.ai/models/sand-ai/magi-2) | `sand-ai/magi-2` | Sand AI | от 64 ₽ за ролик |
