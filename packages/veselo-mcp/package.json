@@ -1,0 +1,40 @@
+{
+  "name": "@veselo/mcp-server",
+  "version": "1.2.0",
+  "description": "Stdio Model Context Protocol (MCP) server for Veselo AI (veselo.ai) — 210+ text, image, video, speech, music, STT, embedding, and reranking models.",
+  "author": "Veselo AI <support@veselo.ai> (https://veselo.ai)",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://veselo.ai/en/connect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KOLAYDER69/veselo-ai.git",
+    "directory": "packages/veselo-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/KOLAYDER69/veselo-ai/issues"
+  },
+  "bin": {
+    "veselo-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "veselo",
+    "veselo-ai",
+    "ai-api",
+    "llm",
+    "video-generation",
+    "image-generation",
+    "tts",
+    "stt"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
