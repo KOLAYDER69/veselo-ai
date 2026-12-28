@@ -1,6 +1,6 @@
 # Live Model Catalog
 
-> Snapshot of the public catalog [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) synced on **2026-12-24**.
+> Snapshot of the public catalog [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) synced on **2026-12-28**.
 > Live pricing and real-time availability are served directly at [veselo.ai/en/models](https://veselo.ai/en/models) and via `GET /v1/models` (no authentication required).
 > **Open Dataset:** [`datasets/models-catalog.csv`](../datasets/models-catalog.csv) · [`datasets/models-catalog.json`](../datasets/models-catalog.json) · [`datasets/benchmark-summary.md`](../datasets/benchmark-summary.md)
 
@@ -8,27 +8,37 @@
 
 | Category | Models | REST Endpoint |
 |---|---:|---|
-| Text LLMs | 89 (11 uncensored, 9 ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` |
-| Image Generation | 16 | `POST /v1/images/generations` |
-| Video Generation | 28 | `POST /v1/videos` + `GET /v1/videos/{id}` |
-| Text-to-Speech (TTS) | 45 | `POST /v1/audio/speech` |
-| Music Generation | 3 | `POST /v1/audio/music` |
-| Speech-to-Text (STT) | 21 | `POST /v1/audio/transcriptions` |
-| Embeddings | 3 | `POST /v1/embeddings` |
+| Text LLMs | 138 (11 uncensored, 9 ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` |
+| Image Generation | 21 | `POST /v1/images/generations` |
+| Video Generation | 31 | `POST /v1/videos` + `GET /v1/videos/{id}` |
+| Text-to-Speech (TTS) | 48 | `POST /v1/audio/speech` |
+| Music Generation | 6 | `POST /v1/audio/music` |
+| Speech-to-Text (STT) | 24 | `POST /v1/audio/transcriptions` |
+| Embeddings | 8 | `POST /v1/embeddings` |
 | Rerank | 4 | `POST /v1/rerank` |
-| **Total** | **209** (28 vendors) | **Base URL: `https://veselo.ai/v1`** |
+| **Total** | **280** (35 vendors) | **Base URL: `https://veselo.ai/v1`** |
 
 ### Vendor Coverage Note
 
 - Active text LLM families include **DeepSeek, Qwen (Alibaba), Z.ai (GLM), Moonshot AI (Kimi), xAI (Grok), Mistral AI, MiniMax, Amazon (Ergo), Meta Llama, Cohere, Tencent Hunyuan**, and more.
 - Proprietary text LLMs from **OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text)** are not sold through `/v1/models`. OpenAI and Google **media models** (GPT Image, Nano Banana, Whisper, GPT Transcribe, OpenAI TTS, Gemini TTS, Lyria) are available, and the Anthropic `/v1/messages` protocol + OAuth 2.1 MCP server integrate seamlessly with Claude Code, Claude, ChatGPT, and Cursor.
 
-## Text LLMs (89)
+## Text LLMs (138)
 
 | Model | ID | Vendor | Context | Billing Unit | Capabilities |
 |---|---|---|---:|---|---|
 | Amazon Ergo 1.0 | `amazon/ergo-1.0` | Amazon | 1.0M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Ergo Uncensored | `amazon/ergo-uncensored` | Amazon | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, tools, reasoning, JSON, prompt-cache |
+| Claude Fable 5 | `anthropic/claude-fable-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Fable 5.1 | `anthropic/claude-fable-5-1` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Fable 5.2 | `anthropic/claude-fable-5-2` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Haiku 5.5 | `anthropic/claude-haiku-5-5` | Anthropic | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 5 | `anthropic/claude-opus-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 5.5 | `anthropic/claude-opus-5-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 5.6 | `anthropic/claude-opus-5-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Sonnet 5 | `anthropic/claude-sonnet-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Sonnet 5.5 | `anthropic/claude-sonnet-5-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Sonnet 5.6 | `anthropic/claude-sonnet-5-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Dola Seed SC | `bytedance/dola-seed-sc` | ByteDance | — | per 1M tokens (prompt caching) | tools, prompt-cache |
 | Command A | `cohere/command-a-03-2025` | Cohere | 256K | per 1M tokens | — |
 | DeepSeek V4 Flash | `deepseek/deepseek-v4-flash` | DeepSeek | 1M | per 1M tokens (prompt caching) | tools, reasoning, prompt-cache |
@@ -43,6 +53,21 @@
 | DeepSeek V4.1 Flash 1214 Express | `deepseek/deepseek-v4.1-flash-express` | DeepSeek | 1.0M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache, ZDR |
 | DeepSeek V4.1 Flash 1214 Uncensored (Auto) | `deepseek/deepseek-v4.1-flash-uncensored` | DeepSeek | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, vision, tools, reasoning, JSON, prompt-cache, ZDR |
 | DeepSeek V4.1 Flash 1214 Express Uncensored | `deepseek/deepseek-v4.1-flash-uncensored-express` | DeepSeek | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3 Flash | `google/gemini-3-flash` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.1 Flash Lite | `google/gemini-3.1-flash-lite` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.1 Pro | `google/gemini-3.1-pro` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.5 Flash | `google/gemini-3.5-flash` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.5 Flash Lite | `google/gemini-3.5-flash-lite` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.6 Flash | `google/gemini-3.6-flash` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.7 Flash | `google/gemini-3.7-flash` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 3.8 Flash | `google/gemini-3.8-flash` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 4 Argon | `google/gemini-4-argon` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 4 Carbon | `google/gemini-4-carbon` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 4 Hydrogen | `google/gemini-4-hydrogen` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini 4 Neon | `google/gemini-4-neon` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini Helium | `google/gemini-helium` | Google | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Gemini Pro Latest | `google/gemini-pro-latest` | Google | 1M | per 1M tokens | vision, tools, reasoning, JSON |
+| Gemma 4 26B-A4B | `google/gemma-4-26b-a4b-it` | Google | 262K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Llama 3.3 70B | `meta-llama/llama-3.3-70b-instruct` | Meta Llama | 128K | per 1M tokens | — |
 | Llama 4 Maverick | `meta-llama/llama-4-maverick-17b-128e-instruct-fp8` | Meta Llama | 1M | per 1M tokens | vision |
 | Llama 4 Scout | `meta-llama/llama-4-scout-17b-16e-instruct` | Meta Llama | 10M | per 1M tokens | vision |
@@ -62,6 +87,30 @@
 | Kimi K3.1 Pro | `moonshotai/kimi-k3.1-pro` | Moonshot AI (Kimi) | 1.0M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Kimi K3.1 Pro Fast | `moonshotai/kimi-k3.1-pro-fast` | Moonshot AI (Kimi) | 1.0M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Kimi K3.1 Pro Uncensored | `moonshotai/kimi-k3.1-pro-uncensored` | Moonshot AI (Kimi) | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, vision, tools, reasoning, JSON, prompt-cache, ZDR |
+| GPT-4.1 | `openai/gpt-4.1` | OpenAI | 1.0M | per 1M tokens (prompt caching) | vision, tools, JSON, prompt-cache |
+| GPT-4.1 Mini | `openai/gpt-4.1-mini` | OpenAI | 1.0M | per 1M tokens (prompt caching) | vision, tools, JSON, prompt-cache |
+| GPT-4.1 Nano | `openai/gpt-4.1-nano` | OpenAI | 1.0M | per 1M tokens (prompt caching) | vision, tools, JSON, prompt-cache |
+| GPT-4o | `openai/gpt-4o` | OpenAI | 128K | per 1M tokens (prompt caching) | vision, tools, JSON, prompt-cache |
+| GPT-5 | `openai/gpt-5` | OpenAI | 400K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5 Mini | `openai/gpt-5-mini` | OpenAI | 400K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5 Nano | `openai/gpt-5-nano` | OpenAI | 400K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.1 | `openai/gpt-5.1` | OpenAI | 400K | per 1M tokens | vision, tools, reasoning, JSON |
+| GPT-5.2 | `openai/gpt-5.2` | OpenAI | 400K | per 1M tokens | vision, tools, reasoning, JSON |
+| GPT-5.4 | `openai/gpt-5.4` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.4 Mini | `openai/gpt-5.4-mini` | OpenAI | 400K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.4 Nano | `openai/gpt-5.4-nano` | OpenAI | 400K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.5 | `openai/gpt-5.5` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.6 Luna | `openai/gpt-5.6-luna` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.6 Sol | `openai/gpt-5.6-sol` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-5.6 Terra | `openai/gpt-5.6-terra` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6 Astra | `openai/gpt-6-astra` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6 Luna | `openai/gpt-6-luna` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6 Sol | `openai/gpt-6-sol` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6.1 Sol | `openai/gpt-6.1-sol` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6.1 Terra | `openai/gpt-6.1-terra` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6.2 Astra | `openai/gpt-6.2-astra` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6.2 Sol | `openai/gpt-6.2-sol` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| GPT-6.3 Astra | `openai/gpt-6.3-astra` | OpenAI | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Qwen3.5 122B-A10B | `qwen/qwen3.5-122b-a10b` | Qwen (Alibaba) | — | per 1M tokens | — |
 | Qwen3.5 27B | `qwen/qwen3.5-27b` | Qwen (Alibaba) | 262K | per 1M tokens | vision, tools, JSON |
 | Qwen3.5 35B-A3B | `qwen/qwen3.5-35b-a3b` | Qwen (Alibaba) | 262K | per 1M tokens | vision, tools, JSON |
@@ -117,10 +166,14 @@
 | GLM 5.4 Uncensored | `z-ai/glm-5.4-uncensored` | Z.ai (GLM) | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, vision, tools, reasoning, JSON, prompt-cache |
 | GLM-5V Turbo | `z-ai/glm-5v-turbo` | Z.ai (GLM) | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 
-## Image Generation (16)
+## Image Generation (21)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
+| Z-Image Turbo | `alibaba/z-image-turbo` | Alibaba | per image |
+| FLUX.2 Klein 9B | `bfl/flux-2-klein` | Bfl | per image |
+| FLUX.2 Pro | `bfl/flux-2-pro` | Bfl | per image |
+| FLUX 3.1 | `bfl/flux-3.1` | Bfl | per image |
 | Seedream 5.5 | `bytedance/seedream-5.5` | ByteDance | per image |
 | Seedream 5.5 Uncensored | `bytedance/seedream-5.5-uncensored` | ByteDance | per image |
 | Nano Banana | `google/nano-banana` | Google | per image |
@@ -135,10 +188,11 @@
 | GPT Image 2.6 Flare | `openai/gpt-image-2.6-flare` | OpenAI | per image |
 | GPT Image 2.6 Sunburst | `openai/gpt-image-2.6-sunburst` | OpenAI | per image |
 | Qwen Image 2.0 | `qwen/qwen-image-2.0` | Qwen (Alibaba) | per image |
+| Recraft V4.1 | `recraft/recraft-4.1` | Recraft | per image |
 | Grok Imagine | `x-ai/grok-imagine` | xAI (Grok) | per image |
 | Grok Imagine 2.0 | `x-ai/grok-imagine-2` | xAI (Grok) | per image |
 
-## Video Generation (28)
+## Video Generation (31)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
@@ -156,6 +210,8 @@
 | Seedance 2.5 Uncensored | `bytedance/seedance-2.5-uncensored` | ByteDance | per video |
 | Seedance 2.6 | `bytedance/seedance-2.6` | ByteDance | per video |
 | Seedance 2.6 Flash | `bytedance/seedance-2.6-flash` | ByteDance | per video |
+| Veo 3.1 | `google/veo-3.1` | Google | per video |
+| Veo 3.1 Fast | `google/veo-3.1-fast` | Google | per video |
 | Kling 2.6 | `kwaivgi/kling-2.6` | Kling (Kuaishou) | per video |
 | Kling 3.0 | `kwaivgi/kling-3.0` | Kling (Kuaishou) | per video |
 | Kling 3.0 Omni | `kwaivgi/kling-3.0-omni` | Kling (Kuaishou) | per video |
@@ -164,6 +220,7 @@
 | Kling 4.0 Flash | `kwaivgi/kling-4.0-flash` | Kling (Kuaishou) | per video |
 | Kling 4.5 Preview | `kwaivgi/kling-4.5-preview` | Kling (Kuaishou) | per video |
 | Kling O1 | `kwaivgi/kling-o1` | Kling (Kuaishou) | per video |
+| LTX 2.5 Fast | `lightricks/ltx-2.5` | Lightricks | per video |
 | Muse Video 2 | `meta/muse-video-2` | Meta | per video |
 | MiniMax H3 | `minimax/minimax-h3` | MiniMax | per video |
 | MiniMax H3 Uncensored | `minimax/minimax-h3-uncensored` | MiniMax | per video |
@@ -171,7 +228,7 @@
 | Grok Video 1.0 | `x-ai/grok-video-1.0` | xAI (Grok) | per video |
 | Grok Video 1.5 | `x-ai/grok-video-1.5` | xAI (Grok) | per video |
 
-## Text-to-Speech (TTS) (45)
+## Text-to-Speech (TTS) (48)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
@@ -215,24 +272,31 @@
 | MiniMax Speech 2.6 Turbo | `minimax/speech-2.6-turbo` | MiniMax | per 1K chars |
 | MiniMax Speech 2.8 HD | `minimax/speech-2.8-hd` | MiniMax | per 1K chars |
 | MiniMax Speech 2.8 Turbo | `minimax/speech-2.8-turbo` | MiniMax | per 1K chars |
+| GPT-4o mini TTS | `openai/gpt-4o-mini-tts` | OpenAI | per clip |
 | OpenAI TTS-1 | `openai/tts-1` | OpenAI | per 1K chars |
 | OpenAI TTS-1 HD | `openai/tts-1-hd` | OpenAI | per 1K chars |
+| Qwen3-TTS 1.7B | `qwen/qwen3-tts` | Qwen (Alibaba) | per clip |
+| Chatterbox Multilingual | `resemble/chatterbox-tts` | Resemble | per clip |
 | Soniox TTS v2 | `soniox/tts-rt-v2` | Soniox | per 1K chars |
 | Sprag Chorus | `sprag/chorus` | Sprag | per 1K chars |
 | Grok TTS | `x-ai/grok-tts` | xAI (Grok) | per 1K chars |
 
-## Music Generation (3)
+## Music Generation (6)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
+| ACE-Step 1.5 | `ace-step/ace-step-1.5` | Ace Step | per track |
+| ElevenLabs Music | `elevenlabs/music` | ElevenLabs | per track |
 | Lyria 3.5 | `google/lyria-3.5` | Google | per track |
 | Lyria 4 | `google/lyria-4` | Google | per track |
+| MiniMax Music 3 | `minimax/music-3` | MiniMax | per track |
 | Suno v6 | `suno/suno-v6` | Suno | per request |
 
-## Speech-to-Text (STT) (21)
+## Speech-to-Text (STT) (24)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
+| GigaAM v4 | `ai-sage/gigaam-v4` | Ai Sage | per audio minute |
 | Amazon Transcribe | `amazon/transcribe` | Amazon | per audio minute |
 | AssemblyAI Universal-2 | `assemblyai/universal-2` | AssemblyAI | per audio minute |
 | AssemblyAI Universal-3.5 Pro | `assemblyai/universal-3.5-pro` | AssemblyAI | per audio minute |
@@ -248,6 +312,8 @@
 | Gemini 2.5 Flash | `google/gemini-2.5-flash` | Google | per audio minute |
 | Gemini 3.5 Transcribe | `google/gemini-3.5-transcribe` | Google | per audio minute |
 | Inworld STT-1 | `inworld/inworld-stt-1` | Inworld AI | per audio minute |
+| Whisper Large v3 | `openai/whisper-large-v3` | OpenAI | per audio minute |
+| Whisper Large v3 Turbo | `openai/whisper-large-v3-turbo` | OpenAI | per audio minute |
 | Qwen3-ASR 1.7B | `qwen/qwen3-asr-1.7b` | Qwen (Alibaba) | per audio minute |
 | Qwen3-ASR Flash | `qwen/qwen3-asr-flash` | Qwen (Alibaba) | per audio minute |
 | Qwen3-ASR Flash Filetrans | `qwen/qwen3-asr-flash-filetrans` | Qwen (Alibaba) | per audio minute |
@@ -255,13 +321,18 @@
 | Soniox STT v6 | `soniox/stt-async-v6` | Soniox | per audio minute |
 | Grok STT | `x-ai/grok-stt` | xAI (Grok) | per audio minute |
 
-## Embeddings (3)
+## Embeddings (8)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
 | Cohere Embed English v3 | `cohere/embed-english-v3.0` | Cohere | per 1M tokens |
 | Cohere Embed Multilingual v3 | `cohere/embed-multilingual-v3.0` | Cohere | per 1M tokens |
 | Cohere Embed v4 | `cohere/embed-v4.0` | Cohere | per 1M tokens |
+| Gemini Embedding 001 | `google/gemini-embedding-001` | Google | per 1M tokens |
+| Gemini Embedding 2 Preview | `google/gemini-embedding-2-preview` | Google | per 1M tokens |
+| OpenAI Text Embedding 3 Large | `openai/text-embedding-3-large` | OpenAI | per 1M tokens |
+| OpenAI Text Embedding 3 Small | `openai/text-embedding-3-small` | OpenAI | per 1M tokens |
+| OpenAI Ada 002 Embedding | `openai/text-embedding-ada-002` | OpenAI | per 1M tokens |
 
 ## Rerank (4)
 

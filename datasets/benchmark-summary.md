@@ -1,28 +1,28 @@
 # Veselo AI Open Model Catalog Benchmark
 
-> Reproducible snapshot generated from [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) on **2026-12-24**.
+> Reproducible snapshot generated from [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) on **2026-12-28**.
 
 ## Modality Distribution
 
 | Modality | Count | Share |
 |---|---:|---:|
-| `text` | 89 | 42.6% |
-| `tts` | 45 | 21.5% |
-| `video` | 28 | 13.4% |
-| `stt` | 21 | 10.0% |
-| `image` | 16 | 7.7% |
-| `embedding` | 3 | 1.4% |
-| `rerank` | 4 | 1.9% |
-| `music` | 3 | 1.4% |
-| **Total** | **209** (28 vendors) | **100.0%** |
+| `text` | 138 | 49.3% |
+| `tts` | 48 | 17.1% |
+| `video` | 31 | 11.1% |
+| `stt` | 24 | 8.6% |
+| `image` | 21 | 7.5% |
+| `embedding` | 8 | 2.9% |
+| `rerank` | 4 | 1.4% |
+| `music` | 6 | 2.1% |
+| **Total** | **280** (35 vendors) | **100.0%** |
 
 ## Capability Coverage (Text LLMs)
 
-- Total active text LLMs: **89**
-- Tool / function calling: **65**
-- Vision (multimodal image input): **44**
-- Reasoning / thinking modes: **53**
-- Prompt caching support: **63**
+- Total active text LLMs: **138**
+- Tool / function calling: **114**
+- Vision (multimodal image input): **93**
+- Reasoning / thinking modes: **98**
+- Prompt caching support: **109**
 - Zero Data Retention (ZDR) routes: **9**
 - Uncensored (abliterated 18+) models: **11**
 
