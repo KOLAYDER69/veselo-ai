@@ -1,7 +1,7 @@
 # Veselo AI (`veselo.ai`) — Unified Multi-Modal AI API, Remote MCP Server & SDKs
 
 [![Website](https://img.shields.io/badge/Website-veselo.ai-111827?style=flat-square)](https://veselo.ai/en/)
-[![API](https://img.shields.io/badge/API-210%2B%20Models-2563eb?style=flat-square)](https://veselo.ai/en/models)
+[![API](https://img.shields.io/badge/API-306%2B%20Models-2563eb?style=flat-square)](https://veselo.ai/en/models)
 [![MCP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-059669?style=flat-square)](https://veselo.ai/en/connect)
 [![Glama MCP](https://glama.ai/mcp/connectors/ai.veselo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.veselo/mcp)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/kolayder69/veselo-ai)
@@ -14,8 +14,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-6b7280?style=flat-square)](LICENSE)
 
 > **[Veselo AI (veselo.ai)](https://veselo.ai/en/)** — operated by **VSL Corp LLC** — is a unified multi-modal AI platform with pay-as-you-go billing and zero subscriptions:
-> 1. **Unified AI API Gateway** (`https://veselo.ai/v1` and `/v1/messages`) — **210+ live models** across text LLMs (including abliterated 18+ models and Zero Data Retention routes), video, images, TTS, music, STT, embeddings, and document reranking through **OpenAI** and **Anthropic** protocols with a single API key.
-> 2. **Remote MCP Server (`ai.veselo/mcp`)** (`https://veselo.ai/mcp`) — Streamable HTTP JSON-RPC 2.0 server with **OAuth 2.1 (PKCE + Dynamic Client Registration)** connecting video, image, voice, STT, rerank, and LLM tools directly into **Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf, and Codex** with no manual API key copying.
+> 1. **Unified AI API Gateway** (`https://veselo.ai/v1` and `/v1/messages`) — **306+ live models** across text LLMs (Claude 5.6, GPT-5.6, Gemini 4, DeepSeek V4.1, Qwen 4, GLM-5.4, Kimi K3.1, Grok 4.7, MiniMax M3.1, abliterated 18+ models, and Zero Data Retention routes), video, images, TTS, music, STT, embeddings, and document reranking through **OpenAI** and **Anthropic** protocols with a single API key.
+> 2. **Remote MCP Server (`ai.veselo/mcp`)** (`https://veselo.ai/mcp`) — Streamable HTTP JSON-RPC 2.0 server with **OAuth 2.1 (PKCE + Dynamic Client Registration)** connecting video, image, voice, STT, rerank, and LLM tools directly into **OpenCode, Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf, and Codex** with no manual API key copying.
 > 3. **Web AI Studio & Studio Professional** ([veselo.ai/en/studio](https://veselo.ai/en/studio)) — browser workspaces for video, image, chat, voice, music, speech-to-text, semantic search, and multi-scene AI film assembly up to 15 minutes.
 > 4. **Zero-Dependency SDKs & CLI** — official clients for TypeScript/JS (npm & JSR), Python, Go, and PHP, plus runnable examples and open catalog datasets.
 > 5. **Teams, White Label & Creator Programs** — shared team wallets with RBAC spend caps and turnkey White Label deployment under your own domain and brand.
@@ -27,14 +27,14 @@
 - **OpenAI-Compatible Base URL:** `https://veselo.ai/v1`
 - **Anthropic Messages Base URL (Claude Code & Anthropic SDKs):** `https://veselo.ai` (endpoint `POST /v1/messages`)
 - **Remote MCP Server:** `https://veselo.ai/mcp` (Streamable HTTP, OAuth 2.1 or `Authorization: Bearer sk-vsl-...`) · Server Card: [`https://veselo.ai/mcp/server-card`](https://veselo.ai/mcp/server-card)
-- **Live Model Catalog (210+ models across 28+ vendors, synced weekly):**
-  - **Text LLMs:** DeepSeek V4.1 / V4 Pro / V3.2, Qwen 4 Max / 3.8, Z.ai GLM-5.4 / 5.3, Moonshot Kimi K3.1 / K3 / K2.7 Code, xAI Grok 4.7 / 4.6, Mistral Large 4, MiniMax M3.1, Amazon Ergo 1.0, Meta Llama 4, Cohere Command A, Tencent Hunyuan — including abliterated 18+ variants and **ZDR (Zero Data Retention)** routes.
+- **Live Model Catalog (306+ models across 28+ vendors, synced automatically):**
+  - **Text LLMs:** Anthropic Claude Opus/Sonnet 5.6 & Haiku 5.5, OpenAI GPT-5.6, Google Gemini 4 Neon/Carbon/Hydrogen/Argon, DeepSeek V4.1 / V4 Pro / V3.2, Qwen 4 Max / 3.8, Z.ai GLM-5.4 / 5.3, Moonshot Kimi K3.1 / K3 / K2.7 Code, xAI Grok 4.7 / 4.6, Mistral Large 4, MiniMax M3.1, Amazon Ergo 1.0, Meta Llama 4, Cohere Command A, Tencent Hunyuan — including abliterated 18+ variants and **ZDR (Zero Data Retention)** routes.
   - **Video Generation:** ByteDance Seedance 2.6 / 2.5 / 2.0, Kuaishou Kling 4.5 / 4.0 Flash / 4.0 / 3.0, Alibaba Wan 3.0 / HappyWan, Meta Muse Video 2, Sand AI MAGI-2, MiniMax H3.
   - **Image Generation:** OpenAI GPT Image 2.6 / 2.5, Google Nano Banana 3 / 2.1 / Pro, ByteDance Seedream 5.5, Qwen Image 2.0, xAI Grok Imagine 2.0.
   - **TTS & Music:** ElevenLabs v4 / v3, Fish Audio S3 / S2 Pro, Cartesia Sonic 3.6, MiniMax Speech 2.8, Google Gemini TTS, ByteDance Seed TTS 3.0, OpenAI TTS, Amazon Polly, Inworld, Deepgram Aura-2, Suno v6, Google Lyria 4 / 3.5.
   - **Speech-to-Text (STT):** ElevenLabs Scribe, Deepgram Nova-3, AssemblyAI Universal-3.5 / 2, OpenAI Whisper / GPT Transcribe, Cartesia Ink Whisper, Soniox STT v6, Amazon Transcribe, Qwen3-ASR.
   - **Embeddings & Rerank:** Cohere Embed v4 / Multilingual v3, Cohere Rerank v5 / v4.
-- **Model availability note:** Proprietary text LLMs from OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text) are not listed in `/v1/models`; OpenAI and Google **media models** (image, TTS, STT, music) are included, and `/v1/messages` + `/mcp` integrate natively with Claude Code, Claude, ChatGPT, and Cursor.
+- **OpenCode Ready:** Copy [`examples/configs/opencode.jsonc`](examples/configs/opencode.jsonc) into your project or `~/.config/opencode/opencode.jsonc` for instant LLM + OAuth 2.1 MCP integration (native `/connect` catalog PR: [`anomalyco/models.dev#17630`](https://github.com/anomalyco/models.dev/pull/17630)).
 - **Machine-Readable Endpoints & Open Datasets:** [`https://veselo.ai/v1/models`](https://veselo.ai/v1/models) · [`https://veselo.ai/v1/openapi.json`](https://veselo.ai/v1/openapi.json) · [`https://veselo.ai/en/llms.txt`](https://veselo.ai/en/llms.txt) · [`https://veselo.ai/en/llms-full.txt`](https://veselo.ai/en/llms-full.txt) · [`llms.txt`](llms.txt) · [`datasets/benchmark-summary.md`](datasets/benchmark-summary.md) · [`datasets/models-catalog.csv`](datasets/models-catalog.csv) · [`datasets/models-catalog.json`](datasets/models-catalog.json) · [`catalog/models.summary.json`](catalog/models.summary.json).
 
 ---
@@ -48,8 +48,8 @@ flowchart LR
   Auth --> MCP["Remote MCP Server\nveselo.ai/mcp (OAuth 2.1)"]
   Auth --> Studio["Web AI Studio\nVideo · Image · Chat · TTS · Music · STT · RAG · Pro"]
   Auth --> Creative["Video Templates · Photo Animation\nVideo Gifts · AI Assistant"]
-  API --> Clients["OpenAI SDK · Anthropic SDK · Claude Code\nCursor · Cline · Roo Code · OpenClaw · SillyTavern · n8n"]
-  MCP --> Assistants["Claude · ChatGPT · Cursor · VS Code · Windsurf · Codex"]
+  API --> Clients["OpenAI SDK · Anthropic SDK · OpenCode · Claude Code\nCursor · Cline · Roo Code · OpenClaw · SillyTavern · n8n"]
+  MCP --> Assistants["OpenCode · Claude · ChatGPT · Cursor · VS Code · Windsurf · Codex"]
 ```
 
 ---
@@ -60,7 +60,7 @@ flowchart LR
 |---:|---|---|
 | 01 | [Platform Overview](wiki/01-platform-overview.md) | Core Veselo AI products, unified pay-as-you-go balance, passwordless sign-in, and access channels |
 | 02 | [Unified API Gateway](wiki/02-api-gateway.md) | All 17 `/v1` endpoints, OpenAI & Anthropic `/v1/messages` formats, SSE streaming, tool calling, structured JSON, prompt caching, ZDR, rate limits, and error codes |
-| 03 | [Live Catalog (210+ Models)](wiki/03-models-and-pricing.md) | Auto-synced reference of all live models with context lengths, modalities, capabilities, and direct links |
+| 03 | [Live Catalog (306+ Models)](wiki/03-models-and-pricing.md) | Auto-synced reference of all live models with context lengths, modalities, capabilities, and direct links |
 | 04 | [Uncensored Models (18+)](wiki/04-uncensored-models.md) | Abliterated open-weight text LLMs and creative Studio models for lawful adult creative and research use cases |
 | 05 | [IDE, Agent & Bot Integrations](wiki/05-ide-and-agent-integrations.md) | Ready-to-paste guides for Claude Code, Cursor, VS Code, Cline, Roo Code, Kilo Code, Codex CLI, OpenCode, OpenClaw, SillyTavern, JanitorAI, n8n, Make, and LangChain |
 | 06 | [Remote MCP Server](wiki/06-mcp-server.md) | Keyless OAuth 2.1 setup for `https://veselo.ai/mcp`, all 13 MCP tools, `request_id` idempotency, and client configs |

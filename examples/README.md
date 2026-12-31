@@ -15,7 +15,7 @@ Copy-paste scripts and IDE/agent config templates for **[Veselo AI](https://vese
 - **curl (`examples/curl/`):**
   - `quickstart.sh` — end-to-end health, catalog, balance, chat, and rerank smoke script.
 - **IDE & Agent Configs (`examples/configs/`):**
-  - `claude-code.settings.json` · `cursor-mcp.json` · `openclaw.env.example` · `sillytavern-guide.md`.
+  - `opencode.jsonc` · `claude-code.settings.json` · `cursor-mcp.json` · `openclaw.env.example` · `sillytavern-guide.md`.
 
 Set your API key before running authenticated scripts:
 

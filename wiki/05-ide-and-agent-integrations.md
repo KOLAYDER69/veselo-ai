@@ -29,6 +29,48 @@ Or generate it automatically via the CLI:
 npx veselo-ai config claude-code
 ```
 
+## OpenCode (V2 & V1 + Remote MCP)
+
+Save [`examples/configs/opencode.jsonc`](../examples/configs/opencode.jsonc) in your project root (`opencode.jsonc`) or globally (`~/.config/opencode/opencode.jsonc`):
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "veselo": {
+      "name": "Veselo AI",
+      "env": ["VESELO_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": { "baseURL": "https://veselo.ai/v1" },
+      "models": {
+        "anthropic/claude-sonnet-5-6": { "name": "Claude Sonnet 5.6" },
+        "anthropic/claude-opus-5-6": { "name": "Claude Opus 5.6" },
+        "google/gemini-4-neon": { "name": "Gemini 4 Neon" },
+        "z-ai/glm-5.4": { "name": "GLM-5.4" },
+        "qwen/qwen4-max": { "name": "Qwen4 Max" },
+        "deepseek/deepseek-v4.1-flash-1214": { "name": "DeepSeek V4.1 Flash 1214" }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "veselo": { "type": "remote", "url": "https://veselo.ai/mcp" }
+    }
+  }
+}
+```
+
+Then export your key and launch OpenCode:
+
+```bash
+export VESELO_API_KEY="sk-vsl-YOUR_API_KEY"
+opencode
+# Optional: connect Remote MCP via OAuth 2.1 (no API key needed for MCP tools)
+opencode mcp auth veselo
+```
+
+> Native catalog onboarding for `/connect` is tracked in [`anomalyco/models.dev#17630`](https://github.com/anomalyco/models.dev/pull/17630).
+
 ## Cursor, Cline, Roo Code, Kilo Code & Continue
 
 1. Choose **OpenAI Compatible** as the provider.

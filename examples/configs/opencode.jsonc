@@ -1,0 +1,37 @@
+// Ready-to-use OpenCode V2 config for Veselo AI (https://veselo.ai)
+// Place in your project root as `opencode.jsonc` or globally at `~/.config/opencode/opencode.jsonc`.
+// Set your key once: `export VESELO_API_KEY="sk-vsl-YOUR_API_KEY"`
+// For Remote MCP OAuth 2.1 (no key needed for media/tools), run: `opencode mcp auth veselo`
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "veselo": {
+      "name": "Veselo AI",
+      "env": ["VESELO_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://veselo.ai/v1"
+      },
+      "models": {
+        "anthropic/claude-sonnet-5-6": { "name": "Claude Sonnet 5.6" },
+        "anthropic/claude-opus-5-6": { "name": "Claude Opus 5.6" },
+        "google/gemini-4-neon": { "name": "Gemini 4 Neon" },
+        "z-ai/glm-5.4": { "name": "GLM-5.4" },
+        "qwen/qwen4-max": { "name": "Qwen4 Max" },
+        "x-ai/grok-4.7": { "name": "Grok 4.7" },
+        "moonshotai/kimi-k3.1-pro": { "name": "Kimi K3.1 Pro" },
+        "deepseek/deepseek-v4.1-flash-1214": { "name": "DeepSeek V4.1 Flash 1214" },
+        "deepseek/deepseek-v4.1-flash": { "name": "DeepSeek V4.1 Flash" },
+        "minimax/minimax-m3.1-flash": { "name": "MiniMax M3.1 Flash" }
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "veselo": {
+        "type": "remote",
+        "url": "https://veselo.ai/mcp"
+      }
+    }
+  }
+}
