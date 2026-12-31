@@ -1,7 +1,7 @@
 {
   "source": "https://veselo.ai/v1/models",
-  "synced_at": "2026-12-28",
-  "total": 280,
+  "synced_at": "2026-12-31",
+  "total": 306,
   "data": [
     {
       "id": "amazon/ergo-1.0",
@@ -21,7 +21,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/ergo-uncensored",
@@ -41,7 +41,7 @@
       "zdr": false,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -61,7 +61,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-fable-5-1",
@@ -81,7 +81,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-fable-5-2",
@@ -101,7 +101,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-haiku-4-5",
+      "name": "Claude Haiku 4.5",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 200000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-haiku-5-5",
@@ -121,7 +141,87 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 200000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-opus-5",
@@ -141,7 +241,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-opus-5-5",
@@ -161,7 +261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-opus-5-6",
@@ -181,7 +281,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "vendor_slug": "anthropic",
+      "vendor": "Anthropic",
+      "type": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "input_modalities": "text|image",
+      "output_modalities": "text",
+      "supports_vision": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "supports_json": true,
+      "supports_prompt_cache": true,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_1m_tokens",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-sonnet-5",
@@ -201,7 +321,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-sonnet-5-5",
@@ -221,7 +341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "anthropic/claude-sonnet-5-6",
@@ -241,7 +361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/dola-seed-sc",
@@ -261,7 +381,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/command-a-03-2025",
@@ -281,7 +401,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4-flash",
@@ -301,7 +421,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
@@ -321,7 +441,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -341,7 +461,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -361,7 +481,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -381,7 +501,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -401,7 +521,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017-uncensored",
@@ -421,7 +541,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -441,7 +561,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214-uncensored",
@@ -461,7 +581,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-express",
@@ -481,7 +601,7 @@
       "zdr": true,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-uncensored",
@@ -501,7 +621,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-uncensored-express",
@@ -521,7 +641,7 @@
       "zdr": false,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3-flash",
@@ -541,7 +661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -561,7 +681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.1-pro",
@@ -581,7 +701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -601,7 +721,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.5-flash-lite",
@@ -621,7 +741,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -641,7 +761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.7-flash",
@@ -661,7 +781,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -681,7 +801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-4-argon",
@@ -701,7 +821,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-4-carbon",
@@ -721,7 +841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -741,7 +861,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-4-neon",
@@ -761,7 +881,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-helium",
@@ -781,7 +901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-pro-latest",
@@ -801,7 +921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -821,7 +941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "meta-llama/llama-3.3-70b-instruct",
@@ -841,7 +961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
@@ -861,7 +981,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "meta-llama/llama-4-scout-17b-16e-instruct",
@@ -881,7 +1001,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/minimax-m2.7",
@@ -901,7 +1021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/minimax-m3",
@@ -921,7 +1041,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -941,7 +1061,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "mistralai/mistral-large-3",
@@ -961,7 +1081,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "mistralai/mistral-large-4",
@@ -981,7 +1101,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "mistralai/mistral-medium-2505",
@@ -1001,7 +1121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "mistralai/mistral-medium-3.5",
@@ -1021,7 +1141,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "mistralai/mistral-small-2503",
@@ -1041,7 +1161,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -1061,7 +1181,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -1081,7 +1201,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -1101,7 +1221,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k2.7-code-highspeed",
@@ -1121,7 +1241,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -1141,7 +1261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -1161,7 +1281,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro-fast",
@@ -1181,7 +1301,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro-uncensored",
@@ -1201,7 +1321,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-4.1",
@@ -1221,7 +1341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-4.1-mini",
@@ -1241,7 +1361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-4.1-nano",
@@ -1261,7 +1381,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-4o",
@@ -1281,7 +1401,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5",
@@ -1301,7 +1421,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5-mini",
@@ -1321,7 +1441,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5-nano",
@@ -1341,7 +1461,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.1",
@@ -1361,7 +1481,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.2",
@@ -1381,7 +1501,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.4",
@@ -1401,7 +1521,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.4-mini",
@@ -1421,7 +1541,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.4-nano",
@@ -1441,7 +1561,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.5",
@@ -1461,7 +1581,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -1481,7 +1601,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -1501,7 +1621,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -1521,7 +1641,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6-astra",
@@ -1541,7 +1661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6-luna",
@@ -1561,7 +1681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6-sol",
@@ -1581,7 +1701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -1601,7 +1721,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -1621,7 +1741,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -1641,7 +1761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -1661,7 +1781,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -1681,7 +1801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
@@ -1701,7 +1821,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-27b",
@@ -1721,7 +1841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -1741,7 +1861,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -1761,7 +1881,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-flash",
@@ -1781,7 +1901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.5-plus",
@@ -1801,7 +1921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.6-27b",
@@ -1821,7 +1941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -1841,7 +1961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.6-flash",
@@ -1861,7 +1981,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -1881,7 +2001,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.7-max",
@@ -1901,7 +2021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.8-27b-uncensored",
@@ -1921,7 +2041,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3.8-max",
@@ -1941,7 +2061,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen4-35b-a3b-uncensored",
@@ -1961,7 +2081,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen4-max",
@@ -1981,7 +2101,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "tencent/hy-mt2-lite",
@@ -2001,7 +2121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "tencent/hy-mt2-plus",
@@ -2021,7 +2141,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "tencent/hy-mt2-pro",
@@ -2041,7 +2161,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "tencent/hy3",
@@ -2061,7 +2181,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "tencent/hy4-preview",
@@ -2081,7 +2201,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4-1-fast-non-reasoning",
@@ -2101,7 +2221,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4-1-fast-reasoning",
@@ -2121,7 +2241,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4.20-0309-non-reasoning",
@@ -2141,7 +2261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4.20-0309-reasoning",
@@ -2161,7 +2281,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4.3",
@@ -2181,7 +2301,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4.6",
@@ -2201,7 +2321,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-4.7",
@@ -2221,7 +2341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-3-turbo",
@@ -2241,7 +2361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4",
@@ -2261,7 +2381,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4-air",
@@ -2281,7 +2401,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4-airx",
@@ -2301,7 +2421,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4-long",
@@ -2321,7 +2441,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4-plus",
@@ -2341,7 +2461,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.5",
@@ -2361,7 +2481,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.5-air",
@@ -2381,7 +2501,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.5-airx",
@@ -2401,7 +2521,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.5-x",
@@ -2421,7 +2541,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.6",
@@ -2441,7 +2561,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.7",
@@ -2461,7 +2581,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4.7-flashx",
@@ -2481,7 +2601,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4v",
@@ -2501,7 +2621,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-4v-plus",
@@ -2521,7 +2641,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5",
@@ -2541,7 +2661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5-turbo",
@@ -2561,7 +2681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.1",
@@ -2581,7 +2701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.2",
@@ -2601,7 +2721,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.3",
@@ -2621,7 +2741,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -2641,7 +2761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.3-flash-uncensored",
@@ -2661,7 +2781,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.3-flashx",
@@ -2681,7 +2801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.3-uncensored",
@@ -2701,7 +2821,7 @@
       "zdr": true,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.4",
@@ -2721,7 +2841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5.4-uncensored",
@@ -2741,7 +2861,7 @@
       "zdr": false,
       "uncensored": true,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -2761,7 +2881,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/polly-generative",
@@ -2781,7 +2901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/polly-long-form",
@@ -2801,7 +2921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/polly-neural",
@@ -2821,7 +2941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/polly-standard",
@@ -2841,7 +2961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seed-audio-1.5",
@@ -2861,7 +2981,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seed-tts-3.0",
@@ -2881,7 +3001,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cartesia/sonic-3",
@@ -2901,7 +3021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cartesia/sonic-3.5",
@@ -2921,7 +3041,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cartesia/sonic-3.6",
@@ -2941,7 +3061,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/aura",
@@ -2961,7 +3081,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/aura-2",
@@ -2981,7 +3101,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-flash-v2",
@@ -3001,7 +3121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-flash-v2.5",
@@ -3021,7 +3141,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-multilingual-v2",
@@ -3041,7 +3161,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-turbo-v2",
@@ -3061,7 +3181,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-turbo-v2.5",
@@ -3081,7 +3201,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-v3",
@@ -3101,7 +3221,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-v4",
@@ -3121,7 +3241,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/eleven-v4-turbo",
@@ -3141,7 +3261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/drama-3",
@@ -3161,7 +3281,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/s1",
@@ -3181,7 +3301,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/s2-pro",
@@ -3201,7 +3321,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/s2.1-pro",
@@ -3221,7 +3341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/s3-pro",
@@ -3241,7 +3361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-2.5-flash-tts",
@@ -3261,7 +3381,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-2.5-pro-tts",
@@ -3281,7 +3401,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.1-flash-tts",
@@ -3301,7 +3421,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.8-flash-lite-tts",
@@ -3321,7 +3441,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.8-flash-tts",
@@ -3341,7 +3461,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "hexgrad/kokoro-82m",
@@ -3361,7 +3481,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "inworld/inworld-tts-2",
@@ -3381,7 +3501,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "inworld/inworld-tts-2-flash",
@@ -3401,7 +3521,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-01-hd",
@@ -3421,7 +3541,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-01-turbo",
@@ -3441,7 +3561,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-02-hd",
@@ -3461,7 +3581,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-02-turbo",
@@ -3481,7 +3601,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-2.6-hd",
@@ -3501,7 +3621,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-2.6-turbo",
@@ -3521,7 +3641,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-2.8-hd",
@@ -3541,7 +3661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/speech-2.8-turbo",
@@ -3561,27 +3681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
-    },
-    {
-      "id": "openai/gpt-4o-mini-tts",
-      "name": "GPT-4o mini TTS",
-      "vendor_slug": "openai",
-      "vendor": "OpenAI",
-      "type": "tts",
-      "context_length": null,
-      "max_output_tokens": null,
-      "input_modalities": "text",
-      "output_modalities": "audio",
-      "supports_vision": false,
-      "supports_tools": false,
-      "supports_reasoning": false,
-      "supports_json": true,
-      "supports_prompt_cache": false,
-      "zdr": false,
-      "uncensored": false,
-      "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/tts-1",
@@ -3601,7 +3701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/tts-1-hd",
@@ -3621,7 +3721,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "qwen/qwen-audio-3.1-tts",
+      "name": "Qwen Audio 3.1 TTS",
+      "vendor_slug": "qwen",
+      "vendor": "Qwen (Alibaba)",
+      "type": "tts",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "audio",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_clip",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3-tts",
@@ -3641,7 +3761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "resemble/chatterbox-tts",
@@ -3661,7 +3781,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_clip",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "soniox/tts-rt-v2",
@@ -3681,7 +3801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "sprag/chorus",
@@ -3701,7 +3821,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-tts",
@@ -3721,7 +3841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_chars",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/happywan",
@@ -3741,7 +3861,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "alibaba/happywan-prime",
+      "name": "HappyWan Prime",
+      "vendor_slug": "alibaba",
+      "vendor": "Alibaba",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/wan-2.6",
@@ -3761,7 +3901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/wan-2.7",
@@ -3781,7 +3921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/wan-3.0",
@@ -3801,7 +3941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/wan-3.0-prime",
@@ -3821,7 +3961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/wan-3.0-prime-uncensored",
@@ -3841,7 +3981,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "bfl/flux-3.1-video",
+      "name": "FLUX 3.1 Video",
+      "vendor_slug": "bfl",
+      "vendor": "Bfl",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.0",
@@ -3861,7 +4021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.0-fast",
@@ -3881,7 +4041,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.0-mini",
@@ -3901,7 +4061,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.5",
@@ -3921,7 +4081,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.5-flash",
@@ -3941,7 +4101,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.5-uncensored",
@@ -3961,7 +4121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.6",
@@ -3981,7 +4141,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedance-2.6-flash",
@@ -4001,7 +4161,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/veo-3.1",
@@ -4021,7 +4181,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/veo-3.1-fast",
@@ -4041,7 +4201,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "google/veo-3.1-lite",
+      "name": "Veo 3.1 Lite",
+      "vendor_slug": "google",
+      "vendor": "Google",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-2.6",
@@ -4061,7 +4241,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-3.0",
@@ -4081,7 +4261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-3.0-omni",
@@ -4101,7 +4281,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-3.0-turbo",
@@ -4121,7 +4301,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-4.0",
@@ -4141,7 +4321,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-4.0-flash",
@@ -4161,7 +4341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-4.5-preview",
@@ -4181,7 +4361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "kwaivgi/kling-o1",
@@ -4201,7 +4381,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "kwaivgi/kling-o3",
+      "name": "Kling O3",
+      "vendor_slug": "kwaivgi",
+      "vendor": "Kling (Kuaishou)",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "lightricks/ltx-2.5",
@@ -4221,7 +4421,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "meta/muse-video-2",
@@ -4241,7 +4441,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/minimax-h3",
@@ -4261,7 +4461,47 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "minimax/minimax-h3-max",
+      "name": "MiniMax H3 Max",
+      "vendor_slug": "minimax",
+      "vendor": "MiniMax",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "minimax/minimax-h3-max-turbo",
+      "name": "MiniMax H3 Max Turbo",
+      "vendor_slug": "minimax",
+      "vendor": "MiniMax",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/minimax-h3-uncensored",
@@ -4281,7 +4521,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "pixverse/pixverse-v7",
+      "name": "PixVerse v7",
+      "vendor_slug": "pixverse",
+      "vendor": "Pixverse",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "sand-ai/magi-2",
@@ -4301,7 +4561,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "sand-ai/magi-2.5",
+      "name": "MAGI-2.5",
+      "vendor_slug": "sand-ai",
+      "vendor": "Sand AI",
+      "type": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "video",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": false,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_video",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-video-1.0",
@@ -4321,7 +4601,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-video-1.5",
@@ -4341,7 +4621,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_video",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "ai-sage/gigaam-v4",
@@ -4361,7 +4641,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "amazon/transcribe",
@@ -4381,7 +4661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "assemblyai/universal-2",
@@ -4401,7 +4681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "assemblyai/universal-3.5-pro",
@@ -4421,7 +4701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cartesia/ink-whisper",
@@ -4441,7 +4721,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/base",
@@ -4461,7 +4741,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/enhanced",
@@ -4481,7 +4761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/nova",
@@ -4501,7 +4781,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/nova-2",
@@ -4521,7 +4801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "deepgram/nova-3",
@@ -4541,7 +4821,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/scribe-v2",
@@ -4561,7 +4841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/scribe-v3",
@@ -4581,7 +4861,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "fishaudio/transcribe-1",
@@ -4601,7 +4881,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-2.5-flash",
@@ -4621,7 +4901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-3.5-transcribe",
@@ -4641,7 +4921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "inworld/inworld-stt-1",
@@ -4661,7 +4941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/whisper-large-v3",
@@ -4681,7 +4961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/whisper-large-v3-turbo",
@@ -4701,7 +4981,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3-asr-1.7b",
@@ -4721,7 +5001,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3-asr-flash",
@@ -4741,7 +5021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen3-asr-flash-filetrans",
@@ -4761,7 +5041,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "soniox/stt-async-v5",
@@ -4781,7 +5061,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "soniox/stt-async-v6",
@@ -4801,7 +5081,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-stt",
@@ -4821,7 +5101,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_minute",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "alibaba/z-image-turbo",
@@ -4841,7 +5121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bfl/flux-2-klein",
@@ -4861,7 +5141,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "bfl/flux-2-max",
+      "name": "FLUX.2 Max",
+      "vendor_slug": "bfl",
+      "vendor": "Bfl",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bfl/flux-2-pro",
@@ -4881,7 +5181,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bfl/flux-3.1",
@@ -4901,7 +5201,47 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "bfl/flux-3.1-fast",
+      "name": "FLUX 3.1 Fast",
+      "vendor_slug": "bfl",
+      "vendor": "Bfl",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "bfl/flux-kontext-pro",
+      "name": "FLUX.1 Kontext Pro",
+      "vendor_slug": "bfl",
+      "vendor": "Bfl",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedream-5.5",
@@ -4921,7 +5261,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "bytedance/seedream-5.5-uncensored",
@@ -4941,7 +5281,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana",
@@ -4961,7 +5301,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana-2",
@@ -4981,7 +5321,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana-2-lite",
@@ -5001,7 +5341,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana-2.1",
@@ -5021,7 +5361,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana-3",
@@ -5041,7 +5381,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/nano-banana-pro",
@@ -5061,7 +5401,87 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "ideogram/ideogram-4.6",
+      "name": "Ideogram 4.6",
+      "vendor_slug": "ideogram",
+      "vendor": "Ideogram",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "krea/krea-3",
+      "name": "Krea 3",
+      "vendor_slug": "krea",
+      "vendor": "Krea",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "kwaivgi/kling-image-4.0",
+      "name": "Kling Image 4.0",
+      "vendor_slug": "kwaivgi",
+      "vendor": "Kling (Kuaishou)",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "meta/muse-image-2",
+      "name": "Muse Image 2",
+      "vendor_slug": "meta",
+      "vendor": "Meta",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-image-2",
@@ -5081,7 +5501,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-image-2.5-flare",
@@ -5101,7 +5521,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-image-2.5-sunburst",
@@ -5121,7 +5541,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-image-2.6-flare",
@@ -5141,7 +5561,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/gpt-image-2.6-sunburst",
@@ -5161,7 +5581,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "qwen/qwen-image-2.0",
@@ -5181,7 +5601,47 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "qwen/qwen-image-3.0",
+      "name": "Qwen Image 3.0",
+      "vendor_slug": "qwen",
+      "vendor": "Qwen (Alibaba)",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "qwen/qwen-image-3.5",
+      "name": "Qwen Image 3.5",
+      "vendor_slug": "qwen",
+      "vendor": "Qwen (Alibaba)",
+      "type": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "image",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_image",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "recraft/recraft-4.1",
@@ -5201,7 +5661,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-imagine",
@@ -5221,7 +5681,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "x-ai/grok-imagine-2",
@@ -5241,7 +5701,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_image",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/embed-english-v3.0",
@@ -5261,7 +5721,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/embed-multilingual-v3.0",
@@ -5281,7 +5741,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/embed-v4.0",
@@ -5301,7 +5761,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-embedding-001",
@@ -5321,7 +5781,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/gemini-embedding-2-preview",
@@ -5341,7 +5801,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/text-embedding-3-large",
@@ -5361,7 +5821,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/text-embedding-3-small",
@@ -5381,7 +5841,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "openai/text-embedding-ada-002",
@@ -5401,7 +5861,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/rerank-v4.0-fast",
@@ -5421,7 +5881,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_searches",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/rerank-v4.0-pro",
@@ -5441,7 +5901,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1k_searches",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/rerank-v5.0-fast",
@@ -5461,7 +5921,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "cohere/rerank-v5.0-pro",
@@ -5481,7 +5941,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_1m_tokens",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "ace-step/ace-step-1.5",
@@ -5501,7 +5961,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "elevenlabs/music",
@@ -5521,7 +5981,27 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "elevenlabs/music-2.5",
+      "name": "ElevenLabs Music v2.5",
+      "vendor_slug": "elevenlabs",
+      "vendor": "ElevenLabs",
+      "type": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "audio",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_track",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/lyria-3.5",
@@ -5541,7 +6021,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "google/lyria-4",
@@ -5561,7 +6041,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     },
     {
       "id": "minimax/music-3",
@@ -5581,7 +6061,47 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "mureka/mureka-9.5",
+      "name": "Mureka 9.5",
+      "vendor_slug": "mureka",
+      "vendor": "Mureka",
+      "type": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "audio",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_track",
+      "synced_at": "2026-12-31"
+    },
+    {
+      "id": "stability/stable-audio-3",
+      "name": "Stable Audio 3",
+      "vendor_slug": "stability",
+      "vendor": "Stability",
+      "type": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "input_modalities": "text",
+      "output_modalities": "audio",
+      "supports_vision": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "supports_json": true,
+      "supports_prompt_cache": false,
+      "zdr": false,
+      "uncensored": false,
+      "billing_unit": "per_track",
+      "synced_at": "2026-12-31"
     },
     {
       "id": "suno/suno-v6",
@@ -5601,7 +6121,7 @@
       "zdr": false,
       "uncensored": false,
       "billing_unit": "per_track",
-      "synced_at": "2026-12-28"
+      "synced_at": "2026-12-31"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "source": "https://veselo.ai/v1/models",
-  "updated_at": "2026-12-28",
-  "total_models": 280,
+  "updated_at": "2026-12-31",
+  "total_models": 306,
   "counts_by_kind": {
-    "text": 138,
-    "image": 21,
-    "video": 31,
+    "text": 144,
+    "image": 30,
+    "video": 39,
     "tts": 48,
-    "music": 6,
+    "music": 9,
     "transcription": 24,
     "embedding": 8,
     "rerank": 4
@@ -830,6 +830,18 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "anthropic/claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "tencent/hy3",
       "name": "Tencent Hy3",
       "vendor": "Tencent (Hunyuan)",
@@ -896,6 +908,18 @@
       "kind": "text",
       "context_length": 262144,
       "max_output_tokens": 32768,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "anthropic/claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
       "uncensored": false,
       "zdr": false,
       "billing_unit": "per 1M tokens (prompt caching)",
@@ -1028,6 +1052,30 @@
       "kind": "text",
       "context_length": 262144,
       "max_output_tokens": 32768,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "anthropic/claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 1000000,
+      "max_output_tokens": 65536,
       "uncensored": false,
       "zdr": false,
       "billing_unit": "per 1M tokens (prompt caching)",
@@ -1271,6 +1319,30 @@
       "uncensored": false,
       "zdr": false,
       "billing_unit": "per 1M tokens",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "anthropic/claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 200000,
+      "max_output_tokens": 65536,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "anthropic/claude-haiku-4-5",
+      "name": "Claude Haiku 4.5",
+      "vendor": "Anthropic",
+      "kind": "text",
+      "context_length": 200000,
+      "max_output_tokens": 65536,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per 1M tokens (prompt caching)",
       "url": "https://veselo.ai/en/models"
     },
     {
@@ -1682,6 +1754,18 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "qwen/qwen-image-3.5",
+      "name": "Qwen Image 3.5",
+      "vendor": "Qwen (Alibaba)",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "google/nano-banana-3",
       "name": "Nano Banana 3",
       "vendor": "Google",
@@ -1910,6 +1994,102 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "ideogram/ideogram-4.6",
+      "name": "Ideogram 4.6",
+      "vendor": "Ideogram",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "bfl/flux-3.1-fast",
+      "name": "FLUX 3.1 Fast",
+      "vendor": "Bfl",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "bfl/flux-2-max",
+      "name": "FLUX.2 Max",
+      "vendor": "Bfl",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "bfl/flux-kontext-pro",
+      "name": "FLUX.1 Kontext Pro",
+      "vendor": "Bfl",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "qwen/qwen-image-3.0",
+      "name": "Qwen Image 3.0",
+      "vendor": "Qwen (Alibaba)",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "meta/muse-image-2",
+      "name": "Muse Image 2",
+      "vendor": "Meta",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "kwaivgi/kling-image-4.0",
+      "name": "Kling Image 4.0",
+      "vendor": "Kling (Kuaishou)",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "krea/krea-3",
+      "name": "Krea 3",
+      "vendor": "Krea",
+      "kind": "image",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per image",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "bytedance/seedream-5.5-uncensored",
       "name": "Seedream 5.5 Uncensored",
       "vendor": "ByteDance",
@@ -2006,9 +2186,33 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "alibaba/happywan-prime",
+      "name": "HappyWan Prime",
+      "vendor": "Alibaba",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "alibaba/happywan",
       "name": "HappyWan",
       "vendor": "Alibaba",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "sand-ai/magi-2.5",
+      "name": "MAGI-2.5",
+      "vendor": "Sand AI",
       "kind": "video",
       "context_length": null,
       "max_output_tokens": null,
@@ -2150,6 +2354,18 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "kwaivgi/kling-o3",
+      "name": "Kling O3",
+      "vendor": "Kling (Kuaishou)",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "kwaivgi/kling-3.0",
       "name": "Kling 3.0",
       "vendor": "Kling (Kuaishou)",
@@ -2210,6 +2426,30 @@
       "url": "https://veselo.ai/en/models"
     },
     {
+      "id": "minimax/minimax-h3-max",
+      "name": "MiniMax H3 Max",
+      "vendor": "MiniMax",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "minimax/minimax-h3-max-turbo",
+      "name": "MiniMax H3 Max Turbo",
+      "vendor": "MiniMax",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
       "id": "minimax/minimax-h3",
       "name": "MiniMax H3",
       "vendor": "MiniMax",
@@ -2237,6 +2477,42 @@
       "id": "google/veo-3.1",
       "name": "Veo 3.1",
       "vendor": "Google",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "google/veo-3.1-lite",
+      "name": "Veo 3.1 Lite",
+      "vendor": "Google",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "pixverse/pixverse-v7",
+      "name": "PixVerse v7",
+      "vendor": "Pixverse",
+      "kind": "video",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per video",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "bfl/flux-3.1-video",
+      "name": "FLUX 3.1 Video",
+      "vendor": "Bfl",
       "kind": "video",
       "context_length": null,
       "max_output_tokens": null,
@@ -2354,18 +2630,6 @@
       "url": "https://veselo.ai/en/models"
     },
     {
-      "id": "openai/gpt-4o-mini-tts",
-      "name": "GPT-4o mini TTS",
-      "vendor": "OpenAI",
-      "kind": "tts",
-      "context_length": null,
-      "max_output_tokens": null,
-      "uncensored": false,
-      "zdr": false,
-      "billing_unit": "per clip",
-      "url": "https://veselo.ai/en/models"
-    },
-    {
       "id": "bytedance/seed-tts-3.0",
       "name": "Seed TTS 3.0",
       "vendor": "ByteDance",
@@ -2392,6 +2656,18 @@
     {
       "id": "qwen/qwen3-tts",
       "name": "Qwen3-TTS 1.7B",
+      "vendor": "Qwen (Alibaba)",
+      "kind": "tts",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per clip",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "qwen/qwen-audio-3.1-tts",
+      "name": "Qwen Audio 3.1 TTS",
       "vendor": "Qwen (Alibaba)",
       "kind": "tts",
       "context_length": null,
@@ -2477,6 +2753,42 @@
       "id": "ace-step/ace-step-1.5",
       "name": "ACE-Step 1.5",
       "vendor": "Ace Step",
+      "kind": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per track",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "mureka/mureka-9.5",
+      "name": "Mureka 9.5",
+      "vendor": "Mureka",
+      "kind": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per track",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "elevenlabs/music-2.5",
+      "name": "ElevenLabs Music v2.5",
+      "vendor": "ElevenLabs",
+      "kind": "music",
+      "context_length": null,
+      "max_output_tokens": null,
+      "uncensored": false,
+      "zdr": false,
+      "billing_unit": "per track",
+      "url": "https://veselo.ai/en/models"
+    },
+    {
+      "id": "stability/stable-audio-3",
+      "name": "Stable Audio 3",
+      "vendor": "Stability",
       "kind": "music",
       "context_length": null,
       "max_output_tokens": null,

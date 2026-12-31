@@ -1,6 +1,6 @@
 # Live Model Catalog
 
-> Snapshot of the public catalog [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) synced on **2026-12-28**.
+> Snapshot of the public catalog [`GET https://veselo.ai/v1/models`](https://veselo.ai/v1/models) synced on **2026-12-31**.
 > Live pricing and real-time availability are served directly at [veselo.ai/en/models](https://veselo.ai/en/models) and via `GET /v1/models` (no authentication required).
 > **Open Dataset:** [`datasets/models-catalog.csv`](../datasets/models-catalog.csv) · [`datasets/models-catalog.json`](../datasets/models-catalog.json) · [`datasets/benchmark-summary.md`](../datasets/benchmark-summary.md)
 
@@ -8,22 +8,22 @@
 
 | Category | Models | REST Endpoint |
 |---|---:|---|
-| Text LLMs | 138 (11 uncensored, 9 ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` |
-| Image Generation | 21 | `POST /v1/images/generations` |
-| Video Generation | 31 | `POST /v1/videos` + `GET /v1/videos/{id}` |
+| Text LLMs | 144 (11 uncensored, 9 ZDR) | `POST /v1/chat/completions`, `POST /v1/messages` |
+| Image Generation | 30 | `POST /v1/images/generations` |
+| Video Generation | 39 | `POST /v1/videos` + `GET /v1/videos/{id}` |
 | Text-to-Speech (TTS) | 48 | `POST /v1/audio/speech` |
-| Music Generation | 6 | `POST /v1/audio/music` |
+| Music Generation | 9 | `POST /v1/audio/music` |
 | Speech-to-Text (STT) | 24 | `POST /v1/audio/transcriptions` |
 | Embeddings | 8 | `POST /v1/embeddings` |
 | Rerank | 4 | `POST /v1/rerank` |
-| **Total** | **280** (35 vendors) | **Base URL: `https://veselo.ai/v1`** |
+| **Total** | **306** (40 vendors) | **Base URL: `https://veselo.ai/v1`** |
 
 ### Vendor Coverage Note
 
 - Active text LLM families include **DeepSeek, Qwen (Alibaba), Z.ai (GLM), Moonshot AI (Kimi), xAI (Grok), Mistral AI, MiniMax, Amazon (Ergo), Meta Llama, Cohere, Tencent Hunyuan**, and more.
 - Proprietary text LLMs from **OpenAI (GPT text), Anthropic (Claude text), and Google (Gemini text)** are not sold through `/v1/models`. OpenAI and Google **media models** (GPT Image, Nano Banana, Whisper, GPT Transcribe, OpenAI TTS, Gemini TTS, Lyria) are available, and the Anthropic `/v1/messages` protocol + OAuth 2.1 MCP server integrate seamlessly with Claude Code, Claude, ChatGPT, and Cursor.
 
-## Text LLMs (138)
+## Text LLMs (144)
 
 | Model | ID | Vendor | Context | Billing Unit | Capabilities |
 |---|---|---|---:|---|---|
@@ -32,10 +32,16 @@
 | Claude Fable 5 | `anthropic/claude-fable-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Fable 5.1 | `anthropic/claude-fable-5-1` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Fable 5.2 | `anthropic/claude-fable-5-2` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Haiku 4.5 | `anthropic/claude-haiku-4-5` | Anthropic | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Haiku 5.5 | `anthropic/claude-haiku-5-5` | Anthropic | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 4.5 | `anthropic/claude-opus-4-5` | Anthropic | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 4.6 | `anthropic/claude-opus-4-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 4.7 | `anthropic/claude-opus-4-7` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Opus 4.8 | `anthropic/claude-opus-4-8` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Opus 5 | `anthropic/claude-opus-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Opus 5.5 | `anthropic/claude-opus-5-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Opus 5.6 | `anthropic/claude-opus-5-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
+| Claude Sonnet 4.6 | `anthropic/claude-sonnet-4-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Sonnet 5 | `anthropic/claude-sonnet-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Sonnet 5.5 | `anthropic/claude-sonnet-5-5` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 | Claude Sonnet 5.6 | `anthropic/claude-sonnet-5-6` | Anthropic | 1M | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
@@ -166,14 +172,17 @@
 | GLM 5.4 Uncensored | `z-ai/glm-5.4-uncensored` | Z.ai (GLM) | 1.0M | per 1M tokens (prompt caching) | uncensored 18+, vision, tools, reasoning, JSON, prompt-cache |
 | GLM-5V Turbo | `z-ai/glm-5v-turbo` | Z.ai (GLM) | 200K | per 1M tokens (prompt caching) | vision, tools, reasoning, JSON, prompt-cache |
 
-## Image Generation (21)
+## Image Generation (30)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
 | Z-Image Turbo | `alibaba/z-image-turbo` | Alibaba | per image |
 | FLUX.2 Klein 9B | `bfl/flux-2-klein` | Bfl | per image |
+| FLUX.2 Max | `bfl/flux-2-max` | Bfl | per image |
 | FLUX.2 Pro | `bfl/flux-2-pro` | Bfl | per image |
 | FLUX 3.1 | `bfl/flux-3.1` | Bfl | per image |
+| FLUX 3.1 Fast | `bfl/flux-3.1-fast` | Bfl | per image |
+| FLUX.1 Kontext Pro | `bfl/flux-kontext-pro` | Bfl | per image |
 | Seedream 5.5 | `bytedance/seedream-5.5` | ByteDance | per image |
 | Seedream 5.5 Uncensored | `bytedance/seedream-5.5-uncensored` | ByteDance | per image |
 | Nano Banana | `google/nano-banana` | Google | per image |
@@ -182,26 +191,34 @@
 | Nano Banana 2.1 | `google/nano-banana-2.1` | Google | per image |
 | Nano Banana 3 | `google/nano-banana-3` | Google | per image |
 | Nano Banana Pro | `google/nano-banana-pro` | Google | per image |
+| Ideogram 4.6 | `ideogram/ideogram-4.6` | Ideogram | per image |
+| Krea 3 | `krea/krea-3` | Krea | per image |
+| Kling Image 4.0 | `kwaivgi/kling-image-4.0` | Kling (Kuaishou) | per image |
+| Muse Image 2 | `meta/muse-image-2` | Meta | per image |
 | GPT Image 2 | `openai/gpt-image-2` | OpenAI | per image |
 | GPT Image 2.5 Flare | `openai/gpt-image-2.5-flare` | OpenAI | per image |
 | GPT Image 2.5 Sunburst | `openai/gpt-image-2.5-sunburst` | OpenAI | per image |
 | GPT Image 2.6 Flare | `openai/gpt-image-2.6-flare` | OpenAI | per image |
 | GPT Image 2.6 Sunburst | `openai/gpt-image-2.6-sunburst` | OpenAI | per image |
 | Qwen Image 2.0 | `qwen/qwen-image-2.0` | Qwen (Alibaba) | per image |
+| Qwen Image 3.0 | `qwen/qwen-image-3.0` | Qwen (Alibaba) | per image |
+| Qwen Image 3.5 | `qwen/qwen-image-3.5` | Qwen (Alibaba) | per image |
 | Recraft V4.1 | `recraft/recraft-4.1` | Recraft | per image |
 | Grok Imagine | `x-ai/grok-imagine` | xAI (Grok) | per image |
 | Grok Imagine 2.0 | `x-ai/grok-imagine-2` | xAI (Grok) | per image |
 
-## Video Generation (31)
+## Video Generation (39)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
 | HappyWan | `alibaba/happywan` | Alibaba | per video |
+| HappyWan Prime | `alibaba/happywan-prime` | Alibaba | per video |
 | Wan 2.6 | `alibaba/wan-2.6` | Alibaba | per video |
 | Wan 2.7 | `alibaba/wan-2.7` | Alibaba | per video |
 | Wan 3.0 | `alibaba/wan-3.0` | Alibaba | per video |
 | Wan 3.0 Prime | `alibaba/wan-3.0-prime` | Alibaba | per video |
 | Wan 3.0 Prime Uncensored | `alibaba/wan-3.0-prime-uncensored` | Alibaba | per video |
+| FLUX 3.1 Video | `bfl/flux-3.1-video` | Bfl | per video |
 | Seedance 2.0 | `bytedance/seedance-2.0` | ByteDance | per video |
 | Seedance 2.0 Fast | `bytedance/seedance-2.0-fast` | ByteDance | per video |
 | Seedance 2.0 Mini | `bytedance/seedance-2.0-mini` | ByteDance | per video |
@@ -212,6 +229,7 @@
 | Seedance 2.6 Flash | `bytedance/seedance-2.6-flash` | ByteDance | per video |
 | Veo 3.1 | `google/veo-3.1` | Google | per video |
 | Veo 3.1 Fast | `google/veo-3.1-fast` | Google | per video |
+| Veo 3.1 Lite | `google/veo-3.1-lite` | Google | per video |
 | Kling 2.6 | `kwaivgi/kling-2.6` | Kling (Kuaishou) | per video |
 | Kling 3.0 | `kwaivgi/kling-3.0` | Kling (Kuaishou) | per video |
 | Kling 3.0 Omni | `kwaivgi/kling-3.0-omni` | Kling (Kuaishou) | per video |
@@ -220,11 +238,16 @@
 | Kling 4.0 Flash | `kwaivgi/kling-4.0-flash` | Kling (Kuaishou) | per video |
 | Kling 4.5 Preview | `kwaivgi/kling-4.5-preview` | Kling (Kuaishou) | per video |
 | Kling O1 | `kwaivgi/kling-o1` | Kling (Kuaishou) | per video |
+| Kling O3 | `kwaivgi/kling-o3` | Kling (Kuaishou) | per video |
 | LTX 2.5 Fast | `lightricks/ltx-2.5` | Lightricks | per video |
 | Muse Video 2 | `meta/muse-video-2` | Meta | per video |
 | MiniMax H3 | `minimax/minimax-h3` | MiniMax | per video |
+| MiniMax H3 Max | `minimax/minimax-h3-max` | MiniMax | per video |
+| MiniMax H3 Max Turbo | `minimax/minimax-h3-max-turbo` | MiniMax | per video |
 | MiniMax H3 Uncensored | `minimax/minimax-h3-uncensored` | MiniMax | per video |
+| PixVerse v7 | `pixverse/pixverse-v7` | Pixverse | per video |
 | MAGI-2 | `sand-ai/magi-2` | Sand AI | per video |
+| MAGI-2.5 | `sand-ai/magi-2.5` | Sand AI | per video |
 | Grok Video 1.0 | `x-ai/grok-video-1.0` | xAI (Grok) | per video |
 | Grok Video 1.5 | `x-ai/grok-video-1.5` | xAI (Grok) | per video |
 
@@ -272,24 +295,27 @@
 | MiniMax Speech 2.6 Turbo | `minimax/speech-2.6-turbo` | MiniMax | per 1K chars |
 | MiniMax Speech 2.8 HD | `minimax/speech-2.8-hd` | MiniMax | per 1K chars |
 | MiniMax Speech 2.8 Turbo | `minimax/speech-2.8-turbo` | MiniMax | per 1K chars |
-| GPT-4o mini TTS | `openai/gpt-4o-mini-tts` | OpenAI | per clip |
 | OpenAI TTS-1 | `openai/tts-1` | OpenAI | per 1K chars |
 | OpenAI TTS-1 HD | `openai/tts-1-hd` | OpenAI | per 1K chars |
+| Qwen Audio 3.1 TTS | `qwen/qwen-audio-3.1-tts` | Qwen (Alibaba) | per clip |
 | Qwen3-TTS 1.7B | `qwen/qwen3-tts` | Qwen (Alibaba) | per clip |
 | Chatterbox Multilingual | `resemble/chatterbox-tts` | Resemble | per clip |
 | Soniox TTS v2 | `soniox/tts-rt-v2` | Soniox | per 1K chars |
 | Sprag Chorus | `sprag/chorus` | Sprag | per 1K chars |
 | Grok TTS | `x-ai/grok-tts` | xAI (Grok) | per 1K chars |
 
-## Music Generation (6)
+## Music Generation (9)
 
 | Model | ID | Vendor | Billing Unit |
 |---|---|---|---|
 | ACE-Step 1.5 | `ace-step/ace-step-1.5` | Ace Step | per track |
 | ElevenLabs Music | `elevenlabs/music` | ElevenLabs | per track |
+| ElevenLabs Music v2.5 | `elevenlabs/music-2.5` | ElevenLabs | per track |
 | Lyria 3.5 | `google/lyria-3.5` | Google | per track |
 | Lyria 4 | `google/lyria-4` | Google | per track |
 | MiniMax Music 3 | `minimax/music-3` | MiniMax | per track |
+| Mureka 9.5 | `mureka/mureka-9.5` | Mureka | per track |
+| Stable Audio 3 | `stability/stable-audio-3` | Stability | per track |
 | Suno v6 | `suno/suno-v6` | Suno | per request |
 
 ## Speech-to-Text (STT) (24)
