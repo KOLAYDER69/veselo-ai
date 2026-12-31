@@ -19,6 +19,9 @@ Commands:
   balance
       Check current API wallet balance (requires VESELO_API_KEY).
 
+  config opencode [--oauth | --key]
+      Print a ready-to-use opencode.json (OpenCode V2) with Veselo AI provider + remote MCP.
+
   config claude-code [--model z-ai/glm-5.4] [--fast deepseek/deepseek-v4.1-flash]
       Print a ready-to-use ~/.claude/settings.json for Claude Code.
 
@@ -77,6 +80,51 @@ async function cmdBalance() {
 function cmdConfig(args) {
   const target = args[0];
   const key = process.env.VESELO_API_KEY || 'sk-vsl-YOUR_API_KEY';
+
+  if (target === 'opencode') {
+    const useKey = args.includes('--key');
+    const cfg = {
+      $schema: 'https://opencode.ai/config.json',
+      providers: {
+        veselo: {
+          name: 'Veselo AI',
+          env: ['VESELO_API_KEY'],
+          package: '@opencode/ai/providers/openai-compatible',
+          settings: {
+            baseURL: API_BASE,
+          },
+          models: {
+            'anthropic/claude-sonnet-5-6': { name: 'Claude Sonnet 5.6' },
+            'anthropic/claude-opus-5-6': { name: 'Claude Opus 5.6' },
+            'google/gemini-4-neon': { name: 'Gemini 4 Neon' },
+            'z-ai/glm-5.4': { name: 'GLM-5.4' },
+            'qwen/qwen4-max': { name: 'Qwen4 Max' },
+            'x-ai/grok-4.7': { name: 'Grok 4.7' },
+            'moonshotai/kimi-k3.1-pro': { name: 'Kimi K3.1 Pro' },
+            'deepseek/deepseek-v4.1-flash-1214': { name: 'DeepSeek V4.1 Flash 1214' },
+            'deepseek/deepseek-v4.1-flash': { name: 'DeepSeek V4.1 Flash' },
+            'minimax/minimax-m3.1-flash': { name: 'MiniMax M3.1 Flash' },
+          },
+        },
+      },
+      mcp: {
+        servers: {
+          veselo: useKey
+            ? {
+                type: 'remote',
+                url: MCP_URL,
+                headers: { Authorization: `Bearer ${key}` },
+              }
+            : {
+                type: 'remote',
+                url: MCP_URL,
+              },
+        },
+      },
+    };
+    console.log(JSON.stringify(cfg, null, 2));
+    return;
+  }
 
   if (target === 'claude-code') {
     const mainModel = flag(args, '--model', 'z-ai/glm-5.4');
